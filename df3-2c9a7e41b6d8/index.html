@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
+<title>IMT-VINA — Keyence &amp; Fanuc Steel Machine-Tool Catalog Style (df3)</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: #ffffff; color: #111827; font-size: 16px; line-height: 1.65;
+  font-family: 'Plus Jakarta Sans', 'Be Vietnam Pro', 'Pretendard Variable', sans-serif;
+  overflow-x: hidden;
+}
+html:lang(ko) * { word-break: keep-all !important; }
+.mono { font-family: 'JetBrains Mono', monospace !important; }
+a { color: inherit; text-decoration: none; }
+.ky-top { max-width: 1440px; margin: 0 auto; padding: 10px 28px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e5e7eb; font-size: 14px; color: #4b5563; }
+.ky-header { max-width: 1440px; margin: 0 auto; padding: 16px 28px; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+.ky-brand { font-size: 26px; font-weight: 800; letter-spacing: 0.04em; color: #111827; display: flex; align-items: center; gap: 10px; }
+.ky-brand::before { content: ""; width: 12px; height: 26px; background: #cc0000; display: inline-block; }
+.ky-nav { display: flex; gap: 26px; font-size: 16px; font-weight: 700; }
+.lang-group { display: flex; gap: 4px; }
+.lang-btn { border: 1px solid #cbd5e1; background: #fff; color: #111827; font-size: 14px; font-weight: 700; padding: 6px 12px; cursor: pointer; }
+.lang-btn.active { background: #cc0000; border-color: #cc0000; color: #fff; }
+.ky-cta { background: #cc0000; color: #fff; padding: 11px 22px; font-size: 15.5px; font-weight: 700; border-radius: 4px; }
+.ky-search-bar { max-width: 1440px; margin: 0 auto 18px; padding: 0 28px; display: flex; gap: 12px; }
+.ky-search-bar input { flex: 1; padding: 14px 18px; border: 2px solid #cbd5e1; font-size: 16px; border-radius: 4px; outline: 0; }
+.ky-search-bar input:focus { border-color: #cc0000; }
+/* Keyence Steel-Grey Hero + Interactive Thumbnail Bar */
+.ky-hero { background: #e9ecef; border-top: 1px solid #d1d5db; border-bottom: 1px solid #d1d5db; }
+.ky-hero-in { max-width: 1440px; margin: 0 auto; padding: 48px 28px; display: grid; grid-template-columns: 1fr 1.15fr; gap: 42px; align-items: center; }
+.ky-tag-red { display: inline-block; background: #cc0000; color: #fff; padding: 4px 12px; font-size: 14px; font-weight: 700; margin-bottom: 12px; }
+.ky-h1 { font-size: 48px; font-weight: 800; line-height: 1.18; margin: 0 0 16px; color: #111827; text-wrap: balance; }
+.ky-p { font-size: 17.5px; color: #374151; margin: 0 0 24px; }
+.ky-thumb-strip { display: flex; gap: 12px; margin-top: 18px; }
+.js-hero-thumb { border: 2px solid #cbd5e1; background: #fff; padding: 4px; cursor: pointer; width: 130px; }
+.js-hero-thumb.active { border-color: #cc0000; }
+.js-hero-thumb img { width: 100%; height: 68px; object-fit: cover; display: block; }
+.ky-hero-pic img { width: 100%; height: 420px; object-fit: cover; border: 1px solid #cbd5e1; background: #fff; }
+.sec { max-width: 1440px; margin: 0 auto; padding: 56px 28px; }
+.sec-h2 { font-size: 32px; font-weight: 800; margin: 0 0 8px; padding-left: 14px; border-left: 5px solid #cc0000; }
+.sec-sub { font-size: 16.5px; color: #4b5563; margin: 0 0 28px; padding-left: 19px; }
+.cat-3col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.cat-card { border: 1px solid #d1d5db; background: #fff; display: flex; flex-direction: column; }
+.cat-card img { width: 100%; height: 220px; object-fit: cover; border-bottom: 1px solid #e5e7eb; }
+.cat-b { padding: 20px; }
+.cat-code { font-size: 14px; color: #cc0000; font-weight: 700; margin-bottom: 6px; }
+.cat-b h3 { font-size: 20px; font-weight: 800; margin: 0 0 8px; }
+.cat-b p { font-size: 15.5px; color: #4b5563; margin: 0; }
+/* Dense Tolerance & Material Matrix */
+.spec-table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 15.5px; }
+.spec-table th, .spec-table td { border: 1px solid #d1d5db; padding: 14px 16px; text-align: left; }
+.spec-table th { background: #f3f4f6; font-weight: 800; color: #111827; }
+.rfq-wrap { display: grid; grid-template-columns: 1.25fr 1fr; gap: 28px; background: #f8fafc; border: 1px solid #d1d5db; padding: 32px; }
+.rfq-grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+.rfq-in { width: 100%; padding: 13px 14px; border: 1px solid #cbd5e1; font-size: 15.5px; background: #fff; }
+.rfq-ta { margin-bottom: 14px; }
+.rfq-submit { background: #cc0000; color: #fff; border: 0; padding: 14px 28px; font-size: 16px; font-weight: 700; cursor: pointer; }
+.rfq-msg { margin-top: 14px; padding: 14px; font-size: 15px; font-weight: 700; display: none; }
+.rfq-msg.warn { background: #fef2f2; border-left: 4px solid #cc0000; color: #991b1b; }
+.rfq-msg.ok { background: #ecfdf5; border-left: 4px solid #047857; color: #065f46; }
+.qr-card { background: #1f2937; color: #fff; padding: 24px; display: flex; justify-content: space-between; align-items: center; gap: 18px; }
+.qr-kicker { font-size: 14px; color: #fca5a5; font-weight: 700; }
+.qr-card h3 { margin: 6px 0 8px; font-size: 20px; }
+.qr-card p { margin: 0; font-size: 14.5px; color: #d1d5db; }
+.ky-footer { background: #111827; color: #d1d5db; padding: 36px 28px; font-size: 15px; }
+.ky-f-in { max-width: 1440px; margin: 0 auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+@media (max-width: 1024px) {
+  .ky-hero-in, .cat-3col, .rfq-wrap, .rfq-grid2 { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<div class="ky-top">
+  <span class="mono" data-en="NORTHERN VIETNAM INDUSTRIAL BELT (45 MIN FROM NOI BAI) · ISO 9001:2015"
+        data-kr="베트남 북부 산업벨트 (노이바이 공항 45분) · ISO 9001:2015"
+        data-vn="VÀNH ĐAI CÔNG NGHIỆP MIỀN BẮC (45 PHÚT TỪ NỘI BÀI) · ISO 9001:2015">NORTHERN VIETNAM INDUSTRIAL BELT (45 MIN FROM NOI BAI) · ISO 9001:2015</span>
+  <div class="lang-group">
+    <button type="button" class="lang-btn active" data-lang-btn="en" onclick="applyB2BLang('en')">EN</button>
+    <button type="button" class="lang-btn" data-lang-btn="kr" onclick="applyB2BLang('kr')">KR</button>
+    <button type="button" class="lang-btn" data-lang-btn="vn" onclick="applyB2BLang('vn')">VN</button>
+  </div>
+</div>
+
+<header class="ky-header">
+  <a href="#top" class="ky-brand">IMT-VINA</a>
+  <nav class="ky-nav">
+    <a href="#catalog" data-en="Equipment" data-kr="설비 카탈로그" data-vn="Danh mục máy">Equipment</a>
+    <a href="#matrix" data-en="Metrology Matrix" data-kr="정밀 공차 스펙" data-vn="Bảng thông số">Metrology Matrix</a>
+    <a href="#tracks" data-en="3 B2B Tracks" data-kr="3대 B2B 트랙" data-vn="3 Tuyến B2B">3 B2B Tracks</a>
+    <a href="#rfq" data-en="NDA RFQ Desk" data-kr="도면 견적" data-vn="Gửi RFQ">NDA RFQ Desk</a>
+  </nav>
+  <a href="#rfq" class="ky-cta" data-en="Request 48h DFM" data-kr="48시간 DFM 요청" data-vn="Yêu cầu DFM 48h">Request 48h DFM</a>
+</header>
+
+<div class="ky-search-bar">
+  <input type="text" id="equip-search-input"
+         placeholder="Filter machine catalog: Sumitomo, Makino, Cleanroom, Micro-Vu, WINTEK, Quatest..."
+         data-ph-en="Filter machine catalog: Sumitomo, Makino, Cleanroom, Micro-Vu, WINTEK, Quatest..."
+         data-ph-kr="설비·공정 즉시 검색: 스미토모, 마키노, 클린룸, Micro-Vu, WINTEK, Quatest..."
+         data-ph-vn="Tìm kiếm thiết bị nhanh: Sumitomo, Makino, Cleanroom, Micro-Vu, WINTEK...">
+</div>
+
+<section class="ky-hero" id="top">
+  <div class="ky-hero-in">
+    <div>
+      <span class="ky-tag-red" data-en="PRECISION EQUIPMENT CATALOG · NORTHERN VIETNAM" data-kr="베트남 북부 정밀 사출 · 금형 설비 카탈로그" data-vn="DANH MỤC THIẾT BỊ ÉP NHỰA CHÍNH XÁC">PRECISION EQUIPMENT CATALOG · NORTHERN VIETNAM</span>
+      <h1 class="ky-h1" data-en="All-Electric Presses, In-House Makino &amp; -0.073mm Metrology"
+          data-kr="45+대 전동사출 · 자체 마키노 금형실 · -0.073mm 계측"
+          data-vn="Hơn 45 Máy Ép Điện · Xưởng Khuôn Makino · Đo Kiểm -0.073mm">All-Electric Presses, In-House Makino &amp; -0.073mm Metrology</h1>
+      <p class="ky-p" data-en="Turnkey China+1 tool transfer, Northern Vietnam FDI cleanroom injection (RO/DI ultrasonic), and 500+ industrial park gift fulfillment verified directly by real equipment photos."
+         data-kr="China+1 금형 이전부터 북부 공단 FDI 클린룸 부품 수주(RO/DI 초음파 세척), 임직원 대량 특판까지 100% 실제 보유 설비로 대응합니다."
+         data-vn="Chuyển khuôn China+1, gia công phòng sạch FDI (rửa siêu âm RO/DI) và quà tặng 500+ KCN được xác thực bằng thiết bị thực tế.">Turnkey China+1 tool transfer, Northern Vietnam FDI cleanroom injection (RO/DI ultrasonic), and 500+ industrial park gift fulfillment verified directly by real equipment photos.</p>
+      <div class="ky-thumb-strip">
+        <button type="button" class="js-hero-thumb active" data-img="img/cleanroom.jpg"><img src="img/cleanroom.jpg" alt="Cleanroom"></button>
+        <button type="button" class="js-hero-thumb" data-img="img/sumitomo.jpg"><img src="img/sumitomo.jpg" alt="Sumitomo"></button>
+        <button type="button" class="js-hero-thumb" data-img="img/metro3d.jpg"><img src="img/metro3d.jpg" alt="Micro-Vu"></button>
+      </div>
+    </div>
+    <div class="ky-hero-pic"><img id="hero-main-pic" src="img/cleanroom.jpg" alt="IMT-VINA Cleanroom & Machinery"></div>
+  </div>
+</section>
+
+<section class="sec" id="catalog">
+  <h2 class="sec-h2" data-en="6 Core Production &amp; Metrology Assets" data-kr="핵심 가동 설비 · 계측 장비 6종" data-vn="6 Hệ Thống Sản Xuất &amp; Đo Lường Cốt Lõi">6 Core Production &amp; Metrology Assets</h2>
+  <p class="sec-sub" data-en="Direct equipment lines ready for buyer factory audits." data-kr="글로벌 바이어 현장 실사(Audit) 대응이 완료된 실제 가동 라인입니다." data-vn="Dây chuyền thực tế sẵn sàng cho đánh giá kỹ thuật (Audit) của đối tác.">Direct equipment lines ready for buyer factory audits.</p>
+  <div class="cat-3col">
+    <div class="cat-card" data-eq-card>
+      <img src="img/sumitomo.jpg" alt="Sumitomo">
+      <div class="cat-b">
+        <div class="cat-code mono">SPEC-01 · SUMITOMO</div>
+        <h3 data-en="45+ All-Electric Presses" data-kr="스미토모 전동사출 45+대" data-vn="Hơn 45 Máy Ép Điện Sumitomo">45+ All-Electric Presses</h3>
+        <p data-en="Oil-free repeatability for SK Ecozen, PP, ABS, and cleanroom precision parts." data-kr="유압 오일 오염 없는 고속 정밀 전동 사출 라인." data-vn="Không nhiễm dầu thủy lực, độ lặp chính xác cao.">Oil-free repeatability for SK Ecozen, PP, ABS, and cleanroom precision parts.</p>
+      </div>
+    </div>
+    <div class="cat-card" data-eq-card>
+      <img src="img/makino.jpg" alt="Makino">
+      <div class="cat-b">
+        <div class="cat-code mono">SPEC-02 · MAKINO TOOLING</div>
+        <h3 data-en="In-House Makino CNC / EDM" data-kr="자체 마키노 CNC · 방전 금형실" data-vn="Xưởng Khuôn Makino Nội Bộ">In-House Makino CNC / EDM</h3>
+        <p data-en="On-campus tool repair, engineering changes, and T0/T1 validation in 2 weeks." data-kr="외주 없는 공장 내 금형 수리 및 T0/T1 시사출 완료." data-vn="Sửa chữa, hiệu chỉnh khuôn và ép thử T0/T1 tại chỗ.">On-campus tool repair, engineering changes, and T0/T1 validation in 2 weeks.</p>
+      </div>
+    </div>
+    <div class="cat-card" data-eq-card>
+      <img src="img/cleanroom.jpg" alt="Cleanroom">
+      <div class="cat-b">
+        <div class="cat-code mono">SPEC-03 · ISO CLEANROOM</div>
+        <h3 data-en="Cleanroom + RO/DI Ultrasonic" data-kr="클린룸 &amp; RO/DI 초음파 세척" data-vn="Phòng Sạch + Rửa Siêu Âm RO/DI">Cleanroom + RO/DI Ultrasonic</h3>
+        <p data-en="Particle-controlled assembly for cosmetic caps, medical trays, and FDI housings." data-kr="화장품·헬스케어·전자 정밀 트레이 초순수 세척 포장." data-vn="Lắp ráp khay y tế, vỏ mỹ phẩm và linh kiện FDI sạch.">Particle-controlled assembly for cosmetic caps, medical trays, and FDI housings.</p>
+      </div>
+    </div>
+    <div class="cat-card" data-eq-card>
+      <img src="img/metro3d.jpg" alt="Micro-Vu">
+      <div class="cat-b">
+        <div class="cat-code mono">SPEC-04 · MICRO-VU 3D</div>
+        <h3 data-en="Micro-Vu 3D Optical (-0.073mm)" data-kr="Micro-Vu 3D 계측 (-0.073mm)" data-vn="Đo Lường Micro-Vu 3D (-0.073mm)">Micro-Vu 3D Optical (-0.073mm)</h3>
+        <p data-en="Non-contact optical 3D verification of tight multi-cavity tolerances." data-kr="비접촉 3D 광학 측정을 통한 다캐비티 공차 보증." data-vn="Đo quang học không chạm đảm bảo dung sai -0.073mm.">Non-contact optical 3D verification of tight multi-cavity tolerances.</p>
+      </div>
+    </div>
+    <div class="cat-card" data-eq-card>
+      <img src="img/metro2d.jpg" alt="WINTEK 2D">
+      <div class="cat-b">
+        <div class="cat-code mono">SPEC-05 · WINTEK 2D</div>
+        <h3 data-en="WINTEK 2D Projection Check" data-kr="WINTEK 2D 광학 투영 검사" data-vn="Máy Chiếu Quang Học WINTEK 2D">WINTEK 2D Projection Check</h3>
+        <p data-en="Rapid XY contour verification for FAI and periodic production lots." data-kr="초도품(FAI) 및 양산 중 주기적 XY 치수 전수 검사." data-vn="Kiểm tra nhanh biên dạng XY cho FAI và sản xuất hàng loạt.">Rapid XY contour verification for FAI and periodic production lots.</p>
+      </div>
+    </div>
+    <div class="cat-card" data-eq-card>
+      <img src="img/thickness.jpg" alt="Wall Thickness">
+      <div class="cat-b">
+        <div class="cat-code mono">SPEC-06 · SEAL &amp; WALL QC</div>
+        <h3 data-en="2mm/10mm Rim &amp; Seal QC" data-kr="2mm/10mm 두께 · 밀폐력 계측" data-vn="Kiểm Tra Thành Hộp 2mm/10mm">2mm/10mm Rim &amp; Seal QC</h3>
+        <p data-en="Dedicated digital thickness gauging and leak validation with Quatest 1 reports." data-kr="디지털 살두께·밀폐력 검수 및 Quatest 1 성적서 연동." data-vn="Đo độ dày điện tử, thử kín khí và liên kết Quatest 1.">Dedicated digital thickness gauging and leak validation with Quatest 1 reports.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="matrix" style="padding-top:0;">
+  <h2 class="sec-h2" data-en="Technical Standard &amp; 3-Track Matrix" data-kr="품질 표준 및 3대 수주 트랙 요약" data-vn="Bảng Tiêu Chuẩn Kỹ Thuật &amp; 3 Tuyến B2B">Technical Standard &amp; 3-Track Matrix</h2>
+  <table class="spec-table" id="tracks">
+    <thead>
+      <tr>
+        <th data-en="Track / Division" data-kr="수주 트랙 구분" data-vn="Tuyến / Hạng mục">Track / Division</th>
+        <th data-en="Target Customer" data-kr="핵심 타깃 고객" data-vn="Khách hàng mục tiêu">Target Customer</th>
+        <th data-en="Engineering Proof" data-kr="핵심 공정 · 인증" data-vn="Năng lực xác thực">Engineering Proof</th>
+        <th data-en="SLA / Fulfillment" data-kr="납기 · 운영 기준" data-vn="Cam kết tiến độ">SLA / Fulfillment</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="mono"><strong>Track 1-A</strong></td>
+        <td data-en="Global &amp; KR China+1 Tool Transfer Buyers" data-kr="한국·미주·유럽 금형 이전 및 신작 발주처" data-vn="Đối tác toàn cầu chuyển khuôn China+1">Global &amp; KR China+1 Tool Transfer Buyers</td>
+        <td data-en="Makino CNC/EDM + 45+ All-Electric + Micro-Vu -0.073mm" data-kr="사내 마키노 금형실 + 전동사출 45+ + Micro-Vu -0.073mm" data-vn="Xưởng Makino + 45+ máy điện + Micro-Vu -0.073mm">Makino CNC/EDM + 45+ All-Electric + Micro-Vu -0.073mm</td>
+        <td data-en="48h DFM NDA · T0/T1 in 2 Weeks" data-kr="NDA 하 48시간 DFM · 입고 후 2주 내 시사출" data-vn="DFM 48h dưới NDA · Ép thử T0/T1 trong 2 tuần">48h DFM NDA · T0/T1 in 2 Weeks</td>
+      </tr>
+      <tr>
+        <td class="mono"><strong>Track 1-B</strong></td>
+        <td data-en="Northern Vietnam FDI Vendors (Cosmetics / Appliance / Tech)" data-kr="베트남 북부 공단 FDI 제조사 정밀 부품·클린룸 트레이" data-vn="Nhà máy FDI miền Bắc (Mỹ phẩm / Điện tử / Gia dụng)">Northern Vietnam FDI Vendors (Cosmetics / Appliance / Tech)</td>
+        <td data-en="ISO Cleanroom + RO/DI Ultrasonic Washing + FDA/LFGB Resins" data-kr="ISO 클린룸 + RO/DI 초음파 세척 + FDA/LFGB 원료 대응" data-vn="Phòng sạch ISO + Rửa RO/DI + Nhựa FDA/LFGB">ISO Cleanroom + RO/DI Ultrasonic Washing + FDA/LFGB Resins</td>
+        <td data-en="High-Bay JIT Domestic Belt Supply" data-kr="하이베이 창고 기반 북부 공단 적시(JIT) 납품" data-vn="Kho đệm giao nhận JIT tại vành đai miền Bắc">High-Bay JIT Domestic Belt Supply</td>
+      </tr>
+      <tr>
+        <td class="mono"><strong>Track 2</strong></td>
+        <td data-en="500+ Industrial Park HR &amp; Union Procurement" data-kr="북부 500+ 산업단지 인사·총무팀 명절·복지 특판" data-vn="Phòng Nhân sự &amp; Công đoàn 500+ KCN">500+ Industrial Park HR &amp; Union Procurement</td>
+        <td data-en="1-TOP 5P/10P/20P Factory Direct · Quatest 1 (5/5)" data-kr="1-TOP 완제품 공장 직납 · Quatest 1 식품접촉 인증" data-vn="Bộ 1-TOP 5P/10P/20P trực tiếp nhà máy · Quatest 1">1-TOP 5P/10P/20P Factory Direct · Quatest 1 (5/5)</td>
+        <td data-en="100–5,000 Sets · Official VAT Red Invoice" data-kr="100~5,000세트 · 세금계산서 정식 발행" data-vn="100–5.000 bộ · Xuất hóa đơn VAT đầy đủ">100–5,000 Sets · Official VAT Red Invoice</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="sec" id="rfq" style="padding-top:0;">
+  <div class="rfq-wrap">
+    <div>
+      <h2 class="sec-h2" style="margin-bottom:14px;" data-en="Automated CAD &amp; MOQ Qualification Desk" data-kr="도면 · MOQ 1차 자동 필터 RFQ 접수" data-vn="Cổng Tiếp Nhận Bản Vẽ &amp; Sàng Lọc MOQ">Automated CAD &amp; MOQ Qualification Desk</h2>
+      
+    <form id="rfq-form" class="rfq-form">
+      <div class="rfq-grid2">
+        <input type="text" id="rfq-company" class="rfq-in" placeholder="Company Name / Division"
+               data-ph-en="Company Name / Division" data-ph-kr="법인명 / 담당 부서" data-ph-vn="Tên công ty / Bộ phận">
+        <input type="email" id="rfq-email" class="rfq-in" placeholder="Corporate Email (e.g. name@company.com)"
+               data-ph-en="Corporate Email (e.g. name@company.com)" data-ph-kr="법인 이메일 (예: name@company.co.kr)" data-ph-vn="Email doanh nghiệp (vd: name@company.com)">
+        <select id="rfq-track" class="rfq-in">
+          <option value="1A" data-en="Track 1-A: China+1 Tool Transfer &amp; New Tooling" data-kr="Track 1-A: 글로벌 금형 이전 · 신작 수주" data-vn="Tuyến 1-A: Chuyển khuôn China+1">Track 1-A: China+1 Tool Transfer &amp; New Tooling</option>
+          <option value="1B" data-en="Track 1-B: Local FDI Cleanroom &amp; Parts OEM" data-kr="Track 1-B: 북부 공단 FDI 클린룸 · 부품" data-vn="Tuyến 1-B: Linh kiện phòng sạch FDI">Track 1-B: Local FDI Cleanroom &amp; Parts OEM</option>
+          <option value="2"  data-en="Track 2: Industrial Park Welfare Sets (100–5,000)" data-kr="Track 2: 공단 임직원 선물세트 특판 (100~5,000)" data-vn="Tuyến 2: Quà công đoàn KCN (100–5.000 bộ)">Track 2: Industrial Park Welfare Sets (100–5,000)</option>
+        </select>
+        <select id="rfq-moq" class="rfq-in">
+          <option value="10k+" data-en="Volume: Mass Production (10,000+ pcs / yr)" data-kr="물량: 대량 양산 (연 10,000개+)" data-vn="Sản lượng: Hàng loạt (10.000+ sp)">Volume: Mass Production (10,000+ pcs / yr)</option>
+          <option value="1k"   data-en="Volume: Pilot / Medium (1,000–10,000 pcs)" data-kr="물량: 중형 양산 (1,000~10,000개)" data-vn="Sản lượng: Trung bình (1.000–10.000)">Volume: Pilot / Medium (1,000–10,000 pcs)</option>
+          <option value="gift" data-en="Volume: Corporate Gift (100–5,000 sets)" data-kr="물량: 임직원 특판 (100~5,000세트)" data-vn="Sản lượng: Quà tặng (100–5.000 bộ)">Volume: Corporate Gift (100–5,000 sets)</option>
+          <option value="under" data-en="Volume: Under MOQ Trial (&lt; 500 pcs — Auto-Filter)" data-kr="물량: 500개 미만 소량 (자동 필터링 대상)" data-vn="Sản lượng: Dưới 500 sp (Sàng lọc tự động)">Volume: Under MOQ Trial (&lt; 500 pcs — Auto-Filter)</option>
+        </select>
+      </div>
+      <textarea id="rfq-note" class="rfq-in rfq-ta" rows="3"
+        placeholder="Resin (SK Ecozen / PP / ABS / PC), press tonnage, STEP/IGS/PDF CAD readiness..."
+        data-ph-en="Resin (SK Ecozen / PP / ABS / PC), press tonnage, STEP/IGS/PDF CAD readiness..."
+        data-ph-kr="희망 원료(SK Ecozen/PP/ABS/PC), 요구 톤수, STEP/IGS/PDF 도면 유무 기재..."
+        data-ph-vn="Loại nhựa (SK Ecozen/PP/ABS/PC), lực ép, file bản vẽ STEP/IGS/PDF..."></textarea>
+      <button type="submit" class="rfq-submit" data-en="Run Pre-Qualification &amp; Submit RFQ" data-kr="MOQ·도면 자동 검증 및 RFQ 접수" data-vn="Kiểm Tra Điều Kiện &amp; Gửi RFQ">Run Pre-Qualification &amp; Submit RFQ</button>
+    </form>
+    <div id="rfq-feedback" class="rfq-msg"></div>
+    
+    </div>
+    <div>
+    <div class="qr-card">
+      <div class="qr-meta">
+        <span class="qr-kicker" data-en="EXHIBITION &amp; FIELD SALES QR PASS" data-kr="전시회 · 공단 영업용 모바일 QR 패스" data-vn="THẺ QR TRIỂN LÃM &amp; KCN">EXHIBITION &amp; FIELD SALES QR PASS</span>
+        <h3 data-en="Instant Digital Factory Spec Sheet" data-kr="IMT-VINA 디지털 설비 사양 카드" data-vn="Thẻ Thông Số Nhà Máy IMT-VINA">Instant Digital Factory Spec Sheet</h3>
+        <p data-en="45+ Sumitomo All-Electric · Makino CNC/EDM · ISO Cleanroom · Micro-Vu -0.073mm · 48h DFM."
+           data-kr="스미토모 전동 45+ · 자체 마키노 금형실 · 클린룸 RO/DI · Micro-Vu -0.073mm · 48시간 DFM."
+           data-vn="Hơn 45 máy điện Sumitomo · Xưởng Makino · Phòng sạch RO/DI · Micro-Vu -0.073mm · DFM 48h.">45+ Sumitomo All-Electric · Makino CNC/EDM · ISO Cleanroom · Micro-Vu -0.073mm · 48h DFM.</p>
+      </div>
+      <div class="qr-svg-wrap"><svg viewBox="0 0 84 84" width="96" height="96" xmlns="http://www.w3.org/2000/svg" aria-label="QR Spec Pass"><rect width="84" height="84" fill="#ffffff" rx="4"/><path fill="#0F172A" d="M6 6h22v22H6zm4 4v14h14V10zm4 4h6v6h-6zM56 6h22v22H56zm4 4v14h14V10zm4 4h6v6h-6zM6 56h22v22H6zm4 4v14h14V60zm4 4h6v6h-6zM34 6h6v6h-6zm10 0h6v10h-6zM34 16h10v6H34zm6 10h12v6H40zM6 34h10v6H6zm14 0h8v10h-8zm12 0h10v6H32zm14 4h8v8h-8zm12-4h10v6H58zm14 0h6v14h-6zM6 44h12v6H6zm18 4h10v6H24zm14-2h10v10H38zm16 2h10v6H54zm-20 12h6v12h-6zm10 4h10v6H44zm16-4h8v10h-8zm12 4h6v14h-6zM44 74h14v4H44z"/></svg></div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<footer class="ky-footer">
+  <div class="ky-f-in">
+    <div><strong>IMT-VINA Co., Ltd.</strong> — <span data-en="NORTHERN VIETNAM INDUSTRIAL BELT (45 MIN FROM NOI BAI)" data-kr="베트남 북부 산업벨트 (노이바이 국제공항 45분)" data-vn="VÀNH ĐAI CÔNG NGHIỆP MIỀN BẮC (45 PHÚT TỪ NỘI BÀI)">NORTHERN VIETNAM INDUSTRIAL BELT (45 MIN FROM NOI BAI)</span></div>
+    <div>ISO 9001:2015 · Quatest 1 · Micro-Vu -0.073mm</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var curLang = 'en';
+  window.applyB2BLang = function(l){
+    curLang = (l==='kr' || l==='vn') ? l : 'en';
+    document.documentElement.lang = (curLang==='kr') ? 'ko' : (curLang==='vn' ? 'vi' : 'en');
+    document.querySelectorAll('[data-lang-btn]').forEach(function(b){
+      b.classList.toggle('active', b.getAttribute('data-lang-btn')===curLang);
+    });
+    document.querySelectorAll('[data-' + curLang + ']').forEach(function(el){
+      el.innerHTML = el.getAttribute('data-' + curLang);
+    });
+    document.querySelectorAll('[data-ph-' + curLang + ']').forEach(function(el){
+      el.placeholder = el.getAttribute('data-ph-' + curLang);
+    });
+  };
+  var qp = new URLSearchParams(window.location.search).get('lang');
+  if(qp==='kr' || qp==='vn' || qp==='en') curLang = qp;
+  applyB2BLang(curLang);
+
+  // Auto-Filter RFQ form logic
+  var rfq = document.getElementById('rfq-form');
+  if(rfq){
+    rfq.addEventListener('submit', function(e){
+      e.preventDefault();
+      var em = (document.getElementById('rfq-email').value||'').trim().toLowerCase();
+      var moq = document.getElementById('rfq-moq').value;
+      var fb = document.getElementById('rfq-feedback');
+      var free = ['gmail.com','naver.com','yahoo.com','daum.net','hanmail.net'].some(function(d){ return em.endsWith('@'+d); });
+      fb.style.display = 'block';
+      if(moq==='under' || free){
+        fb.className = 'rfq-msg warn';
+        if(curLang==='kr') fb.textContent = '[1차 자동 필터 안내] 500개 미만 소량 OEM 또는 개인 웹메일(Gmail/Naver 등) 문의는 공장 직통 검토 대상에서 제외됩니다. 법인 이메일과 양산 물량(또는 특판 100세트+)으로 접수해 주세요.';
+        else if(curLang==='vn') fb.textContent = '[Sàng lọc tự động] Đơn OEM dưới 500 cái hoặc email cá nhân không chuyển thẳng tới kỹ sư trưởng. Vui lòng dùng email doanh nghiệp.';
+        else fb.textContent = '[Auto-Filter Notice] OEM batches under 500 pcs or personal webmail domains are held from engineering escalation. Please use a corporate email.';
+      } else {
+        fb.className = 'rfq-msg ok';
+        if(curLang==='kr') fb.textContent = '[검증 통과 · Demo] 유효 법인 RFQ로 분류되었습니다. 실제 운영 시 표준 NDA 체결 및 48시간 DFM 기술 검토가 자동 시작됩니다.';
+        else if(curLang==='vn') fb.textContent = '[Đạt chuẩn · Demo] Hồ sơ RFQ doanh nghiệp hợp lệ. Hệ thống sẵn sàng gửi NDA tiêu chuẩn và phản hồi DFM trong 48 giờ.';
+        else fb.textContent = '[Qualified Corporate Lead · Demo] Valid RFQ verified. Standard mutual NDA & 48h engineering DFM desk trigger automatically in production.';
+      }
+    });
+  }
+
+  // Hero switcher (for df3 Keyence carousel bar)
+  document.addEventListener('click', function(e){
+    var sw = e.target.closest('.js-hero-thumb');
+    if(sw){
+      document.querySelectorAll('.js-hero-thumb').forEach(function(x){ x.classList.remove('active'); });
+      sw.classList.add('active');
+      var img = document.getElementById('hero-main-pic');
+      if(img) img.src = sw.getAttribute('data-img');
+    }
+    var trk = e.target.closest('.js-track-tab');
+    if(trk){
+      trk.parentElement.querySelectorAll('.js-track-tab').forEach(function(x){ x.classList.remove('active'); });
+      trk.classList.add('active');
+      var f = trk.getAttribute('data-tf');
+      document.querySelectorAll('[data-tcat]').forEach(function(c){
+        c.style.display = (f==='all' || c.getAttribute('data-tcat')===f) ? '' : 'none';
+      });
+    }
+  });
+
+  // Live equipment search (for df3 Keyence search bar)
+  var eqSearch = document.getElementById('equip-search-input');
+  if(eqSearch){
+    eqSearch.addEventListener('input', function(){
+      var q = eqSearch.value.trim().toLowerCase();
+      document.querySelectorAll('[data-eq-card]').forEach(function(c){
+        c.style.display = (!q || c.textContent.toLowerCase().indexOf(q) !== -1) ? '' : 'none';
+      });
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
