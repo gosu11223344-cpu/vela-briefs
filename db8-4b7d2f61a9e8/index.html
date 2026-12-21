@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
+<title>1-TOP Vietnam — Monbento Commuter Bento &amp; Modular Storage Style (db8)</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: #faf7f0; color: #1f332c; font-size: 16.5px; line-height: 1.65;
+  font-family: 'Be Vietnam Pro', 'Plus Jakarta Sans', 'Pretendard Variable', sans-serif;
+  overflow-x: hidden;
+}
+a { color: inherit; text-decoration: none; }
+.mb-top { background: #2e5e4e; color: #faf7f0; padding: 10px 28px; display: flex; justify-content: space-between; align-items: center; font-size: 14.5px; }
+.lang-group { display: flex; gap: 6px; }
+.lang-btn { border: 1px solid rgba(250,247,240,.35); background: transparent; color: #fff; padding: 4px 10px; border-radius: 999px; font-size: 14px; font-weight: 700; cursor: pointer; }
+.lang-btn.active { background: #e86a58; border-color: #e86a58; }
+.mb-nav { max-width: 1380px; margin: 16px auto 0; padding: 14px 26px; background: #ffffff; border-radius: 999px; display: flex; justify-content: space-between; align-items: center; gap: 20px; box-shadow: 0 8px 24px rgba(46,94,78,.08); }
+.mb-brand { font-size: 25px; font-weight: 800; color: #2e5e4e; letter-spacing: -0.02em; }
+.mb-links { display: flex; gap: 26px; font-size: 16px; font-weight: 700; color: #2e5e4e; }
+.mb-cart-btn { background: #e86a58; color: #fff; border: 0; padding: 10px 20px; border-radius: 999px; font-size: 15.5px; font-weight: 700; cursor: pointer; }
+/* Monbento Rounded Hero tailored for Commuter Lunch + Modular Fridge */
+.mb-hero { max-width: 1380px; margin: 24px auto 0; padding: 0 28px; display: grid; grid-template-columns: 1fr 1.15fr; gap: 28px; align-items: stretch; }
+.mb-hero-card { background: #2e5e4e; color: #faf7f0; border-radius: 28px; padding: 52px 44px; display: flex; flex-direction: column; justify-content: center; }
+.mb-pill { background: #e86a58; color: #fff; padding: 6px 14px; border-radius: 999px; font-size: 14.5px; font-weight: 700; width: fit-content; margin-bottom: 16px; }
+.mb-h1 { font-size: 48px; font-weight: 800; line-height: 1.16; margin: 0 0 18px; text-wrap: balance; }
+.mb-p { font-size: 17.5px; color: #e2eee8; margin: 0 0 28px; }
+.mb-btn-coral { background: #e86a58; color: #fff; padding: 15px 30px; border-radius: 999px; font-size: 16.5px; font-weight: 800; width: fit-content; }
+.mb-hero-pic { border-radius: 28px; overflow: hidden; }
+.mb-hero-pic img { width: 100%; height: 100%; min-height: 480px; object-fit: cover; display: block; }
+/* Center Interactive Visual Bundle Picker */
+.mb-sec { max-width: 1380px; margin: 0 auto; padding: 68px 28px; }
+.mb-bundle-wrap { background: #ffffff; border-radius: 28px; padding: 40px; box-shadow: 0 14px 36px rgba(46,94,78,.08); }
+.mb-h2 { font-size: 36px; font-weight: 800; margin: 0 0 10px; color: #1f332c; }
+.mb-sub { font-size: 17px; color: #52665e; margin: 0 0 28px; }
+.mb-tier-3col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 24px; }
+.js-mb-select { border: 2px solid #d7e3dd; background: #faf7f0; border-radius: 22px; padding: 22px; text-align: left; cursor: pointer; transition: all .2s; }
+.js-mb-select.active { border-color: #2e5e4e; background: #eef6f2; box-shadow: 0 10px 24px rgba(46,94,78,.12); }
+.js-mb-select img { width: 100%; height: 220px; object-fit: cover; border-radius: 16px; margin-bottom: 14px; }
+.mb-tag { display: inline-block; background: #2e5e4e; color: #fff; padding: 4px 12px; border-radius: 999px; font-size: 14px; font-weight: 700; margin-bottom: 8px; }
+.js-mb-select h3 { font-size: 21px; font-weight: 800; margin: 0 0 6px; color: #1f332c; }
+.js-mb-select p { font-size: 15.5px; color: #475f56; margin: 0 0 10px; }
+.mb-t-price { font-size: 28px; font-weight: 800; color: #e86a58; }
+/* Interactive OT-12 Checkbox + Live Sum Checkout Bar */
+.mb-addon-bar { background: #fef3c7; border: 2px dashed #d97706; border-radius: 18px; padding: 18px 24px; display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; margin-bottom: 22px; }
+.mb-chk-label { display: flex; align-items: center; gap: 14px; font-size: 17px; font-weight: 700; color: #78350f; cursor: pointer; }
+.mb-chk-label input { width: 22px; height: 22px; accent-color: #2e5e4e; cursor: pointer; }
+.mb-live-checkout { background: #1f332c; color: #fff; border-radius: 20px; padding: 22px 28px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; }
+.mb-live-sum strong { font-size: 32px; color: #fb923c; display: block; }
+.mb-go-btn { background: #e86a58; color: #fff; border: 0; padding: 15px 32px; border-radius: 999px; font-size: 17px; font-weight: 800; cursor: pointer; }
+/* Modular Commuter Feature Pills */
+.mb-4mod { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 28px; }
+.mb-mod-card { background: #fff; border-radius: 22px; overflow: hidden; }
+.mb-mod-card img { width: 100%; height: 190px; object-fit: cover; }
+.mb-mod-card div { padding: 18px; }
+.mb-mod-card h3 { font-size: 19px; font-weight: 800; margin: 0 0 6px; }
+.mb-mod-card p { font-size: 15px; color: #52665e; margin: 0; }
+.mb-footer { background: #2e5e4e; color: #e2eee8; padding: 48px 28px; font-size: 15.5px; }
+.mb-f-in { max-width: 1380px; margin: 0 auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 18px; }
+@media (max-width: 1040px) {
+  .mb-hero, .mb-tier-3col, .mb-4mod { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<div class="mb-top">
+  <span data-vn="Cơm Văn Phòng Mang Đi &amp; Tủ Lạnh 2X · Quatest 1 (5/5) · SK Ecozen &amp; PP" data-en="Office Bento &amp; 2X Modular Fridge · Quatest 1 (5/5)">Cơm Văn Phòng Mang Đi &amp; Tủ Lạnh 2X · Quatest 1 (5/5) · SK Ecozen &amp; PP</span>
+  <div class="lang-group">
+    <button type="button" class="lang-btn active" data-lang-btn="vn" onclick="setB2CLang('vn')">VN</button>
+    <button type="button" class="lang-btn" data-lang-btn="en" onclick="setB2CLang('en')">EN</button>
+  </div>
+</div>
+
+<nav class="mb-nav">
+  <a href="#top" class="mb-brand">1-TOP MODULAR</a>
+  <div class="mb-links">
+    <a href="#picker" data-vn="Chọn Combo" data-en="Bundle Picker">Chọn Combo</a>
+    <a href="#commuter" data-vn="Mang Cơm Xe Máy" data-en="Commuter Proof">Mang Cơm Xe Máy</a>
+    <a href="#footer" data-vn="Quatest 1 &amp; BCT" data-en="Safety &amp; BCT">Quatest 1 &amp; BCT</a>
+  </div>
+  <button type="button" class="mb-cart-btn js-open-cart"><span data-vn="Giỏ" data-en="Cart">Giỏ</span> (<span class="js-cart-cnt">1</span>) · <span class="js-cart-sum">732.000đ</span></button>
+</nav>
+
+<section class="mb-hero" id="top">
+  <div class="mb-hero-card">
+    <span class="mb-pill" data-vn="MANG CƠM VĂN PHÒNG &amp; BẾP GIA ĐÌNH" data-en="OFFICE BENTO &amp; HOME PANTRY">MANG CƠM VĂN PHÒNG &amp; BẾP GIA ĐÌNH</span>
+    <h1 class="mb-h1" data-vn="Khóa Chặt 1 Giây.<br>Chống Tràn Khi Đi Xe Máy." data-en="Sealed in 1 Second.<br>Commute &amp; Fridge Ready.">Khóa Chặt 1 Giây.<br>Chống Tràn Khi Đi Xe Máy.</h1>
+    <p class="mb-p" data-vn="Đựng cơm trưa mang đi làm cực gọn, hâm nóng lò vi sóng an toàn (SK Ecozen -20°C~110°C) và xếp chồng gấp đôi trong tủ lạnh khi về nhà." data-en="Spill-resistant commuter lunch prep meets crystal-clear 2X modular fridge nesting at home.">Đựng cơm trưa mang đi làm cực gọn, hâm nóng lò vi sóng an toàn (SK Ecozen -20°C~110°C) và xếp chồng gấp đôi trong tủ lạnh khi về nhà.</p>
+    <a href="#picker" class="mb-btn-coral" data-vn="Tự Chọn Combo Bếp &amp; Văn Phòng &rarr;" data-en="Build Your Modular Bundle &rarr;">Tự Chọn Combo Bếp &amp; Văn Phòng &rarr;</a>
+  </div>
+  <div class="mb-hero-pic"><img src="img/hero-main.jpg" alt="1-TOP Modular Storage"></div>
+</section>
+
+<section class="mb-sec" id="picker">
+  <div class="mb-bundle-wrap">
+    <h2 class="mb-h2" data-vn="Chọn Bộ Chuẩn Nhu Cầu + Thêm Hũ Gia Vị OT-12" data-en="Interactive Bundle Picker (5P · 10P · 20P + OT-12)">Chọn Bộ Chuẩn Nhu Cầu + Thêm Hũ Gia Vị OT-12</h2>
+    <p class="mb-sub" data-vn="Bấm chọn bộ chính (SK Ecozen BPA Free) và tích thêm OT-12 (chất liệu riêng BPA Free PP) nếu cần đồng bộ kệ gia vị." data-en="Pick your core SK Ecozen tier and optionally bundle OT-12 (Virgin BPA Free PP).">Bấm chọn bộ chính (SK Ecozen BPA Free) và tích thêm OT-12 (chất liệu riêng BPA Free PP) nếu cần đồng bộ kệ gia vị.</p>
+
+    <div class="mb-tier-3col">
+      <button type="button" class="js-mb-select" data-mb="5p">
+        <img src="img/sku-5p.jpg" alt="5P Office">
+        <span class="mb-tag" data-vn="Gọn Nhẹ · Văn Phòng" data-en="Commuter · 5P">Gọn Nhẹ · Văn Phòng</span>
+        <h3 data-vn="Bộ 1-TOP 5P (Cơm Văn Phòng)" data-en="1-TOP 5P Office Lunch Set">Bộ 1-TOP 5P (Cơm Văn Phòng)</h3>
+        <p data-vn="SK Ecozen · Đủ hộp mang cơm &amp; canh đi làm hàng ngày" data-en="SK Ecozen · Daily commuter lunch &amp; meal-prep">SK Ecozen · Đủ hộp mang cơm &amp; canh đi làm hàng ngày</p>
+        <div class="mb-t-price">389.000đ</div>
+      </button>
+
+      <button type="button" class="js-mb-select active" data-mb="10p">
+        <img src="img/sku-10p.jpg" alt="10P Family">
+        <span class="mb-tag" data-vn="Bán Chạy · Gia Đình" data-en="Flagship · 10P">Bán Chạy · Gia Đình</span>
+        <h3 data-vn="Bộ 1-TOP 10P (Tủ Lạnh 2X)" data-en="1-TOP 10P Family Modular">Bộ 1-TOP 10P (Tủ Lạnh 2X)</h3>
+        <p data-vn="SK Ecozen · Chuẩn tủ lạnh 3–4 người &amp; hộp cơm" data-en="SK Ecozen · Ideal for 3–4 person households">SK Ecozen · Chuẩn tủ lạnh 3–4 người &amp; hộp cơm</p>
+        <div class="mb-t-price">732.000đ</div>
+      </button>
+
+      <button type="button" class="js-mb-select" data-mb="20p">
+        <img src="img/sku-20p.jpg" alt="20P Full">
+        <span class="mb-tag" data-vn="Trọn Bếp · Quà Tặng" data-en="Full Pantry · 20P">Trọn Bếp · Quà Tặng</span>
+        <h3 data-vn="Bộ 1-TOP 20P (Đồng Bộ Toàn Bếp)" data-en="1-TOP 20P Full Home Set">Bộ 1-TOP 20P (Đồng Bộ Toàn Bếp)</h3>
+        <p data-vn="SK Ecozen · Đầy đủ mọi kích cỡ &amp; hộp quà tân gia" data-en="SK Ecozen · Full home modular pantry system">SK Ecozen · Đầy đủ mọi kích cỡ &amp; hộp quà tân gia</p>
+        <div class="mb-t-price">1.390.000đ</div>
+      </button>
+    </div>
+
+    <div class="mb-addon-bar">
+      <label class="mb-chk-label">
+        <input type="checkbox" id="mb-ot12-chk">
+        <span data-vn="+ Tích thêm Hũ Gia Vị 1 Chạm OT-12 (+159.000đ · Chất liệu riêng: BPA Free PP nguyên sinh)" data-en="+ Add OT-12 One-Touch Spice Jar (+159.000đ · Dedicated Material: Virgin BPA Free PP)">+ Tích thêm Hũ Gia Vị 1 Chạm OT-12 (+159.000đ · Chất liệu riêng: BPA Free PP nguyên sinh)</span>
+      </label>
+      <img src="img/sku-ot12.jpg" alt="OT-12 PP" style="width:74px;height:74px;object-fit:cover;border-radius:12px;">
+    </div>
+
+    <div class="mb-live-checkout">
+      <div class="mb-live-sum">
+        <span style="font-size:15.5px;color:#cbd5e1;" id="mb-summary-line">Bộ 1-TOP 10P (SK Ecozen)</span>
+        <strong id="mb-total-price">732.000đ</strong>
+      </div>
+      <button type="button" class="mb-go-btn" id="mb-add-combo" data-vn="Thêm Combo Đã Chọn Vào Giỏ" data-en="Add Selected Bundle to Cart">Thêm Combo Đã Chọn Vào Giỏ</button>
+    </div>
+  </div>
+
+  <div class="mb-4mod" id="commuter">
+    <div class="mb-mod-card"><img src="img/feat-lock.jpg" alt="Lock"><div><h3 data-vn="Khóa Kín 1 Giây" data-en="1-Second Lock">Khóa Kín 1 Giây</h3><p data-vn="Bấm nhẹ là khít chặt, tiện mang xe máy đi làm." data-en="One press locks securely for daily transit.">Bấm nhẹ là khít chặt, tiện mang xe máy đi làm.</p></div></div>
+    <div class="mb-mod-card"><img src="img/feat-micro.jpg" alt="Microwave"><div><h3 data-vn="Lò Vi Sóng 110°C" data-en="110°C Microwave">Lò Vi Sóng 110°C</h3><p data-vn="Hâm cơm trưa tại văn phòng không lo biến dạng." data-en="Reheat meals safely without warping.">Hâm cơm trưa tại văn phòng không lo biến dạng.</p></div></div>
+    <div class="mb-mod-card"><img src="img/feat-gasket.jpg" alt="Silicone"><div><h3 data-vn="Tháo Gioăng Vệ Sinh" data-en="1s Gasket Pull">Tháo Gioăng Vệ Sinh</h3><p data-vn="Rửa sạch dầu mỡ và gia vị chỉ trong vài giây." data-en="Clean residue in seconds with zero mold.">Rửa sạch dầu mỡ và gia vị chỉ trong vài giây.</p></div></div>
+    <div class="mb-mod-card"><img src="img/reel-4.jpg" alt="Fridge"><div><h3 data-vn="Xếp Chồng Gấp Đôi" data-en="2X Modular Stack">Xếp Chồng Gấp Đôi</h3><p data-vn="[Bố cục hiển thị đánh giá sau khi tích lũy phản hồi thực tế]" data-en="[Review display layout example — verified ratings appear post-launch]">[Bố cục hiển thị đánh giá sau khi tích lũy phản hồi thực tế]</p></div></div>
+  </div>
+</section>
+
+<footer class="mb-footer" id="footer">
+  <div class="mb-f-in">
+    <div><strong>1-TOP MODULAR VIETNAM</strong> · <span data-vn="Tuân thủ quy định khai báo thương mại điện tử hiện hành của Bộ Công Thương (BCT)" data-en="Current Vietnam BCT E-Commerce Compliance">Tuân thủ quy định khai báo thương mại điện tử hiện hành của Bộ Công Thương (BCT)</span></div>
+    <div>Quatest 1 (5/5) · COD · VietQR · MoMo</div>
+  </div>
+</footer>
+
+<div class="b2c-backdrop" id="cart-backdrop"></div>
+<aside class="b2c-drawer" id="cart-drawer" aria-label="Giỏ hàng 1-TOP">
+  <div class="drawer-head">
+    <strong data-vn="Giỏ Hàng 1-TOP" data-en="1-TOP Cart">Giỏ Hàng 1-TOP</strong>
+    <button type="button" id="cart-close" aria-label="Close">&times;</button>
+  </div>
+  <div class="drawer-body" id="cart-items"></div>
+  <div class="drawer-foot">
+    <div class="drawer-total-row">
+      <span data-vn="Tạm tính" data-en="Subtotal">Tạm tính</span>
+      <strong id="cart-subtotal">0đ</strong>
+    </div>
+    <p class="drawer-pay-note" data-vn="Thanh toán nội địa: COD Nhận Hàng · VietQR · MoMo" data-en="Local Checkout: COD · VietQR · MoMo">Thanh toán nội địa: COD Nhận Hàng · VietQR · MoMo</p>
+    <button type="button" class="drawer-checkout-btn" id="checkout-btn" data-vn="Xác Nhận Đặt Hàng (Demo)" data-en="Place Order (Demo)">Xác Nhận Đặt Hàng (Demo)</button>
+  </div>
+</aside>
+<style>
+.b2c-backdrop { position:fixed; inset:0; background:rgba(15,23,42,0.55); z-index:9998; display:none; }
+.b2c-backdrop.open { display:block; }
+.b2c-drawer { position:fixed; top:0; right:-440px; width:100%; max-width:420px; height:100vh; background:#fff; z-index:9999; transition:right .28s ease; display:flex; flex-direction:column; box-shadow:-10px 0 36px rgba(15,23,42,.20); color:#0f172a; }
+.b2c-drawer.open { right:0; }
+.drawer-head { padding:20px 24px; border-bottom:1px solid #e5e7eb; display:flex; align-items:center; justify-content:space-between; font-size:20px; }
+.drawer-head button { border:0; background:none; font-size:28px; cursor:pointer; color:#0f172a; line-height:1; }
+.drawer-body { padding:18px 24px; flex:1; overflow-y:auto; }
+.drawer-line { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:14px 0; border-bottom:1px solid #f1f5f9; }
+.drawer-line-title { font-size:16.5px; font-weight:700; color:#0f172a; }
+.drawer-line-price { font-size:15px; color:#475569; }
+.drawer-qty { display:flex; align-items:center; gap:8px; }
+.drawer-qty button { width:30px; height:30px; border:1px solid #cbd5e1; background:#fff; font-weight:700; font-size:16px; cursor:pointer; border-radius:6px; color:#0f172a; }
+.drawer-qty span { min-width:18px; text-align:center; font-weight:700; font-size:16px; color:#0f172a; }
+.drawer-foot { padding:20px 24px; border-top:1px solid #e5e7eb; background:#f8fafc; }
+.drawer-total-row { display:flex; justify-content:space-between; align-items:center; font-size:18px; margin-bottom:8px; }
+.drawer-total-row strong { font-size:26px; color:#dc2626; }
+.drawer-pay-note { font-size:14.5px; color:#475569; margin:0 0 14px; }
+.drawer-checkout-btn { width:100%; border:0; padding:15px; background:#111827; color:#fff; font-size:16.5px; font-weight:700; border-radius:8px; cursor:pointer; }
+</style>
+<script>
+(function(){
+  var lang = 'vn';
+  var cart = { '10p': { name: 'Bộ 1-TOP 10P (SK Ecozen)', price: 732000, qty: 1 } };
+  var mbBase = '10p';
+  var mbAddon = false;
+  var mbMap = {
+    '5p':  { id:'5p',  name:'Bộ 1-TOP 5P (SK Ecozen)', price:389000 },
+    '10p': { id:'10p', name:'Bộ 1-TOP 10P (SK Ecozen)', price:732000 },
+    '20p': { id:'20p', name:'Bộ 1-TOP 20P (SK Ecozen)', price:1390000 }
+  };
+
+  function fmt(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.') + 'đ'; }
+  function toast(msg){
+    var el = document.createElement('div');
+    el.textContent = msg;
+    el.style.cssText = 'position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:99999;background:#0f172a;color:#fff;padding:14px 24px;border-radius:999px;font-size:15.5px;font-weight:700;box-shadow:0 12px 32px rgba(0,0,0,.28);';
+    document.body.appendChild(el);
+    setTimeout(function(){ if(el.parentNode) el.parentNode.removeChild(el); }, 3000);
+  }
+  function renderCart(){
+    var cnt = 0, sum = 0, h = '';
+    Object.keys(cart).forEach(function(k){
+      var it = cart[k]; if(!it || it.qty <= 0) return;
+      cnt += it.qty; sum += it.qty * it.price;
+      h += '<div class="drawer-line"><div><div class="drawer-line-title">'+it.name+'</div><div class="drawer-line-price">'+fmt(it.price)+'</div></div>' +
+           '<div class="drawer-qty"><button type="button" data-cact="dec" data-cid="'+k+'">-</button><span>'+it.qty+'</span><button type="button" data-cact="inc" data-cid="'+k+'">+</button></div></div>';
+    });
+    if(!h) h = '<p style="color:#64748b;padding:24px 0;font-size:16px;">' + (lang==='en'?'Your cart is empty.':'Giỏ hàng đang trống.') + '</p>';
+    document.querySelectorAll('.js-cart-cnt').forEach(function(e){ e.textContent = String(cnt); });
+    document.querySelectorAll('.js-cart-sum').forEach(function(e){ e.textContent = fmt(sum); });
+    document.getElementById('cart-items').innerHTML = h;
+    document.getElementById('cart-subtotal').textContent = fmt(sum);
+  }
+  function openCart(){ document.getElementById('cart-backdrop').classList.add('open'); document.getElementById('cart-drawer').classList.add('open'); }
+  function closeCart(){ document.getElementById('cart-backdrop').classList.remove('open'); document.getElementById('cart-drawer').classList.remove('open'); }
+
+  function updateBundle(){
+    var totEl = document.getElementById('mb-total-price');
+    var sumEl = document.getElementById('mb-summary-line');
+    if(!totEl || !sumEl) return;
+    var base = mbMap[mbBase];
+    var total = base.price + (mbAddon ? 159000 : 0);
+    totEl.textContent = fmt(total);
+    sumEl.textContent = base.name + (mbAddon ? ' + OT-12 (BPA Free PP)' : '');
+  }
+
+  window.setB2CLang = function(l){
+    lang = (l==='en') ? 'en' : 'vn';
+    document.documentElement.lang = (lang==='en') ? 'en' : 'vi';
+    document.querySelectorAll('[data-lang-btn]').forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-lang-btn')===lang); });
+    document.querySelectorAll('[data-' + lang + ']').forEach(function(el){ el.innerHTML = el.getAttribute('data-' + lang); });
+    renderCart();
+  };
+
+  document.addEventListener('click', function(e){
+    var add = e.target.closest('.js-add');
+    if(add){
+      e.preventDefault();
+      var id = add.getAttribute('data-id'), nm = add.getAttribute('data-name'), pr = parseInt(add.getAttribute('data-price')||'0',10);
+      if(!cart[id]) cart[id] = { name:nm, price:pr, qty:0 };
+      cart[id].qty += 1; renderCart(); openCart(); return;
+    }
+    if(e.target.closest('.js-open-cart')){ e.preventDefault(); openCart(); return; }
+    var cq = e.target.closest('[data-cact]');
+    if(cq){
+      var cid = cq.getAttribute('data-cid'), act = cq.getAttribute('data-cact');
+      if(cart[cid]){ cart[cid].qty += (act==='inc'?1:-1); if(cart[cid].qty<=0) delete cart[cid]; renderCart(); }
+      return;
+    }
+    var mbs = e.target.closest('.js-mb-select');
+    if(mbs){
+      document.querySelectorAll('.js-mb-select').forEach(function(x){ x.classList.remove('active'); });
+      mbs.classList.add('active');
+      mbBase = mbs.getAttribute('data-mb');
+      updateBundle();
+      return;
+    }
+  });
+  var otChk = document.getElementById('mb-ot12-chk');
+  if(otChk){
+    otChk.addEventListener('change', function(){ mbAddon = !!otChk.checked; updateBundle(); });
+  }
+  var mbAddBtn = document.getElementById('mb-add-combo');
+  if(mbAddBtn){
+    mbAddBtn.addEventListener('click', function(){
+      var b = mbMap[mbBase];
+      if(!cart[b.id]) cart[b.id] = { name:b.name, price:b.price, qty:0 };
+      cart[b.id].qty += 1;
+      if(mbAddon){
+        if(!cart['ot12']) cart['ot12'] = { name:'Hũ Gia Vị 1-TOP OT-12 (BPA Free PP)', price:159000, qty:0 };
+        cart['ot12'].qty += 1;
+      }
+      renderCart(); openCart();
+    });
+  }
+  document.getElementById('cart-backdrop').addEventListener('click', closeCart);
+  document.getElementById('cart-close').addEventListener('click', closeCart);
+  document.getElementById('checkout-btn').addEventListener('click', function(){
+    closeCart();
+    toast(lang==='en' ? 'Demo Checkout Ready — COD / VietQR / MoMo active at launch.' : 'Đã ghi nhận đơn Demo — Kết nối COD / VietQR / MoMo khi vận hành.');
+  });
+  renderCart(); updateBundle();
+})();
+</script>
+
+</body>
+</html>

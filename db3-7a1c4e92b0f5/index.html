@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
+<title>1-TOP Vietnam — Sillymann &amp; Dailyncook Modern Color Kitchen Style (db3)</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: #ffffff; color: #111827; font-size: 16.5px; line-height: 1.65;
+  font-family: 'Be Vietnam Pro', 'Plus Jakarta Sans', 'Pretendard Variable', sans-serif;
+  overflow-x: hidden;
+}
+a { color: inherit; text-decoration: none; }
+.topbar-k { background: #111111; color: #ffffff; padding: 10px 24px; font-size: 14.5px; display: flex; justify-content: space-between; align-items: center; }
+.topbar-k strong { color: #60a5fa; }
+.lang-group { display: flex; gap: 6px; }
+.lang-btn { border: 1px solid rgba(255,255,255,.35); background: transparent; color: #fff; font-size: 14px; font-weight: 700; padding: 4px 10px; border-radius: 4px; cursor: pointer; }
+.lang-btn.active { background: #e11d48; border-color: #e11d48; }
+.header-wrap { border-bottom: 1px solid #e5e7eb; background: #fff; position: sticky; top: 0; z-index: 90; }
+.header-r1 { max-width: 1400px; margin: 0 auto; padding: 16px 28px 10px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.brand-silly { font-size: 28px; font-weight: 800; letter-spacing: -0.04em; color: #111827; display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+.brand-silly span { color: #e11d48; }
+.search-underline { flex: 1; max-width: 460px; border-bottom: 2px solid #111827; display: flex; align-items: center; padding-bottom: 6px; }
+.search-underline input { border: 0; outline: 0; width: 100%; font-size: 16px; background: transparent; }
+.r1-actions { display: flex; align-items: center; gap: 18px; font-size: 15.5px; font-weight: 600; white-space: nowrap; }
+.cart-pill { display: inline-flex; align-items: center; gap: 8px; background: #f3f4f6; padding: 8px 16px; border-radius: 999px; font-weight: 700; cursor: pointer; border: 0; font-size: 15.5px; }
+.header-r2 { max-width: 1400px; margin: 0 auto; padding: 8px 28px 14px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.cat-links { display: flex; align-items: center; gap: 28px; font-size: 16px; font-weight: 700; color: #1f2937; flex-wrap: wrap; }
+.pill-trial { background: #e11d48; color: #fff; padding: 7px 16px; border-radius: 999px; font-size: 15px; font-weight: 700; }
+.hero-100vw { width: 100vw; position: relative; left: 50%; right: 50%; margin-left: -50vw; margin-right: -50vw; background: #e6e4e1; }
+.hero-inner { max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1.15fr; align-items: center; min-height: 560px; }
+.hero-copy { padding: 56px 48px 56px 28px; }
+.hero-kicker { font-size: 17px; font-weight: 700; color: #374151; margin-bottom: 12px; }
+.hero-h1 { font-size: 52px; font-weight: 800; line-height: 1.15; letter-spacing: -0.03em; margin: 0 0 18px; color: #111827; text-wrap: balance; }
+.hero-sub { font-size: 18px; color: #374151; margin: 0 0 28px; line-height: 1.65; }
+.hero-outline-btn { display: inline-flex; align-items: center; gap: 10px; border: 2px solid #111827; color: #111827; padding: 13px 28px; border-radius: 999px; font-size: 16.5px; font-weight: 700; transition: all .2s; }
+.hero-outline-btn:hover { background: #111827; color: #fff; }
+.hero-media { height: 560px; overflow: hidden; }
+.hero-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sec { max-width: 1400px; margin: 0 auto; padding: 68px 28px; }
+.sec-head { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 30px; gap: 16px; flex-wrap: wrap; }
+.sec-title { font-size: 36px; font-weight: 800; margin: 0; letter-spacing: -0.02em; }
+.sec-sub { font-size: 17px; color: #4b5563; margin: 6px 0 0; }
+/* Dailyncook 4-col borderless grid + direct cart bar */
+.daily-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.daily-card { background: #fff; display: flex; flex-direction: column; }
+.daily-thumb { position: relative; aspect-ratio: 1 / 1; overflow: hidden; background: #f8fafc; }
+.daily-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .35s; }
+.daily-card:hover .daily-thumb img { transform: scale(1.04); }
+.daily-badge { position: absolute; top: 14px; left: 14px; background: #111827; color: #fff; padding: 5px 12px; font-size: 14px; font-weight: 700; border-radius: 4px; }
+.daily-badge.pp { background: #b45309; }
+.daily-add-bar { width: 100%; border: 1px solid #d1d5db; background: #ffffff; color: #111827; padding: 12px; font-size: 16px; font-weight: 700; cursor: pointer; transition: all .2s; margin-top: 10px; }
+.daily-add-bar:hover { background: #111827; color: #fff; border-color: #111827; }
+.daily-meta { padding: 14px 2px 6px; }
+.daily-name { font-size: 18px; font-weight: 700; color: #111827; margin: 0 0 6px; line-height: 1.4; }
+.daily-mat { font-size: 14.5px; color: #4b5563; margin: 0 0 8px; font-weight: 600; }
+.daily-mat.pp { color: #b45309; }
+.daily-price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.daily-disc { font-size: 26px; font-weight: 800; color: #dc2626; }
+.daily-price { font-size: 27px; font-weight: 800; color: #111827; }
+.daily-msrp { font-size: 16px; color: #9ca3af; text-decoration: line-through; }
+/* Proof & Trust strip */
+.trust-strip { background: #f8fafc; border-top: 1px solid #e5e7eb; border-bottom: 1px solid #e5e7eb; }
+.trust-grid { max-width: 1400px; margin: 0 auto; padding: 48px 28px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.trust-card { display: grid; grid-template-columns: 112px 1fr; gap: 18px; align-items: center; background: #fff; padding: 18px; border-radius: 10px; border: 1px solid #e5e7eb; }
+.trust-card img { width: 112px; height: 112px; object-fit: cover; border-radius: 8px; }
+.trust-card h3 { margin: 0 0 6px; font-size: 19px; font-weight: 800; }
+.trust-card p { margin: 0; font-size: 15.5px; color: #4b5563; }
+/* Quiz + Reels */
+.quiz-band { max-width: 1400px; margin: 0 auto; padding: 64px 28px; display: grid; grid-template-columns: 1.05fr 1fr; gap: 36px; align-items: center; }
+.quiz-panel { background: #f3f4f6; padding: 34px; border-radius: 14px; }
+.q-lbl { font-size: 16px; font-weight: 700; margin: 14px 0 8px; }
+.q-opts { display: flex; flex-wrap: wrap; gap: 8px; }
+.js-qbtn { border: 1px solid #cbd5e1; background: #fff; padding: 9px 16px; font-size: 15.5px; font-weight: 600; border-radius: 8px; cursor: pointer; }
+.js-qbtn.active { background: #111827; color: #fff; border-color: #111827; }
+.q-rec { margin-top: 18px; background: #fff; border-left: 5px solid #e11d48; padding: 16px 18px; border-radius: 8px; }
+.q-rec strong { display: block; font-size: 19px; margin-bottom: 4px; }
+.reels-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.reel-item { position: relative; aspect-ratio: 9 / 16; overflow: hidden; border-radius: 12px; background: #111; }
+.reel-item img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.reel-cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 28px 16px 16px; background: linear-gradient(transparent, rgba(0,0,0,.78)); color: #fff; font-size: 15.5px; font-weight: 700; }
+.honest-bar { display: inline-block; background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; padding: 8px 14px; border-radius: 8px; font-size: 15px; font-weight: 700; margin-top: 12px; }
+.footer-k { background: #f8fafc; border-top: 1px solid #e5e7eb; padding: 48px 28px; }
+.footer-in { max-width: 1400px; margin: 0 auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 24px; font-size: 15.5px; color: #374151; }
+@media (max-width: 1024px) {
+  .hero-inner, .daily-grid, .trust-grid, .quiz-band, .reels-4 { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px) {
+  .hero-inner, .daily-grid, .trust-grid, .quiz-band, .reels-4 { grid-template-columns: 1fr; }
+  .hero-h1 { font-size: 36px; }
+}
+</style>
+</head>
+<body>
+<div class="topbar-k">
+  <span data-vn="Chính hãng Hàn Quốc tại Việt Nam · <strong>Khóa tự động 1 giây &amp; Quatest 1 (5/5)</strong> · COD &amp; VietQR"
+        data-en="Official Korea Store in Vietnam · <strong>1-Second Auto-Lock &amp; Quatest 1 (5/5)</strong> · COD &amp; VietQR">Chính hãng Hàn Quốc tại Việt Nam · <strong>Khóa tự động 1 giây &amp; Quatest 1 (5/5)</strong> · COD &amp; VietQR</span>
+  <div class="lang-group">
+    <button type="button" class="lang-btn active" data-lang-btn="vn" onclick="setB2CLang('vn')">VN</button>
+    <button type="button" class="lang-btn" data-lang-btn="en" onclick="setB2CLang('en')">EN</button>
+  </div>
+</div>
+
+<header class="header-wrap">
+  <div class="header-r1">
+    <a href="#top" class="brand-silly"><span>1-TOP</span> VIETNAM</a>
+    <div class="search-underline">
+      <input type="text" id="b3-q" placeholder="Tìm Bộ 10P SK Ecozen, 5P, Hũ gia vị OT-12..." data-ph-vn="Tìm Bộ 10P SK Ecozen, 5P, Hũ gia vị OT-12..." data-ph-en="Search 10P SK Ecozen, 5P, OT-12 PP...">
+    </div>
+    <div class="r1-actions">
+      <a href="#trust" data-vn="Chứng nhận Quatest 1" data-en="Quatest 1 Lab">Chứng nhận Quatest 1</a>
+      <button type="button" class="cart-pill js-open-cart"><span data-vn="Giỏ hàng" data-en="Cart">Giỏ hàng</span> (<span class="js-cart-cnt">1</span>) · <span class="js-cart-sum">732.000đ</span></button>
+    </div>
+  </div>
+  <div class="header-r2">
+    <nav class="cat-links">
+      <a href="#products" data-vn="Tất cả dòng 1-TOP" data-en="All Collections">Tất cả dòng 1-TOP</a>
+      <a href="#products" data-vn="Bộ SK Ecozen (5P·10P·20P)" data-en="SK Ecozen Sets">Bộ SK Ecozen (5P·10P·20P)</a>
+      <a href="#products" data-vn="Hũ Gia Vị OT-12 (BPA Free PP)" data-en="OT-12 Spice (PP)">Hũ Gia Vị OT-12 (BPA Free PP)</a>
+      <a href="#reels" data-vn="Video Gian Bếp Thực" data-en="Kitchen Reels">Video Gian Bếp Thực</a>
+      <a href="#quiz" class="pill-trial" data-vn="Tư vấn chọn bộ 30s &rarr;" data-en="30s Set Finder &rarr;">Tư vấn chọn bộ 30s &rarr;</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero-100vw" id="top">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <div class="hero-kicker" data-vn="SK Ecozen Bio-Copolyester · Bằng sáng chế Hàn Quốc" data-en="SK Ecozen Bio-Copolyester · Korean Patent">SK Ecozen Bio-Copolyester · Bằng sáng chế Hàn Quốc</div>
+      <h1 class="hero-h1" data-vn="Trong suốt như thủy tinh.<br>Khóa tự động 1 giây." data-en="Crystal Clear Body.<br>Locked in 1 Second.">Trong suốt như thủy tinh.<br>Khóa tự động 1 giây.</h1>
+      <p class="hero-sub" data-vn="Đóng kín chỉ với 1 lần ấn nắp thay cho 4 tai gài kiểu cũ. Xếp chồng tiết kiệm gấp đôi không gian tủ lạnh, chịu nhiệt -20°C đến 110°C." data-en="One-press auto-lock replaces clumsy 4-side clips. Saves 2X fridge space with -20°C to 110°C thermal durability.">Đóng kín chỉ với 1 lần ấn nắp thay cho 4 tai gài kiểu cũ. Xếp chồng tiết kiệm gấp đôi không gian tủ lạnh, chịu nhiệt -20°C đến 110°C.</p>
+      <a href="#products" class="hero-outline-btn" data-vn="Khám phá bộ sưu tập &gt;" data-en="Shop Collection &gt;">Khám phá bộ sưu tập &gt;</a>
+    </div>
+    <div class="hero-media">
+      <img src="img/hero-main.jpg" alt="1-TOP SK Ecozen Kitchen Collection">
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="products">
+  <div class="sec-head">
+    <div>
+      <h2 class="sec-title" data-vn="Bộ Sưu Tập 1-TOP Chính Hãng (Quatest 1 · Tem 893)" data-en="Official 1-TOP Lineup (SK Ecozen &amp; BPA Free PP)">Bộ Sưu Tập 1-TOP Chính Hãng (Quatest 1 · Tem 893)</h2>
+      <p class="sec-sub" data-vn="Tách bạch rõ ràng: dòng 5P/10P/20P dùng SK Ecozen, riêng hũ gia vị OT-12 dùng BPA Free PP nguyên sinh." data-en="Transparent material split: 5P/10P/20P use SK Ecozen; OT-12 spice jar uses virgin BPA Free PP.">Tách bạch rõ ràng: dòng 5P/10P/20P dùng SK Ecozen, riêng hũ gia vị OT-12 dùng BPA Free PP nguyên sinh.</p>
+    </div>
+  </div>
+  <div class="daily-grid">
+    <div class="daily-card">
+      <div class="daily-thumb">
+        <img src="img/sku-10p.jpg" alt="Bộ 1-TOP 10P SK Ecozen">
+        <span class="daily-badge" data-vn="Chủ lực 10P" data-en="Flagship 10P">Chủ lực 10P</span>
+      </div>
+      <button type="button" class="daily-add-bar js-add" data-id="10p" data-name="Bộ 1-TOP 10P (SK Ecozen)" data-price="732000" data-vn="+ Thêm vào giỏ" data-en="+ Add to Cart">+ Thêm vào giỏ</button>
+      <div class="daily-meta">
+        <h3 class="daily-name" data-vn="Bộ 1-TOP 10P Gia Đình Tiêu Chuẩn" data-en="1-TOP 10P Family Essential Set">Bộ 1-TOP 10P Gia Đình Tiêu Chuẩn</h3>
+        <div class="daily-mat" data-vn="Chất liệu: SK Ecozen · BPA Free (-20°C~110°C)" data-en="Material: SK Ecozen · BPA Free (-20°C~110°C)">Chất liệu: SK Ecozen · BPA Free (-20°C~110°C)</div>
+        <div class="daily-price-row">
+          <span class="daily-disc">22%</span>
+          <span class="daily-price">732.000đ</span>
+          <span class="daily-msrp">940.000đ</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="daily-card">
+      <div class="daily-thumb">
+        <img src="img/sku-5p.jpg" alt="Bộ 1-TOP 5P SK Ecozen">
+        <span class="daily-badge" data-vn="Trải nghiệm 5P" data-en="Starter 5P">Trải nghiệm 5P</span>
+      </div>
+      <button type="button" class="daily-add-bar js-add" data-id="5p" data-name="Bộ 1-TOP 5P (SK Ecozen)" data-price="389000" data-vn="+ Thêm vào giỏ" data-en="+ Add to Cart">+ Thêm vào giỏ</button>
+      <div class="daily-meta">
+        <h3 class="daily-name" data-vn="Bộ 1-TOP 5P Meal-Prep &amp; Độc Thân" data-en="1-TOP 5P Starter &amp; Meal-Prep Set">Bộ 1-TOP 5P Meal-Prep &amp; Độc Thân</h3>
+        <div class="daily-mat" data-vn="Chất liệu: SK Ecozen · BPA Free" data-en="Material: SK Ecozen · BPA Free">Chất liệu: SK Ecozen · BPA Free</div>
+        <div class="daily-price-row">
+          <span class="daily-disc">19%</span>
+          <span class="daily-price">389.000đ</span>
+          <span class="daily-msrp">480.000đ</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="daily-card">
+      <div class="daily-thumb">
+        <img src="img/sku-20p.jpg" alt="Bộ 1-TOP 20P SK Ecozen">
+        <span class="daily-badge" data-vn="Đồng bộ 20P" data-en="Full Pantry 20P">Đồng bộ 20P</span>
+      </div>
+      <button type="button" class="daily-add-bar js-add" data-id="20p" data-name="Bộ 1-TOP 20P (SK Ecozen)" data-price="1390000" data-vn="+ Thêm vào giỏ" data-en="+ Add to Cart">+ Thêm vào giỏ</button>
+      <div class="daily-meta">
+        <h3 class="daily-name" data-vn="Bộ 1-TOP 20P Toàn Bếp &amp; Quà Tân Gia" data-en="1-TOP 20P Full Kitchen System">Bộ 1-TOP 20P Toàn Bếp &amp; Quà Tân Gia</h3>
+        <div class="daily-mat" data-vn="Chất liệu: SK Ecozen · BPA Free" data-en="Material: SK Ecozen · BPA Free">Chất liệu: SK Ecozen · BPA Free</div>
+        <div class="daily-price-row">
+          <span class="daily-disc">25%</span>
+          <span class="daily-price">1.390.000đ</span>
+          <span class="daily-msrp">1.850.000đ</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="daily-card">
+      <div class="daily-thumb">
+        <img src="img/sku-ot12.jpg" alt="Hũ Gia Vị OT-12 BPA Free PP">
+        <span class="daily-badge pp" data-vn="BPA Free PP" data-en="BPA Free PP">BPA Free PP</span>
+      </div>
+      <button type="button" class="daily-add-bar js-add" data-id="ot12" data-name="Hũ Gia Vị 1-TOP OT-12 (BPA Free PP)" data-price="159000" data-vn="+ Thêm vào giỏ" data-en="+ Add to Cart">+ Thêm vào giỏ</button>
+      <div class="daily-meta">
+        <h3 class="daily-name" data-vn="Hũ Gia Vị 1 Chạm 1-TOP OT-12" data-en="1-TOP OT-12 One-Touch Spice Jar">Hũ Gia Vị 1 Chạm 1-TOP OT-12</h3>
+        <div class="daily-mat pp" data-vn="Chất liệu riêng: BPA Free PP nguyên sinh" data-en="Dedicated Material: Virgin BPA Free PP">Chất liệu riêng: BPA Free PP nguyên sinh</div>
+        <div class="daily-price-row">
+          <span class="daily-disc">16%</span>
+          <span class="daily-price">159.000đ</span>
+          <span class="daily-msrp">190.000đ</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="trust-strip" id="trust">
+  <div class="trust-grid">
+    <div class="trust-card">
+      <img src="img/feat-lock.jpg" alt="Khóa 1 giây">
+      <div>
+        <h3 data-vn="Khóa Tự Động 1 Giây" data-en="1-Second Auto-Lock">Khóa Tự Động 1 Giây</h3>
+        <p data-vn="Không còn cảnh ấn gãy tai gài 4 cạnh khi tay đang ướt." data-en="Snap shut with one touch—no brittle 4-side clips.">Không còn cảnh ấn gãy tai gài 4 cạnh khi tay đang ướt.</p>
+      </div>
+    </div>
+    <div class="trust-card">
+      <img src="img/feat-truss.jpg" alt="Khung Truss">
+      <div>
+        <h3 data-vn="Khung Truss 6 Góc &amp; Viền 2mm" data-en="Hex Truss &amp; 2mm Precision Rim">Khung Truss 6 Góc &amp; Viền 2mm</h3>
+        <p data-vn="Tăng cứng chịu lực và chống biến dạng ở 110°C máy rửa chén." data-en="Reinforced ribs engineered for 110°C dishwasher cycles.">Tăng cứng chịu lực và chống biến dạng ở 110°C máy rửa chén.</p>
+      </div>
+    </div>
+    <div class="trust-card">
+      <img src="img/feat-rim.jpg" alt="Quatest 1">
+      <div>
+        <h3 data-vn="Quatest 1 Đạt 5/5 Hạng Mục" data-en="Quatest 1 Certified 5/5">Quatest 1 Đạt 5/5 Hạng Mục</h3>
+        <p data-vn="Minh bạch kiểm định an toàn thực phẩm Việt Nam &amp; tem phụ 893." data-en="Verified Vietnam food-contact safety &amp; official 893 labeling.">Minh bạch kiểm định an toàn thực phẩm Việt Nam &amp; tem phụ 893.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="quiz-band" id="quiz">
+  <div class="quiz-panel">
+    <h2 class="sec-title" data-vn="Tư Vấn Chọn Bộ Trong 30 Giây" data-en="30-Second Kitchen Set Finder">Tư Vấn Chọn Bộ Trong 30 Giây</h2>
+    <div class="q-lbl" data-vn="1. Quy mô bữa ăn gia đình?" data-en="1. Household size?">1. Quy mô bữa ăn gia đình?</div>
+    <div class="q-opts">
+      <button type="button" class="js-qbtn" data-qk="size" data-qv="1-2" data-vn="1–2 người" data-en="1–2 People">1–2 người</button>
+      <button type="button" class="js-qbtn active" data-qk="size" data-qv="3-4" data-vn="3–4 người" data-en="3–4 People">3–4 người</button>
+      <button type="button" class="js-qbtn" data-qk="size" data-qv="5+" data-vn="Gia đình lớn" data-en="Large Family">Gia đình lớn</button>
+    </div>
+    <div class="q-lbl" data-vn="2. Nhu cầu sử dụng chính?" data-en="2. Primary storage focus?">2. Nhu cầu sử dụng chính?</div>
+    <div class="q-opts">
+      <button type="button" class="js-qbtn active" data-qk="use" data-qv="fridge" data-vn="Xếp tủ lạnh 2X" data-en="2X Fridge">Xếp tủ lạnh 2X</button>
+      <button type="button" class="js-qbtn" data-qk="use" data-qv="spice" data-vn="Gia vị (OT-12)" data-en="Spices (OT-12)">Gia vị (OT-12)</button>
+      <button type="button" class="js-qbtn" data-qk="use" data-qv="lunch" data-vn="Cơm văn phòng" data-en="Lunch Prep">Cơm văn phòng</button>
+    </div>
+    <div class="q-lbl" data-vn="3. Ngân sách ưu tiên?" data-en="3. Preferred tier?">3. Ngân sách ưu tiên?</div>
+    <div class="q-opts">
+      <button type="button" class="js-qbtn" data-qk="budget" data-qv="low" data-vn="Dưới 400.000đ" data-en="Under 400k">Dưới 400.000đ</button>
+      <button type="button" class="js-qbtn active" data-qk="budget" data-qv="mid" data-vn="Khoảng 700.000đ" data-en="Around 700k">Khoảng 700.000đ</button>
+      <button type="button" class="js-qbtn" data-qk="budget" data-qv="full" data-vn="Trọn bộ 20P" data-en="Full 20P">Trọn bộ 20P</button>
+    </div>
+    <div class="q-rec">
+      <strong id="quiz-rec-title">Bộ 1-TOP 10P Chủ Lực — 732.000đ</strong>
+      <span id="quiz-rec-desc">SK Ecozen · Khóa 1 giây + xếp chồng gấp đôi cho gia đình 3–4 người.</span>
+    </div>
+    <button type="button" class="daily-add-bar" id="quiz-add-btn" style="background:#e11d48;color:#fff;border-color:#e11d48;border-radius:8px;margin-top:16px;" data-vn="Thêm Bộ Gợi Ý Vào Giỏ" data-en="Add Recommended Set">Thêm Bộ Gợi Ý Vào Giỏ</button>
+  </div>
+
+  <div id="reels">
+    <h2 class="sec-title" data-vn="Trải Nghiệm Thực Tế (9:16)" data-en="Real Household Clips (9:16)">Trải Nghiệm Thực Tế (9:16)</h2>
+    <p class="sec-sub" data-vn="Tổng hợp clip sử dụng từ bếp gia đình Việt Nam &amp; Hàn Quốc." data-en="Real kitchen test clips across microwave, freezer, and gasket cleaning.">Tổng hợp clip sử dụng từ bếp gia đình Việt Nam &amp; Hàn Quốc.</p>
+    <div class="honest-bar" data-vn="[Bố cục hiển thị đánh giá sau khi tích lũy phản hồi thực tế]" data-en="[Review display layout example — verified ratings appear post-launch]">[Bố cục hiển thị đánh giá sau khi tích lũy phản hồi thực tế]</div>
+    <div class="reels-4" style="margin-top:20px;">
+      <div class="reel-item"><img src="img/reel-1.jpg" alt="Ấn nắp 1 giây"><div class="reel-cap" data-vn="Ấn nắp khóa 1 giây" data-en="1s Push Lock">Ấn nắp khóa 1 giây</div></div>
+      <div class="reel-item"><img src="img/reel-2.jpg" alt="Tháo gioăng vệ sinh"><div class="reel-cap" data-vn="Tháo gioăng rửa sạch" data-en="Easy-Pull Gasket">Tháo gioăng rửa sạch</div></div>
+      <div class="reel-item"><img src="img/reel-3.jpg" alt="OT-12 PP gia vị"><div class="reel-cap" data-vn="OT-12 (BPA Free PP)" data-en="OT-12 Spice Jar">OT-12 (BPA Free PP)</div></div>
+      <div class="reel-item"><img src="img/reel-4.jpg" alt="Xếp gọn tủ lạnh"><div class="reel-cap" data-vn="Tủ lạnh gọn gấp 2" data-en="2X Fridge Order">Tủ lạnh gọn gấp 2</div></div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer-k">
+  <div class="footer-in">
+    <div><strong>1-TOP VIETNAM OFFICIAL</strong> · <span data-vn="Tuân thủ quy định khai báo thương mại điện tử hiện hành của Bộ Công Thương (BCT)" data-en="Compliant with current Vietnam Ministry of Industry &amp; Trade (BCT) e-commerce rules">Tuân thủ quy định khai báo thương mại điện tử hiện hành của Bộ Công Thương (BCT)</span></div>
+    <div data-vn="COD Nhận Hàng · VietQR · MoMo · SK Ecozen (5P/10P/20P) &amp; BPA Free PP (OT-12)" data-en="COD · VietQR · MoMo · SK Ecozen (5P/10P/20P) &amp; BPA Free PP (OT-12)">COD Nhận Hàng · VietQR · MoMo · SK Ecozen (5P/10P/20P) &amp; BPA Free PP (OT-12)</div>
+  </div>
+</footer>
+
+<div class="b2c-backdrop" id="cart-backdrop"></div>
+<aside class="b2c-drawer" id="cart-drawer" aria-label="Giỏ hàng 1-TOP">
+  <div class="drawer-head">
+    <strong data-vn="Giỏ Hàng 1-TOP" data-en="1-TOP Cart">Giỏ Hàng 1-TOP</strong>
+    <button type="button" id="cart-close" aria-label="Close">&times;</button>
+  </div>
+  <div class="drawer-body" id="cart-items"></div>
+  <div class="drawer-foot">
+    <div class="drawer-total-row">
+      <span data-vn="Tạm tính" data-en="Subtotal">Tạm tính</span>
+      <strong id="cart-subtotal">0đ</strong>
+    </div>
+    <p class="drawer-pay-note" data-vn="Thanh toán nội địa: COD Nhận Hàng · VietQR · MoMo" data-en="Local Checkout: COD · VietQR · MoMo">Thanh toán nội địa: COD Nhận Hàng · VietQR · MoMo</p>
+    <button type="button" class="drawer-checkout-btn" id="checkout-btn" data-vn="Xác Nhận Đặt Hàng (Demo)" data-en="Place Order (Demo)">Xác Nhận Đặt Hàng (Demo)</button>
+  </div>
+</aside>
+<style>
+.b2c-backdrop { position:fixed; inset:0; background:rgba(15,23,42,0.52); z-index:9998; display:none; }
+.b2c-backdrop.open { display:block; }
+.b2c-drawer { position:fixed; top:0; right:-440px; width:100%; max-width:420px; height:100vh; background:#fff; z-index:9999; transition:right .28s ease; display:flex; flex-direction:column; box-shadow:-10px 0 36px rgba(15,23,42,.18); }
+.b2c-drawer.open { right:0; }
+.drawer-head { padding:20px 24px; border-bottom:1px solid #e5e7eb; display:flex; align-items:center; justify-content:space-between; font-size:20px; color:#0f172a; }
+.drawer-head button { border:0; background:none; font-size:28px; cursor:pointer; color:#0f172a; line-height:1; }
+.drawer-body { padding:18px 24px; flex:1; overflow-y:auto; }
+.drawer-line { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:14px 0; border-bottom:1px solid #f1f5f9; }
+.drawer-line-title { font-size:16.5px; font-weight:700; color:#0f172a; }
+.drawer-line-price { font-size:15px; color:#475569; }
+.drawer-qty { display:flex; align-items:center; gap:8px; }
+.drawer-qty button { width:30px; height:30px; border:1px solid #cbd5e1; background:#fff; font-weight:700; font-size:16px; cursor:pointer; border-radius:6px; }
+.drawer-qty span { min-width:18px; text-align:center; font-weight:700; font-size:16px; }
+.drawer-foot { padding:20px 24px; border-top:1px solid #e5e7eb; background:#f8fafc; }
+.drawer-total-row { display:flex; justify-content:space-between; align-items:center; font-size:18px; margin-bottom:8px; }
+.drawer-total-row strong { font-size:26px; color:#dc2626; }
+.drawer-pay-note { font-size:14.5px; color:#475569; margin:0 0 14px; }
+.drawer-checkout-btn { width:100%; border:0; padding:15px; background:#111827; color:#fff; font-size:16.5px; font-weight:700; border-radius:8px; cursor:pointer; }
+</style>
+<script>
+(function(){
+  var lang = 'vn';
+  var cart = { '10p': { name: 'Bộ 1-TOP 10P (SK Ecozen)', price: 732000, qty: 1 } };
+  var qState = { size: '3-4', use: 'fridge', budget: 'mid' };
+  var recKey = '10p';
+  var recMap = {
+    'ot12': { id:'ot12', price:159000, name:'Hũ Gia Vị OT-12 (BPA Free PP)', t_vn:'Hũ Gia Vị 1-TOP OT-12 — 159.000đ', d_vn:'Chất liệu BPA Free PP nguyên sinh · Nắp bật 1 chạm cho kệ bếp.', t_en:'OT-12 Spice Jar (BPA Free PP) — 159.000đ', d_en:'Virgin BPA Free PP body with one-touch lid.' },
+    '5p':   { id:'5p',   price:389000, name:'Bộ 1-TOP 5P (SK Ecozen)',       t_vn:'Bộ 1-TOP 5P Khởi Đầu — 389.000đ', d_vn:'SK Ecozen BPA Free · Gọn nhẹ cho meal-prep 1–2 người.', t_en:'1-TOP 5P Starter (SK Ecozen) — 389.000đ', d_en:'SK Ecozen crystal-clear set for 1–2 person prep.' },
+    '10p':  { id:'10p',  price:732000, name:'Bộ 1-TOP 10P (SK Ecozen)',      t_vn:'Bộ 1-TOP 10P Chủ Lực — 732.000đ', d_vn:'SK Ecozen · Khóa 1 giây + xếp chồng gấp đôi cho gia đình 3–4 người.', t_en:'1-TOP 10P Flagship (SK Ecozen) — 732.000đ', d_en:'Flagship 1-sec auto-lock & 2X stacking for 3–4 person families.' },
+    '20p':  { id:'20p',  price:1390000,name:'Bộ 1-TOP 20P (SK Ecozen)',      t_vn:'Bộ 1-TOP 20P Toàn Bếp — 1.390.000đ', d_vn:'Đồng bộ toàn bộ tủ lạnh & hộp quà tân gia chính hãng.', t_en:'1-TOP 20P Full Pantry (SK Ecozen) — 1.390.000đ', d_en:'Complete kitchen storage system & housewarming gift box.' }
+  };
+
+  function fmt(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.') + 'đ'; }
+  function toast(msg){
+    var el = document.createElement('div');
+    el.textContent = msg;
+    el.style.cssText = 'position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:99999;background:#0f172a;color:#fff;padding:14px 24px;border-radius:999px;font-size:15.5px;font-weight:700;box-shadow:0 12px 32px rgba(0,0,0,.28);';
+    document.body.appendChild(el);
+    setTimeout(function(){ if(el.parentNode) el.parentNode.removeChild(el); }, 3000);
+  }
+  function renderCart(){
+    var cnt = 0, sum = 0, h = '';
+    Object.keys(cart).forEach(function(k){
+      var it = cart[k]; if(!it || it.qty <= 0) return;
+      cnt += it.qty; sum += it.qty * it.price;
+      h += '<div class="drawer-line"><div><div class="drawer-line-title">'+it.name+'</div><div class="drawer-line-price">'+fmt(it.price)+'</div></div>' +
+           '<div class="drawer-qty"><button type="button" data-cact="dec" data-cid="'+k+'">-</button><span>'+it.qty+'</span><button type="button" data-cact="inc" data-cid="'+k+'">+</button></div></div>';
+    });
+    if(!h) h = '<p style="color:#64748b;padding:24px 0;font-size:16px;">' + (lang==='en'?'Your cart is empty.':'Giỏ hàng đang trống.') + '</p>';
+    document.querySelectorAll('.js-cart-cnt').forEach(function(e){ e.textContent = String(cnt); });
+    document.querySelectorAll('.js-cart-sum').forEach(function(e){ e.textContent = fmt(sum); });
+    document.getElementById('cart-items').innerHTML = h;
+    document.getElementById('cart-subtotal').textContent = fmt(sum);
+  }
+  function openCart(){ document.getElementById('cart-backdrop').classList.add('open'); document.getElementById('cart-drawer').classList.add('open'); }
+  function closeCart(){ document.getElementById('cart-backdrop').classList.remove('open'); document.getElementById('cart-drawer').classList.remove('open'); }
+  function updateQuiz(){
+    if(qState.use==='spice') recKey='ot12';
+    else if(qState.budget==='full' || qState.size==='5+') recKey='20p';
+    else if(qState.budget==='low' || qState.size==='1-2') recKey='5p';
+    else recKey='10p';
+    var r = recMap[recKey];
+    var rt = document.getElementById('quiz-rec-title'), rd = document.getElementById('quiz-rec-desc');
+    if(rt) rt.textContent = (lang==='en') ? r.t_en : r.t_vn;
+    if(rd) rd.textContent = (lang==='en') ? r.d_en : r.d_vn;
+  }
+  window.setB2CLang = function(l){
+    lang = (l==='en') ? 'en' : 'vn';
+    document.documentElement.lang = (lang==='en') ? 'en' : 'vi';
+    document.querySelectorAll('[data-lang-btn]').forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-lang-btn')===lang); });
+    document.querySelectorAll('[data-' + lang + ']').forEach(function(el){ el.innerHTML = el.getAttribute('data-' + lang); });
+    document.querySelectorAll('[data-ph-' + lang + ']').forEach(function(el){ el.placeholder = el.getAttribute('data-ph-' + lang); });
+    updateQuiz(); renderCart();
+  };
+  document.addEventListener('click', function(e){
+    var add = e.target.closest('.js-add');
+    if(add){
+      e.preventDefault();
+      var id = add.getAttribute('data-id'), nm = add.getAttribute('data-name'), pr = parseInt(add.getAttribute('data-price')||'0',10);
+      if(!cart[id]) cart[id] = { name:nm, price:pr, qty:0 };
+      cart[id].qty += 1; renderCart(); openCart(); return;
+    }
+    if(e.target.closest('.js-open-cart')){ e.preventDefault(); openCart(); return; }
+    var cq = e.target.closest('[data-cact]');
+    if(cq){
+      var cid = cq.getAttribute('data-cid'), act = cq.getAttribute('data-cact');
+      if(cart[cid]){ cart[cid].qty += (act==='inc'?1:-1); if(cart[cid].qty<=0) delete cart[cid]; renderCart(); }
+      return;
+    }
+    var qb = e.target.closest('.js-qbtn');
+    if(qb){
+      var qk = qb.getAttribute('data-qk'), qv = qb.getAttribute('data-qv');
+      qb.parentElement.querySelectorAll('.js-qbtn').forEach(function(b){ b.classList.remove('active'); });
+      qb.classList.add('active'); qState[qk]=qv; updateQuiz(); return;
+    }
+    var sw = e.target.closest('.js-swatch');
+    if(sw){
+      sw.parentElement.querySelectorAll('.js-swatch').forEach(function(s){ s.classList.remove('active'); });
+      sw.classList.add('active');
+      var lbl = sw.getAttribute('data-color');
+      var target = sw.closest('[data-card]').querySelector('.js-swatch-label');
+      if(target && lbl) target.textContent = lbl;
+    }
+    var tb = e.target.closest('.js-cat-tab');
+    if(tb){
+      tb.parentElement.querySelectorAll('.js-cat-tab').forEach(function(t){ t.classList.remove('active'); });
+      tb.classList.add('active');
+      var f = tb.getAttribute('data-cat');
+      document.querySelectorAll('[data-pcat]').forEach(function(c){
+        c.style.display = (f==='all' || c.getAttribute('data-pcat')===f) ? '' : 'none';
+      });
+    }
+  });
+  document.getElementById('cart-backdrop').addEventListener('click', closeCart);
+  document.getElementById('cart-close').addEventListener('click', closeCart);
+  document.getElementById('checkout-btn').addEventListener('click', function(){
+    closeCart();
+    toast(lang==='en' ? 'Demo Checkout Ready — COD / VietQR / MoMo active at launch.' : 'Đã ghi nhận đơn Demo — Kết nối COD / VietQR / MoMo khi vận hành.');
+  });
+  var qadd = document.getElementById('quiz-add-btn');
+  if(qadd) qadd.addEventListener('click', function(){
+    var r = recMap[recKey];
+    if(!cart[r.id]) cart[r.id] = { name:r.name, price:r.price, qty:0 };
+    cart[r.id].qty += 1; renderCart(); openCart();
+  });
+  renderCart(); updateQuiz();
+})();
+</script>
+
+</body>
+</html>

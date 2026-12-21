@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>1-TOP · IMT-VINA 웹사이트 시안 20종 통합 비교 갤러리</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;700;800&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0; background: #f8fafc; color: #0f172a; font-size: 16.5px; line-height: 1.65;
+  font-family: 'Pretendard Variable', 'Plus Jakarta Sans', 'Be Vietnam Pro', sans-serif;
+  word-break: keep-all;
+}
+.top-header { background: #0f172a; color: #f8fafc; padding: 36px 28px; }
+.top-in { max-width: 1440px; margin: 0 auto; display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 20px; }
+.top-eyebrow { font-size: 15px; font-weight: 700; color: #38bdf8; letter-spacing: 0.06em; margin-bottom: 8px; }
+.top-h1 { font-size: 38px; font-weight: 800; margin: 0 0 8px; line-height: 1.22; }
+.top-sub { font-size: 17px; color: #cbd5e1; margin: 0; }
+.filter-bar { max-width: 1440px; margin: 28px auto 0; padding: 0 28px; display: flex; gap: 12px; flex-wrap: wrap; }
+.f-btn { border: 1.5px solid #cbd5e1; background: #fff; color: #1e293b; padding: 11px 22px; border-radius: 999px; font-size: 16px; font-weight: 800; cursor: pointer; }
+.f-btn.active { background: #0f172a; color: #fff; border-color: #0f172a; }
+.grid-wrap { max-width: 1440px; margin: 28px auto 64px; padding: 0 28px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.g-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 8px 24px rgba(15,23,42,.05); transition: transform .2s, box-shadow .2s; }
+.g-card:hover { transform: translateY(-3px); box-shadow: 0 18px 36px rgba(15,23,42,.10); }
+.g-thumb { position: relative; display: block; aspect-ratio: 16 / 10; background: #e2e8f0; overflow: hidden; }
+.g-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+.g-code { position: absolute; top: 14px; left: 14px; padding: 6px 14px; border-radius: 999px; font-size: 14.5px; font-weight: 800; color: #fff; }
+.badge-b2c { background: #dc2626; }
+.badge-b2b { background: #1d4ed8; }
+.g-body { padding: 22px 24px; flex: 1; display: flex; flex-direction: column; }
+.g-body h3 { font-size: 20px; font-weight: 800; margin: 0 0 8px; color: #0f172a; line-height: 1.35; }
+.g-body p { font-size: 15.5px; color: #475569; margin: 0 0 14px; }
+.lang-quick { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+.lang-quick a { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; padding: 5px 11px; border-radius: 6px; font-size: 14px; font-weight: 700; text-decoration: none; }
+.lang-quick a:hover { background: #1d4ed8; color: #fff; }
+.tag-vn { background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; padding: 5px 11px; border-radius: 6px; font-size: 14px; font-weight: 700; }
+.g-foot { margin-top: auto; }
+.g-open-btn { display: block; text-align: center; background: #0f172a; color: #fff; padding: 13px 18px; border-radius: 10px; font-size: 16px; font-weight: 700; text-decoration: none; }
+.g-open-btn:hover { background: #1d4ed8; }
+.gal-footer { background: #fff; border-top: 1px solid #e2e8f0; padding: 28px; text-align: center; font-size: 15px; color: #475569; }
+@media (max-width: 1120px) { .grid-wrap { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 720px) { .grid-wrap { grid-template-columns: 1fr; } .top-h1 { font-size: 28px; } }
+</style>
+</head>
+<body>
+<header class="top-header">
+  <div class="top-in">
+    <div>
+      <div class="top-eyebrow">1-TOP VIETNAM B2C &amp; IMT-VINA B2B SHOWROOM COMPARISON</div>
+      <h1 class="top-h1">웹사이트 시안 20종 통합 비교 갤러리</h1>
+      <p class="top-sub">기존 시안 12종(db1~6 / df1~6)과 신규 추가 8종(db7~10 / df7~10)을 실제 썸네일 미리보기와 함께 한눈에 비교해 선택하세요.</p>
+    </div>
+  </div>
+</header>
+
+<div class="filter-bar">
+  <button type="button" class="f-btn active" data-flt="ALL">전체 시안 20종</button>
+  <button type="button" class="f-btn" data-flt="NEW">신규 추가 8종 (db7~10 · df7~10)</button>
+  <button type="button" class="f-btn" data-flt="B2C">베트남 B2C 쇼핑몰 10종 (db1 ~ db10)</button>
+  <button type="button" class="f-btn" data-flt="B2B">베트남 공장 B2B 쇼룸 10종 (df1 ~ df10)</button>
+</div>
+
+<main class="grid-wrap">
+  
+      <article class="g-card" data-kind="B2C" data-new="0">
+        <a href="https://gosu11223344-cpu.github.io/vela-briefs/db1-8f2a9c41e7b0/" target="_blank" rel="noopener" class="g-thumb">
+          <img src="img/db1.jpg" alt="db1 미리보기">
+          <span class="g-code badge-b2c">DB1 · B2C</span>
+        </a>
+        <div class="g-body">
+          <h3>1안 · 자체 벤치마크 결합 (Sillymann+Dailyncook 1차)</h3>
+          <p>풀블리드 히어로 + 무테두리 1:1 상품 카드 + 30초 추천 퀴즈</p>
+          <div class="lang-quick"><span class="tag-vn">VN/EN · Cart · 30s Quiz · Quatest 1</span></div>
+          <div class="g-foot">
+            <a href="https://gosu11223344-cpu.github.io/vela-briefs/db1-8f2a9c41e7b0/" target="_blank" rel="noopener" class="g-open-btn">DB1 실제 화면 열기 &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="g-card" data-kind="B2C" data-new="0">
+        <a href="https://gosu11223344-cpu.github.io/vela-briefs/db2-9c4e71a2b5d8/" target="_blank" rel="noopener" class="g-thumb">
+          <img src="img/db2.jpg" alt="db2 미리보기">
+          <span class="g-code badge-b2c">DB2 · B2C</span>
+        </a>
+        <div class="g-body">
+          <h3>2안 · 원본 템플릿 직접 이식 (malefashion)</h3>
+          <p>상용 부티크 CSS/JS 원형 유지 + 룩북 배너 + MixItUp 8종 그리드</p>
+          <div class="lang-quick"><span class="tag-vn">VN/EN · Cart · 30s Quiz · Quatest 1</span></div>
+          <div class="g-foot">
+            <a href="https://gosu11223344-cpu.github.io/vela-briefs/db2-9c4e71a2b5d8/" target="_blank" rel="noopener" class="g-open-btn">DB2 실제 화면 열기 &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="g-card" data-kind="B2C" data-new="0">
+        <a href="https://gosu11223344-cpu.github.io/vela-briefs/db3-7a1c4e92b0f5/" target="_blank" rel="noopener" class="g-thumb">
+          <img src="img/db3.jpg" alt="db3 미리보기">
+          <span class="g-code badge-b2c">DB3 · B2C</span>
+        </a>
+        <div class="g-body">
+          <h3>3안 · 실리만 + 데일리앤쿡 한국 모던 컬러 키친</h3>
+          <p>상단 쿠폰 바 + 100vw 실리만 히어로 + 데일리앤쿡 4열 할인율·담기바 카드</p>
+          <div class="lang-quick"><span class="tag-vn">VN/EN · Cart · 30s Quiz · Quatest 1</span></div>
+          <div class="g-foot">
+            <a href="https://gosu11223344-cpu.github.io/vela-briefs/db3-7a1c4e92b0f5/" target="_blank" rel="noopener" class="g-open-btn">DB3 실제 화면 열기 &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="g-card" data-kind="B2C" data-new="0">
+        <a href="https://gosu11223344-cpu.github.io/vela-briefs/db4-3e8b6d21c9a4/" target="_blank" rel="noopener" class="g-thumb">
+          <img src="img/db4.jpg" alt="db4 미리보기">
+          <span class="g-code badge-b2c">DB4 · B2C</span>
+        </a>
+        <div class="g-body">
+          <h3>4안 · 아워플레이스(FromOurPlace) 글로벌 바이럴 키친</h3>
+          <p>테라코타·에스프레소 + 24px 라운드 2열 스토리 비교 블록 + 컬러 스와치</p>
+          <div class="lang-quick"><span class="tag-vn">VN/EN · Cart · 30s Quiz · Quatest 1</span></div>
+          <div class="g-foot">
+            <a href="https://gosu11223344-cpu.github.io/vela-briefs/db4-3e8b6d21c9a4/" target="_blank" rel="noopener" class="g-open-btn">DB4 실제 화면 열기 &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="g-card" data-kind="B2C" data-new="0">
+        <a href="https://gosu11223344-cpu.github.io/vela-briefs/db5-5f2a9d84e1c7/" target="_blank" rel="noopener" class="g-thumb">
+          <img src="img/db5.jpg" alt="db5 미리보기">
+          <span class="g-code badge-b2c">DB5 · B2C</span>
+        </a>
+        <div class="g-body">
+          <h3>5안 · 락앤락 공식몰 1군 플래그십 (LocknLock Mall)</h3>
+          <p>50/50 비대칭 스플릿 히어로 + 5개 원형 카테고리 아이콘 + 아이스블루 카드</p>
+          <div class="lang-quick"><span class="tag-vn">VN/EN · Cart · 30s Quiz · Quatest 1</span></div>
+          <div class="g-foot">
+            <a href="https://gosu11223344-cpu.github.io/vela-briefs/db5-5f2a9d84e1c7/" target="_blank" rel="noopener" class="g-open-btn">DB5 실제 화면 열기 &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="g-card" data-kind="B2C" data-new="0">
+        <a href="https://gosu11223344-cpu.github.io/vela-briefs/db6-9b4e1c73a8d2/" target="_blank" rel="noopener" class="g-thumb">
+          <img src="img/db6.jpg" alt="db6 미리보기">
+          <span class="g-code badge-b2c">DB6 · B2C</span>
+        </a>
+        <div class="g-body">
+          <h3>6안 · 네오플램 K-리빙 홈 편집샵 (Seoul Select)</h3>
+          <p>중앙 워드마크 헤더 + 햇살 오트밀 히어로 + 넉넉한 여백의 3열 리빙 큐레이션</p>
+          <div class="lang-quick"><span class="tag-vn">VN/EN · Cart · 30s Quiz · Quatest 1</span></div>
+          <div class="g-foot">
+            <a href="https://gosu11223344-cpu.github.io/vela-briefs/db6-9b4e1c73a8d2/" target="_blank" rel="noopener" class="g-open-btn">DB6 실제 화면 열기 &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="g-card" data-kind="B2C" data-new="1">
+        <a href="https://gosu11223344-cpu.github.io/vela-briefs/db7-1e9a4c82d5f3/" target="_blank" rel="noopener" class="g-thumb">
+          <img src="img/db7.jpg" alt="db7 미리보기">
+          <span class="g-code badge-b2c">DB7 · B2C</span>
+        </a>
+        <div class="g-body">
+          <h3>7안 · 즈윌링/르크루제 유럽 백화점 명품 키친 [신규]</h3>
+          <p>차콜·골드 하이엔드 히어로 + 순백 대비 + 신혼·집들이 2열 특대형 기프트 컬렉션</p>
+          <div class="lang-quick"><span class="tag-vn">VN/EN · Cart · 30s Quiz · Quatest 1</span></div>
+          <div class="g-foot">
+            <a href="https://gosu11223344-cpu.github.io/vela-briefs/db7-1e9a4c82d5f3/" target="_blank" rel="noopener" class="g-open-btn">DB7 실제 화면 열기 &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="g-card" data-kind="B2C" data-new="1">
+        <a href="https://gosu11223344-cpu.github.io/vela-briefs/db8-4b7d2f61a9e8/" target="_blank" rel="noopener" class="g-thumb">
+          <img src="img/db8.jpg" alt="db8 미리보기">
+          <span class="g-code badge-b2c">DB8 · B2C</span>
+        </a>
+        <div class="g-body">
+          <h3>8안 · 모노벤토 도시락·모듈 수납 번들픽커 [신규]</h3>
+          <p>세이지·크림·코랄 + 오토바이 출퇴근/냉장고 5P·10P·20P + OT-12 즉시 번들 조합기</p>
+          <div class="lang-quick"><span class="tag-vn">VN/EN · Cart · 30s Quiz · Quatest 1</span></div>
+          <div class="g-foot">
+            <a href="https://gosu11223344-cpu.github.io/vela-briefs/db8-4b7d2f61a9e8/" target="_blank" rel="noopener" class="g-open-btn">DB8 실제 화면 열기 &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="g-card" data-kind="B2C" data-new="1">
+        <a href="https://gosu11223344-cpu.github.io/vela-briefs/db9-8c3f1a54b2d7/" target="_blank" rel="noopener" class="g-thumb">
+          <img src="img/db9.jpg" alt="db9 미리보기">
+          <span class="g-code badge-b2c">DB9 · B2C</span>
+        </a>
+        <div class="g-body">
+          <h3>9안 · 29CM/오늘의집 좌측 고정 스플릿 매거진 [신규]</h3>
+          <p>좌측 45% Sticky 고정 비주얼 + 우측 55% 스크롤 카탈로그 & 9:16 룩북 그리드</p>
+          <div class="lang-quick"><span class="tag-vn">VN/EN · Cart · 30s Quiz · Quatest 1</span></div>
+          <div class="g-foot">
+            <a href="https://gosu11223344-cpu.github.io/vela-briefs/db9-8c3f1a54b2d7/" target="_blank" rel="noopener" class="g-open-btn">DB9 실제 화면 열기 &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="g-card" data-kind="B2C" data-new="1">
+        <a href="https://gosu11223344-cpu.github.io/vela-briefs/db10-6a2e9d38c1f4/" target="_blank" rel="noopener" class="g-thumb">
+          <img src="img/db10.jpg" alt="db10 미리보기">
+          <span class="g-code badge-b2c">DB10 · B2C</span>
+        </a>
+        <div class="g-body">
+          <h3>10안 · 발뮤다/다이슨 테크-키친 하드웨어 쇼케이스 [신규]</h3>
+          <p>다크↔화이트 풀스크린 4대 기구학 챕터(1초잠금·트러스·실리콘분리·내열) + 구매</p>
+          <div class="lang-quick"><span class="tag-vn">VN/EN · Cart · 30s Quiz · Quatest 1</span></div>
+          <div class="g-foot">
+            <a href="https://gosu11223344-cpu.github.io/vela-briefs/db10-6a2e9d38c1f4/" target="_blank" rel="noopener" class="g-open-btn">DB10 실제 화면 열기 &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="g-card" data-kind="B2B" data-new="0">
+        <a href="https://gosu11223344-cpu.github.io/vela-briefs/df1-3c7d5e19a4f2/" target="_blank" rel="noopener" class="g-thumb">
+          <img src="img/df1.jpg" alt="df1 미리보기">
+          <span class="g-code badge-b2b">DF1 · B2B</span>
+        </a>
+        <div class="g-body">
+          <h3>1안 · 자체 벤치마크 결합 (Protolabs+Keyence 1차)</h3>
+          <p>직각 스위스 그리드 + 설비 6종 + 6단계 공정 + 전시회 QR 패스</p>
+          <div class="lang-quick"><a href="https://gosu11223344-cpu.github.io/vela-briefs/df1-3c7d5e19a4f2/?lang=en" target="_blank" rel="noopener">EN</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/df1-3c7d5e19a4f2/?lang=kr" target="_blank" rel="noopener">KR (한국어)</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/df1-3c7d5e19a4f2/?lang=vn" target="_blank" rel="noopener">VN (Tiếng Việt)</a></div>
+          <div class="g-foot">
+            <a href="https://gosu11223344-cpu.github.io/vela-briefs/df1-3c7d5e19a4f2/" target="_blank" rel="noopener" class="g-open-btn">DF1 실제 화면 열기 &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="g-card" data-kind="B2B" data-new="0">
+        <a href="https://gosu11223344-cpu.github.io/vela-briefs/df2-6a1f83c9e2b4/" target="_blank" rel="noopener" class="g-thumb">
+          <img src="img/df2.jpg" alt="df2 미리보기">
+          <span class="g-code badge-b2b">DF2 · B2B</span>
+        </a>
+        <div class="g-body">
+          <h3>2안 · 원본 템플릿 직접 이식 (solartec Bootstrap 5)</h3>
+          <p>공장 실사 캐러셀 + 카운터 4대 지표 + 3트랙 Isotope 필터 포트폴리오</p>
+          <div class="lang-quick"><a href="https://gosu11223344-cpu.github.io/vela-briefs/df2-6a1f83c9e2b4/?lang=en" target="_blank" rel="noopener">EN</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/df2-6a1f83c9e2b4/?lang=kr" target="_blank" rel="noopener">KR (한국어)</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/df2-6a1f83c9e2b4/?lang=vn" target="_blank" rel="noopener">VN (Tiếng Việt)</a></div>
+          <div class="g-foot">
+            <a href="https://gosu11223344-cpu.github.io/vela-briefs/df2-6a1f83c9e2b4/" target="_blank" rel="noopener" class="g-open-btn">DF2 실제 화면 열기 &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="g-card" data-kind="B2B" data-new="0">
+        <a href="https://gosu11223344-cpu.github.io/vela-briefs/df3-2c9a7e41b6d8/" target="_blank" rel="noopener" class="g-thumb">
+          <img src="img/df3.jpg" alt="df3 미리보기">
+          <span class="g-code badge-b2b">DF3 · B2B</span>
+        </a>
+        <div class="g-body">
+          <h3>3안 · 키엔스/화낙 정통 공작기계·설비 카탈로그</h3>
+          <p>크림슨 포인트 + 실시간 설비 키워드 검색 + 3썸네일 스위처 + 공차 매트릭스</p>
+          <div class="lang-quick"><a href="https://gosu11223344-cpu.github.io/vela-briefs/df3-2c9a7e41b6d8/?lang=en" target="_blank" rel="noopener">EN</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/df3-2c9a7e41b6d8/?lang=kr" target="_blank" rel="noopener">KR (한국어)</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/df3-2c9a7e41b6d8/?lang=vn" target="_blank" rel="noopener">VN (Tiếng Việt)</a></div>
+          <div class="g-foot">
+            <a href="https://gosu11223344-cpu.github.io/vela-briefs/df3-2c9a7e41b6d8/" target="_blank" rel="noopener" class="g-open-btn">DF3 실제 화면 열기 &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="g-card" data-kind="B2B" data-new="0">
+        <a href="https://gosu11223344-cpu.github.io/vela-briefs/df4-8d3f5a12c7e9/" target="_blank" rel="noopener" class="g-thumb">
+          <img src="img/df4.jpg" alt="df4 미리보기">
+          <span class="g-code badge-b2b">DF4 · B2B</span>
+        </a>
+        <div class="g-body">
+          <h3>4안 · 픽티브/프로토랩스 실리콘밸리 디지털 RFQ 플랫폼</h3>
+          <p>민트 에메랄드 다크 히어로 + 4대 KPI 바 + 6단계 디지털 파이프라인 + 자동필터</p>
+          <div class="lang-quick"><a href="https://gosu11223344-cpu.github.io/vela-briefs/df4-8d3f5a12c7e9/?lang=en" target="_blank" rel="noopener">EN</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/df4-8d3f5a12c7e9/?lang=kr" target="_blank" rel="noopener">KR (한국어)</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/df4-8d3f5a12c7e9/?lang=vn" target="_blank" rel="noopener">VN (Tiếng Việt)</a></div>
+          <div class="g-foot">
+            <a href="https://gosu11223344-cpu.github.io/vela-briefs/df4-8d3f5a12c7e9/" target="_blank" rel="noopener" class="g-open-btn">DF4 실제 화면 열기 &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="g-card" data-kind="B2B" data-new="0">
+        <a href="https://gosu11223344-cpu.github.io/vela-briefs/df5-4a7e2b95d1c3/" target="_blank" rel="noopener" class="g-thumb">
+          <img src="img/df5.jpg" alt="df5 미리보기">
+          <span class="g-code badge-b2b">DF5 · B2B</span>
+        </a>
+        <div class="g-body">
+          <h3>5안 · 유신(Yushin) 일/한 대기업 오딧 친화형 네이비</h3>
+          <p>화이트 프레임 로얄 네이비 파노라마 + 4열 ISO 거버넌스 + 공식 오딧 도시에</p>
+          <div class="lang-quick"><a href="https://gosu11223344-cpu.github.io/vela-briefs/df5-4a7e2b95d1c3/?lang=en" target="_blank" rel="noopener">EN</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/df5-4a7e2b95d1c3/?lang=kr" target="_blank" rel="noopener">KR (한국어)</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/df5-4a7e2b95d1c3/?lang=vn" target="_blank" rel="noopener">VN (Tiếng Việt)</a></div>
+          <div class="g-foot">
+            <a href="https://gosu11223344-cpu.github.io/vela-briefs/df5-4a7e2b95d1c3/" target="_blank" rel="noopener" class="g-open-btn">DF5 실제 화면 열기 &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="g-card" data-kind="B2B" data-new="0">
+        <a href="https://gosu11223344-cpu.github.io/vela-briefs/df6-6f1b8c34e9a2/" target="_blank" rel="noopener" class="g-thumb">
+          <img src="img/df6.jpg" alt="df6 미리보기">
+          <span class="g-code badge-b2b">DF6 · B2B</span>
+        </a>
+        <div class="g-body">
+          <h3>6안 · 폼랩스(Formlabs) 블랙 &amp; 오렌지 초정밀 플래그십</h3>
+          <p>리얼블랙 배경 + 안전 오렌지 + 박스형 모노 스펙 태그 + -0.073mm 하이라이트</p>
+          <div class="lang-quick"><a href="https://gosu11223344-cpu.github.io/vela-briefs/df6-6f1b8c34e9a2/?lang=en" target="_blank" rel="noopener">EN</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/df6-6f1b8c34e9a2/?lang=kr" target="_blank" rel="noopener">KR (한국어)</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/df6-6f1b8c34e9a2/?lang=vn" target="_blank" rel="noopener">VN (Tiếng Việt)</a></div>
+          <div class="g-foot">
+            <a href="https://gosu11223344-cpu.github.io/vela-briefs/df6-6f1b8c34e9a2/" target="_blank" rel="noopener" class="g-open-btn">DF6 실제 화면 열기 &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="g-card" data-kind="B2B" data-new="1">
+        <a href="https://gosu11223344-cpu.github.io/vela-briefs/df7-3b8e1d94c6a2/" target="_blank" rel="noopener" class="g-thumb">
+          <img src="img/df7.jpg" alt="df7 미리보기">
+          <span class="g-code badge-b2b">DF7 · B2B</span>
+        </a>
+        <div class="g-body">
+          <h3>7안 · 미스미/맥마스터 초고밀도 스펙 시트 포털 [신규]</h3>
+          <p>좌측 68% 사출·유신·마키노·원료 스펙 테이블 + 우측 고정 Quick RFQ 대시보드</p>
+          <div class="lang-quick"><a href="https://gosu11223344-cpu.github.io/vela-briefs/df7-3b8e1d94c6a2/?lang=en" target="_blank" rel="noopener">EN</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/df7-3b8e1d94c6a2/?lang=kr" target="_blank" rel="noopener">KR (한국어)</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/df7-3b8e1d94c6a2/?lang=vn" target="_blank" rel="noopener">VN (Tiếng Việt)</a></div>
+          <div class="g-foot">
+            <a href="https://gosu11223344-cpu.github.io/vela-briefs/df7-3b8e1d94c6a2/" target="_blank" rel="noopener" class="g-open-btn">DF7 실제 화면 열기 &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="g-card" data-kind="B2B" data-new="1">
+        <a href="https://gosu11223344-cpu.github.io/vela-briefs/df8-7d2a5c19e4b8/" target="_blank" rel="noopener" class="g-thumb">
+          <img src="img/df8.jpg" alt="df8 미리보기">
+          <span class="g-code badge-b2b">DF8 · B2B</span>
+        </a>
+        <div class="g-body">
+          <h3>8안 · 우진플라임/LS엠트론 한국 상장 제조 대기업형 [신규]</h3>
+          <p>정통 네이비&화이트 와이드 + 직선 4대 역량 카드 + 5단계 이전 · Track 2 방화벽</p>
+          <div class="lang-quick"><a href="https://gosu11223344-cpu.github.io/vela-briefs/df8-7d2a5c19e4b8/?lang=en" target="_blank" rel="noopener">EN</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/df8-7d2a5c19e4b8/?lang=kr" target="_blank" rel="noopener">KR (한국어)</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/df8-7d2a5c19e4b8/?lang=vn" target="_blank" rel="noopener">VN (Tiếng Việt)</a></div>
+          <div class="g-foot">
+            <a href="https://gosu11223344-cpu.github.io/vela-briefs/df8-7d2a5c19e4b8/" target="_blank" rel="noopener" class="g-open-btn">DF8 실제 화면 열기 &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="g-card" data-kind="B2B" data-new="1">
+        <a href="https://gosu11223344-cpu.github.io/vela-briefs/df9-5e1c8a43b7d6/" target="_blank" rel="noopener" class="g-thumb">
+          <img src="img/df9.jpg" alt="df9 미리보기">
+          <span class="g-code badge-b2b">DF9 · B2B</span>
+        </a>
+        <div class="g-body">
+          <h3>9안 · 보쉬 렉스로스 독일 인더스트리 4.0 벤토 그리드 [신규]</h3>
+          <p>화이트/쿨그레이 4열 비대칭 벤토 그리드(2x2/1x1/2x1) + 코발트·시안 라인 포인트</p>
+          <div class="lang-quick"><a href="https://gosu11223344-cpu.github.io/vela-briefs/df9-5e1c8a43b7d6/?lang=en" target="_blank" rel="noopener">EN</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/df9-5e1c8a43b7d6/?lang=kr" target="_blank" rel="noopener">KR (한국어)</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/df9-5e1c8a43b7d6/?lang=vn" target="_blank" rel="noopener">VN (Tiếng Việt)</a></div>
+          <div class="g-foot">
+            <a href="https://gosu11223344-cpu.github.io/vela-briefs/df9-5e1c8a43b7d6/" target="_blank" rel="noopener" class="g-open-btn">DF9 실제 화면 열기 &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="g-card" data-kind="B2B" data-new="1">
+        <a href="https://gosu11223344-cpu.github.io/vela-briefs/df10-9f4b2e67a1c5/" target="_blank" rel="noopener" class="g-thumb">
+          <img src="img/df10.jpg" alt="df10 미리보기">
+          <span class="g-code badge-b2b">DF10 · B2B</span>
+        </a>
+        <div class="g-body">
+          <h3>10안 · 자빌/플렉스 China+1 글로벌 공급망 엔터프라이즈 [신규]</h3>
+          <p>미드나잇 블루+에메랄드 · EVFTA 0%·US CBP 원산지 + 5대 바이어 오딧 PDF 카드</p>
+          <div class="lang-quick"><a href="https://gosu11223344-cpu.github.io/vela-briefs/df10-9f4b2e67a1c5/?lang=en" target="_blank" rel="noopener">EN</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/df10-9f4b2e67a1c5/?lang=kr" target="_blank" rel="noopener">KR (한국어)</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/df10-9f4b2e67a1c5/?lang=vn" target="_blank" rel="noopener">VN (Tiếng Việt)</a></div>
+          <div class="g-foot">
+            <a href="https://gosu11223344-cpu.github.io/vela-briefs/df10-9f4b2e67a1c5/" target="_blank" rel="noopener" class="g-open-btn">DF10 실제 화면 열기 &rarr;</a>
+          </div>
+        </div>
+      </article>
+</main>
+
+<footer class="gal-footer">
+  비공개 시안 비교 전용 링크 · 검색엔진 차단(noindex) · B2C 10종(1-TOP SK Ecozen / OT-12 PP 분리) · B2B 10종(IMT-VINA 3개국어 EN/KR/VN)
+</footer>
+
+<script>
+document.querySelectorAll('.f-btn').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    document.querySelectorAll('.f-btn').forEach(function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    var k = btn.getAttribute('data-flt');
+    document.querySelectorAll('.g-card').forEach(function(card){
+      var show = (k==='ALL') || (k==='NEW' && card.getAttribute('data-new')==='1') || (card.getAttribute('data-kind')===k);
+      card.style.display = show ? '' : 'none';
+    });
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
+<title>1-TOP ARCHIVE — 29CM &amp; Ohou.se Sticky Split Editorial Style (db9)</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: #ffffff; color: #09090b; font-size: 16.5px; line-height: 1.65;
+  font-family: 'Plus Jakarta Sans', 'Be Vietnam Pro', 'Pretendard Variable', sans-serif;
+  overflow-x: clip;
+}
+a { color: inherit; text-decoration: none; }
+.cm-header { position: sticky; top: 0; z-index: 95; background: rgba(255,255,255,0.96); backdrop-filter: blur(8px); border-bottom: 2px solid #09090b; }
+.cm-h-in { max-width: 1520px; margin: 0 auto; padding: 16px 32px; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.cm-logo { font-size: 26px; font-weight: 800; letter-spacing: -0.04em; }
+.cm-nav { display: flex; gap: 26px; font-size: 16px; font-weight: 700; }
+.cm-r { display: flex; align-items: center; gap: 10px; }
+.lang-btn { border: 1.5px solid #09090b; background: #fff; color: #09090b; padding: 5px 11px; font-size: 14px; font-weight: 800; cursor: pointer; }
+.lang-btn.active { background: #09090b; color: #fff; }
+.cm-bag { background: #09090b; color: #fff; border: 0; padding: 10px 18px; font-size: 15.5px; font-weight: 700; cursor: pointer; }
+/* True 45% Sticky Left + 55% Scrolling Right Editorial Split */
+.cm-split { max-width: 1520px; margin: 0 auto; display: grid; grid-template-columns: 45% 55%; align-items: start; }
+.cm-sticky-left { position: sticky; top: 74px; height: calc(100vh - 74px); overflow: hidden; background: #18181b; border-right: 2px solid #09090b; }
+.cm-sticky-left img { width: 100%; height: 100%; object-fit: cover; opacity: 0.76; display: block; }
+.cm-sticky-overlay { position: absolute; inset: 0; padding: 48px 40px; display: flex; flex-direction: column; justify-content: flex-end; background: linear-gradient(transparent 35%, rgba(9,9,11,0.88) 100%); color: #fff; }
+.cm-tag { border: 1.5px solid #fff; padding: 5px 14px; font-size: 14px; font-weight: 700; width: fit-content; margin-bottom: 16px; text-transform: uppercase; letter-spacing: 0.08em; }
+.cm-h1 { font-size: 50px; font-weight: 800; line-height: 1.12; margin: 0 0 16px; text-wrap: balance; }
+.cm-sub { font-size: 17.5px; color: #e4e4e7; margin: 0 0 24px; }
+.cm-right-scroll { padding: 44px 48px 72px; }
+.cm-sec-k { font-size: 14.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.14em; color: #71717a; margin-bottom: 8px; }
+.cm-h2 { font-size: 34px; font-weight: 800; margin: 0 0 24px; border-bottom: 1.5px solid #e4e4e7; padding-bottom: 14px; }
+.cm-prod-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 52px; }
+.cm-card { border: 1.5px solid #09090b; background: #fff; display: flex; flex-direction: column; }
+.cm-card img { width: 100%; aspect-ratio: 1/1; object-fit: cover; border-bottom: 1.5px solid #09090b; }
+.cm-card-b { padding: 20px; flex: 1; display: flex; flex-direction: column; }
+.cm-mat { font-size: 14.5px; font-weight: 700; color: #52525b; margin-bottom: 6px; }
+.cm-mat.pp { color: #b45309; }
+.cm-card-b h3 { font-size: 20px; font-weight: 800; margin: 0 0 8px; }
+.cm-price { font-size: 28px; font-weight: 800; margin: 6px 0 14px; }
+.cm-btn { margin-top: auto; background: #09090b; color: #fff; border: 0; padding: 13px; font-size: 16px; font-weight: 700; cursor: pointer; }
+.cm-btn:hover { background: #e11d48; }
+/* 9:16 Housewife Lookbook Grid */
+.cm-look-4 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-bottom: 52px; }
+.cm-look { position: relative; aspect-ratio: 9 / 14; overflow: hidden; border: 1.5px solid #09090b; }
+.cm-look img { width: 100%; height: 100%; object-fit: cover; }
+.cm-look span { position: absolute; left: 14px; bottom: 14px; background: #09090b; color: #fff; padding: 6px 12px; font-size: 14.5px; font-weight: 700; }
+.cm-note-box { border: 1.5px solid #09090b; padding: 26px; background: #fafafa; margin-bottom: 36px; }
+.cm-footer { border-top: 2px solid #09090b; padding: 36px 48px; font-size: 15px; background: #f4f4f5; }
+@media (max-width: 1024px) {
+  .cm-split { grid-template-columns: 1fr; }
+  .cm-sticky-left { position: relative; top: 0; height: 480px; border-right: 0; }
+  .cm-right-scroll { padding: 32px 24px; }
+  .cm-prod-2col, .cm-look-4 { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<header class="cm-header">
+  <div class="cm-h-in">
+    <a href="#top" class="cm-logo">1-TOP ARCHIVE</a>
+    <nav class="cm-nav">
+      <a href="#catalog" data-vn="Bộ Sưu Tập" data-en="Catalog">Bộ Sưu Tập</a>
+      <a href="#lookbook" data-vn="Lookbook 9:16" data-en="9:16 Lookbook">Lookbook 9:16</a>
+      <a href="#bct" data-vn="Chứng Nhận BCT" data-en="BCT &amp; Lab">Chứng Nhận BCT</a>
+    </nav>
+    <div class="cm-r">
+      <button type="button" class="lang-btn active" data-lang-btn="vn" onclick="setB2CLang('vn')">VN</button>
+      <button type="button" class="lang-btn" data-lang-btn="en" onclick="setB2CLang('en')">EN</button>
+      <button type="button" class="cm-bag js-open-cart"><span data-vn="BAG" data-en="BAG">BAG</span> (<span class="js-cart-cnt">1</span>) · <span class="js-cart-sum">732.000đ</span></button>
+    </div>
+  </div>
+</header>
+
+<div class="cm-split" id="top">
+  <aside class="cm-sticky-left">
+    <img src="img/sticky-lifestyle.jpg" alt="1-TOP Fridge Editorial">
+    <div class="cm-sticky-overlay">
+      <span class="cm-tag" data-vn="ISSUE 09 · K-LIVING SELECT" data-en="ISSUE 09 · K-LIVING SELECT">ISSUE 09 · K-LIVING SELECT</span>
+      <h1 class="cm-h1" data-vn="Trong Suốt Pha Lê.<br>Khóa Kín 1 Giây." data-en="Glass Clarity.<br>1-Second Auto-Lock.">Trong Suốt Pha Lê.<br>Khóa Kín 1 Giây.</h1>
+      <p class="cm-sub" data-vn="Chạm là khóa, xếp gọn gấp đôi tủ lạnh. Chuẩn SK Ecozen (5P/10P/20P) tách bạch với OT-12 BPA Free PP." data-en="One touch seals tight, doubling fridge storage. Transparent SK Ecozen sets &amp; Virgin PP spice line.">Chạm là khóa, xếp gọn gấp đôi tủ lạnh. Chuẩn SK Ecozen (5P/10P/20P) tách bạch với OT-12 BPA Free PP.</p>
+    </div>
+  </aside>
+
+  <main class="cm-right-scroll">
+    <section id="catalog">
+      <div class="cm-sec-k">01 / CURATED PRODUCTS</div>
+      <h2 class="cm-h2" data-vn="Danh Mục Tuyển Chọn 1-TOP" data-en="Curated 1-TOP Catalog">Danh Mục Tuyển Chọn 1-TOP</h2>
+      <div class="cm-prod-2col">
+        <div class="cm-card">
+          <img src="img/sku-10p.jpg" alt="10P">
+          <div class="cm-card-b">
+            <div class="cm-mat">SK Ecozen · BPA Free</div>
+            <h3 data-vn="Bộ 1-TOP 10P Chủ Lực" data-en="1-TOP 10P Flagship">Bộ 1-TOP 10P Chủ Lực</h3>
+            <div class="cm-price">732.000đ</div>
+            <button type="button" class="cm-btn js-add" data-id="10p" data-name="Bộ 1-TOP 10P (SK Ecozen)" data-price="732000" data-vn="+ Thêm Vào Bag" data-en="+ Add to Bag">+ Thêm Vào Bag</button>
+          </div>
+        </div>
+        <div class="cm-card">
+          <img src="img/sku-5p.jpg" alt="5P">
+          <div class="cm-card-b">
+            <div class="cm-mat">SK Ecozen · BPA Free</div>
+            <h3 data-vn="Bộ 1-TOP 5P Meal-Prep" data-en="1-TOP 5P Starter">Bộ 1-TOP 5P Meal-Prep</h3>
+            <div class="cm-price">389.000đ</div>
+            <button type="button" class="cm-btn js-add" data-id="5p" data-name="Bộ 1-TOP 5P (SK Ecozen)" data-price="389000" data-vn="+ Thêm Vào Bag" data-en="+ Add to Bag">+ Thêm Vào Bag</button>
+          </div>
+        </div>
+        <div class="cm-card">
+          <img src="img/sku-20p.jpg" alt="20P">
+          <div class="cm-card-b">
+            <div class="cm-mat">SK Ecozen · BPA Free</div>
+            <h3 data-vn="Bộ 1-TOP 20P Toàn Bếp" data-en="1-TOP 20P Full Set">Bộ 1-TOP 20P Toàn Bếp</h3>
+            <div class="cm-price">1.390.000đ</div>
+            <button type="button" class="cm-btn js-add" data-id="20p" data-name="Bộ 1-TOP 20P (SK Ecozen)" data-price="1390000" data-vn="+ Thêm Vào Bag" data-en="+ Add to Bag">+ Thêm Vào Bag</button>
+          </div>
+        </div>
+        <div class="cm-card">
+          <img src="img/sku-ot12.jpg" alt="OT-12">
+          <div class="cm-card-b">
+            <div class="cm-mat pp" data-vn="Chất liệu riêng: BPA Free PP" data-en="Dedicated Material: BPA Free PP">Chất liệu riêng: BPA Free PP</div>
+            <h3 data-vn="Hũ Gia Vị 1 Chạm OT-12" data-en="OT-12 One-Touch Spice Jar">Hũ Gia Vị 1 Chạm OT-12</h3>
+            <div class="cm-price">159.000đ</div>
+            <button type="button" class="cm-btn js-add" data-id="ot12" data-name="Hũ Gia Vị 1-TOP OT-12 (BPA Free PP)" data-price="159000" data-vn="+ Thêm Vào Bag" data-en="+ Add to Bag">+ Thêm Vào Bag</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="lookbook">
+      <div class="cm-sec-k">02 / 9:16 VERTICAL LOOKBOOK</div>
+      <h2 class="cm-h2" data-vn="Trải Nghiệm Thực Tế Trong Gian Bếp" data-en="9:16 Household Vertical Lookbook">Trải Nghiệm Thực Tế Trong Gian Bếp</h2>
+      <div class="cm-look-4">
+        <div class="cm-look"><img src="img/reel-1.jpg" alt="Lock"><span data-vn="01 · Ấn khóa 1 giây" data-en="01 · 1s Push Seal">01 · Ấn khóa 1 giây</span></div>
+        <div class="cm-look"><img src="img/reel-2.jpg" alt="Silicone"><span data-vn="02 · Tháo gioăng 1 chạm" data-en="02 · Pull Gasket">02 · Tháo gioăng 1 chạm</span></div>
+        <div class="cm-look"><img src="img/reel-3.jpg" alt="OT-12"><span data-vn="03 · OT-12 BPA Free PP" data-en="03 · OT-12 Spice Jar">03 · OT-12 BPA Free PP</span></div>
+        <div class="cm-look"><img src="img/reel-4.jpg" alt="Fridge"><span data-vn="04 · Tủ lạnh gọn 2X" data-en="04 · 2X Fridge Stack">04 · Tủ lạnh gọn 2X</span></div>
+      </div>
+    </section>
+
+    <section id="bct" class="cm-note-box">
+      <strong style="display:block;font-size:19px;margin-bottom:8px;" data-vn="Minh Bạch Quatest 1 &amp; Quy Định Hiện Hành" data-en="Lab Proof &amp; Compliance Note">Minh Bạch Quatest 1 &amp; Quy Định Hiện Hành</strong>
+      <p style="margin:0 0 8px;" data-vn="Đạt 5/5 hạng mục an toàn Quatest 1 · Tem phụ 893 · [Bố cục hiển thị đánh giá sau khi tích lũy phản hồi thực tế]" data-en="Certified 5/5 Quatest 1 · Official 893 label · [Review display layout example — verified ratings appear post-launch]">Đạt 5/5 hạng mục an toàn Quatest 1 · Tem phụ 893 · [Bố cục hiển thị đánh giá sau khi tích lũy phản hồi thực tế]</p>
+      <p style="margin:0;color:#52525b;" data-vn="Tuân thủ quy định khai báo thương mại điện tử hiện hành của Bộ Công Thương (BCT)." data-en="Compliant with current Vietnam BCT e-commerce regulations.">Tuân thủ quy định khai báo thương mại điện tử hiện hành của Bộ Công Thương (BCT).</p>
+    </section>
+
+    <footer class="cm-footer">
+      <strong>1-TOP ARCHIVE VIETNAM</strong> · COD · VietQR · MoMo · SK Ecozen &amp; BPA Free PP
+    </footer>
+  </main>
+</div>
+
+<div class="b2c-backdrop" id="cart-backdrop"></div>
+<aside class="b2c-drawer" id="cart-drawer" aria-label="Giỏ hàng 1-TOP">
+  <div class="drawer-head">
+    <strong data-vn="Giỏ Hàng 1-TOP" data-en="1-TOP Cart">Giỏ Hàng 1-TOP</strong>
+    <button type="button" id="cart-close" aria-label="Close">&times;</button>
+  </div>
+  <div class="drawer-body" id="cart-items"></div>
+  <div class="drawer-foot">
+    <div class="drawer-total-row">
+      <span data-vn="Tạm tính" data-en="Subtotal">Tạm tính</span>
+      <strong id="cart-subtotal">0đ</strong>
+    </div>
+    <p class="drawer-pay-note" data-vn="Thanh toán nội địa: COD Nhận Hàng · VietQR · MoMo" data-en="Local Checkout: COD · VietQR · MoMo">Thanh toán nội địa: COD Nhận Hàng · VietQR · MoMo</p>
+    <button type="button" class="drawer-checkout-btn" id="checkout-btn" data-vn="Xác Nhận Đặt Hàng (Demo)" data-en="Place Order (Demo)">Xác Nhận Đặt Hàng (Demo)</button>
+  </div>
+</aside>
+<style>
+.b2c-backdrop { position:fixed; inset:0; background:rgba(15,23,42,0.55); z-index:9998; display:none; }
+.b2c-backdrop.open { display:block; }
+.b2c-drawer { position:fixed; top:0; right:-440px; width:100%; max-width:420px; height:100vh; background:#fff; z-index:9999; transition:right .28s ease; display:flex; flex-direction:column; box-shadow:-10px 0 36px rgba(15,23,42,.20); color:#0f172a; }
+.b2c-drawer.open { right:0; }
+.drawer-head { padding:20px 24px; border-bottom:1px solid #e5e7eb; display:flex; align-items:center; justify-content:space-between; font-size:20px; }
+.drawer-head button { border:0; background:none; font-size:28px; cursor:pointer; color:#0f172a; line-height:1; }
+.drawer-body { padding:18px 24px; flex:1; overflow-y:auto; }
+.drawer-line { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:14px 0; border-bottom:1px solid #f1f5f9; }
+.drawer-line-title { font-size:16.5px; font-weight:700; color:#0f172a; }
+.drawer-line-price { font-size:15px; color:#475569; }
+.drawer-qty { display:flex; align-items:center; gap:8px; }
+.drawer-qty button { width:30px; height:30px; border:1px solid #cbd5e1; background:#fff; font-weight:700; font-size:16px; cursor:pointer; border-radius:6px; color:#0f172a; }
+.drawer-qty span { min-width:18px; text-align:center; font-weight:700; font-size:16px; color:#0f172a; }
+.drawer-foot { padding:20px 24px; border-top:1px solid #e5e7eb; background:#f8fafc; }
+.drawer-total-row { display:flex; justify-content:space-between; align-items:center; font-size:18px; margin-bottom:8px; }
+.drawer-total-row strong { font-size:26px; color:#dc2626; }
+.drawer-pay-note { font-size:14.5px; color:#475569; margin:0 0 14px; }
+.drawer-checkout-btn { width:100%; border:0; padding:15px; background:#111827; color:#fff; font-size:16.5px; font-weight:700; border-radius:8px; cursor:pointer; }
+</style>
+<script>
+(function(){
+  var lang = 'vn';
+  var cart = { '10p': { name: 'Bộ 1-TOP 10P (SK Ecozen)', price: 732000, qty: 1 } };
+  var mbBase = '10p';
+  var mbAddon = false;
+  var mbMap = {
+    '5p':  { id:'5p',  name:'Bộ 1-TOP 5P (SK Ecozen)', price:389000 },
+    '10p': { id:'10p', name:'Bộ 1-TOP 10P (SK Ecozen)', price:732000 },
+    '20p': { id:'20p', name:'Bộ 1-TOP 20P (SK Ecozen)', price:1390000 }
+  };
+
+  function fmt(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.') + 'đ'; }
+  function toast(msg){
+    var el = document.createElement('div');
+    el.textContent = msg;
+    el.style.cssText = 'position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:99999;background:#0f172a;color:#fff;padding:14px 24px;border-radius:999px;font-size:15.5px;font-weight:700;box-shadow:0 12px 32px rgba(0,0,0,.28);';
+    document.body.appendChild(el);
+    setTimeout(function(){ if(el.parentNode) el.parentNode.removeChild(el); }, 3000);
+  }
+  function renderCart(){
+    var cnt = 0, sum = 0, h = '';
+    Object.keys(cart).forEach(function(k){
+      var it = cart[k]; if(!it || it.qty <= 0) return;
+      cnt += it.qty; sum += it.qty * it.price;
+      h += '<div class="drawer-line"><div><div class="drawer-line-title">'+it.name+'</div><div class="drawer-line-price">'+fmt(it.price)+'</div></div>' +
+           '<div class="drawer-qty"><button type="button" data-cact="dec" data-cid="'+k+'">-</button><span>'+it.qty+'</span><button type="button" data-cact="inc" data-cid="'+k+'">+</button></div></div>';
+    });
+    if(!h) h = '<p style="color:#64748b;padding:24px 0;font-size:16px;">' + (lang==='en'?'Your cart is empty.':'Giỏ hàng đang trống.') + '</p>';
+    document.querySelectorAll('.js-cart-cnt').forEach(function(e){ e.textContent = String(cnt); });
+    document.querySelectorAll('.js-cart-sum').forEach(function(e){ e.textContent = fmt(sum); });
+    document.getElementById('cart-items').innerHTML = h;
+    document.getElementById('cart-subtotal').textContent = fmt(sum);
+  }
+  function openCart(){ document.getElementById('cart-backdrop').classList.add('open'); document.getElementById('cart-drawer').classList.add('open'); }
+  function closeCart(){ document.getElementById('cart-backdrop').classList.remove('open'); document.getElementById('cart-drawer').classList.remove('open'); }
+
+  function updateBundle(){
+    var totEl = document.getElementById('mb-total-price');
+    var sumEl = document.getElementById('mb-summary-line');
+    if(!totEl || !sumEl) return;
+    var base = mbMap[mbBase];
+    var total = base.price + (mbAddon ? 159000 : 0);
+    totEl.textContent = fmt(total);
+    sumEl.textContent = base.name + (mbAddon ? ' + OT-12 (BPA Free PP)' : '');
+  }
+
+  window.setB2CLang = function(l){
+    lang = (l==='en') ? 'en' : 'vn';
+    document.documentElement.lang = (lang==='en') ? 'en' : 'vi';
+    document.querySelectorAll('[data-lang-btn]').forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-lang-btn')===lang); });
+    document.querySelectorAll('[data-' + lang + ']').forEach(function(el){ el.innerHTML = el.getAttribute('data-' + lang); });
+    renderCart();
+  };
+
+  document.addEventListener('click', function(e){
+    var add = e.target.closest('.js-add');
+    if(add){
+      e.preventDefault();
+      var id = add.getAttribute('data-id'), nm = add.getAttribute('data-name'), pr = parseInt(add.getAttribute('data-price')||'0',10);
+      if(!cart[id]) cart[id] = { name:nm, price:pr, qty:0 };
+      cart[id].qty += 1; renderCart(); openCart(); return;
+    }
+    if(e.target.closest('.js-open-cart')){ e.preventDefault(); openCart(); return; }
+    var cq = e.target.closest('[data-cact]');
+    if(cq){
+      var cid = cq.getAttribute('data-cid'), act = cq.getAttribute('data-cact');
+      if(cart[cid]){ cart[cid].qty += (act==='inc'?1:-1); if(cart[cid].qty<=0) delete cart[cid]; renderCart(); }
+      return;
+    }
+    var mbs = e.target.closest('.js-mb-select');
+    if(mbs){
+      document.querySelectorAll('.js-mb-select').forEach(function(x){ x.classList.remove('active'); });
+      mbs.classList.add('active');
+      mbBase = mbs.getAttribute('data-mb');
+      updateBundle();
+      return;
+    }
+  });
+  var otChk = document.getElementById('mb-ot12-chk');
+  if(otChk){
+    otChk.addEventListener('change', function(){ mbAddon = !!otChk.checked; updateBundle(); });
+  }
+  var mbAddBtn = document.getElementById('mb-add-combo');
+  if(mbAddBtn){
+    mbAddBtn.addEventListener('click', function(){
+      var b = mbMap[mbBase];
+      if(!cart[b.id]) cart[b.id] = { name:b.name, price:b.price, qty:0 };
+      cart[b.id].qty += 1;
+      if(mbAddon){
+        if(!cart['ot12']) cart['ot12'] = { name:'Hũ Gia Vị 1-TOP OT-12 (BPA Free PP)', price:159000, qty:0 };
+        cart['ot12'].qty += 1;
+      }
+      renderCart(); openCart();
+    });
+  }
+  document.getElementById('cart-backdrop').addEventListener('click', closeCart);
+  document.getElementById('cart-close').addEventListener('click', closeCart);
+  document.getElementById('checkout-btn').addEventListener('click', function(){
+    closeCart();
+    toast(lang==='en' ? 'Demo Checkout Ready — COD / VietQR / MoMo active at launch.' : 'Đã ghi nhận đơn Demo — Kết nối COD / VietQR / MoMo khi vận hành.');
+  });
+  renderCart(); updateBundle();
+})();
+</script>
+
+</body>
+</html>
