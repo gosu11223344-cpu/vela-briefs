@@ -424,14 +424,15 @@ td.mono-spec { white-space: nowrap; }
     background: #ffffff;
     border: 1px solid #dce2ee;
     border-radius: 10px;
-    padding: 14px 16px;
+    padding: 16px 14px;
+    text-align: center;
 }
 .step-mini strong {
     display: block;
     font-family: 'JetBrains Mono', monospace;
     font-size: 12.5px;
     color: var(--primary);
-    margin-bottom: 3px;
+    margin-bottom: 4px;
 }
 .step-mini span {
     display: block;
@@ -1040,7 +1041,9 @@ textarea.rfq-input-df2 { height: auto; }
     .header-carousel .owl-dots .owl-dot { width: 40px; height: 40px; }
     .header-carousel .owl-dots .owl-dot.active { width: 48px; height: 48px; }
     .header-carousel .owl-nav { bottom: 18px; left: 16px; }
-    .step-mini-grid, .dos-grid-5 { grid-template-columns: 1fr; }
+    .step-mini-grid { grid-template-columns: repeat(2, 1fr); }
+    .dos-grid-5 { grid-template-columns: 1fr; }
+    .about-text .d-flex.flex-wrap { justify-content: center; }
 }
 @media print {
     body > *:not(#dos-modal) { display: none !important; }
