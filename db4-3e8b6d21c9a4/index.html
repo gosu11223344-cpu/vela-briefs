@@ -89,6 +89,134 @@ a { color: inherit; text-decoration: none; }
   .op-sku { grid-template-columns: 1fr; }
 }
 </style>
+<style id="typo-spacing-tune">
+/* Proportional Typography & Compact Header Calibration */
+body { font-size: 15.5px !important; line-height: 1.62 !important; }
+
+/* Hero H1 Display Titles (Toned down from 50~56px -> 22~35px) */
+h1, .hero-h1, .op-hero-h1, .zw-h1, .nf-h1, .mb-h1, .cm-h1, .chap-h1,
+.hero__text h2, .ky-h1, .fv-h1, .ys-h1, .fm-h1, .ms-h1, .wj-h1, .jb-h1 {
+  font-size: clamp(22px, 2.3vw, 35px) !important;
+  line-height: 1.25 !important;
+  letter-spacing: -0.02em !important;
+}
+
+/* Mid-Page Section H2 Titles (Toned down from 34~46px -> 19~27px) */
+h2:not(.hero__text h2), .sec-h2, .sec-title, .zw-h2, .nf-sec-h2, .mb-h2, .cm-h2,
+.chap-h2, .fm-h2, .wj-h2, .jb-h2, .banner__item__text h2, .categories__text h2 {
+  font-size: clamp(19px, 1.85vw, 27px) !important;
+  line-height: 1.28 !important;
+}
+
+/* Mid-Page Card H3 & Product Titles */
+h3, .zw-gift-b h3, .zw-sku h3, .nf-item h3, .op-sku h3, .daily-name {
+  font-size: clamp(16.5px, 1.35vw, 19.5px) !important;
+  line-height: 1.35 !important;
+}
+
+/* Subtitles, Body Copy & Prices */
+.hero-sub, .op-hero-p, .zw-sub, .nf-p, .nf-sec-p, .sec-p, .sec-sub, .chap-p, .hero__text p {
+  font-size: clamp(14.5px, 1.08vw, 16.5px) !important;
+  line-height: 1.6 !important;
+}
+.zw-gift-price, .zw-sku-p, .daily-price, .daily-disc, .nf-price-row strong,
+.op-sku-price, .bd-card-price, .kpi-num, .spot-num, .b-num {
+  font-size: clamp(18.5px, 1.65vw, 24px) !important;
+}
+
+/* Tight Row-Gap & Non-Breaking Menu Items Across All Headers */
+.nav-links, .bd-links, .cat-links, .op-links, .ll-nav-links, .nf-nav-l,
+.zw-links, .mb-links, .cm-nav, .jb-nav, .ky-nav, .fv-links, .ys-nav,
+.fm-nav, .ms-qnav, .wj-nav, .br-nav {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  row-gap: 6px !important;
+  column-gap: 20px !important;
+  line-height: 1.35 !important;
+  font-size: 14.5px !important;
+}
+.nav-links a, .bd-links a, .cat-links a, .op-links a, .ll-nav-links a, .nf-nav-l a,
+.zw-links a, .mb-links a, .cm-nav a, .jb-nav a, .ky-nav a, .fv-links a, .ys-nav a,
+.fm-nav a, .ms-qnav a, .wj-nav a, .br-nav a {
+  white-space: nowrap !important;
+}
+
+.top-strip, .topbar-k, .op-top, .ll-top, .zw-top, .mb-top, .ky-top, .fv-top, .ys-util, .ms-top {
+  padding: 7px 18px !important;
+  font-size: 12.5px !important;
+  line-height: 1.4 !important;
+  row-gap: 6px !important;
+  column-gap: 12px !important;
+  flex-wrap: wrap !important;
+}
+
+/* Clean 2-Row Mobile/Narrow-Window Header Layout (No Vertical Chimney, No Huge Vertical Gaps!) */
+@media (max-width: 1040px) {
+  .hdr-inner, .bd-n-in, .op-nav-in, .ll-h-in, .nf-h-in, .zw-nav-in, .mb-nav,
+  .cm-h-in, .jb-h-in, .ky-header, .fv-nav, .ys-h-in, .fm-h-in, .ms-h-in, .wj-h-in, .br-h-in {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding: 10px 16px !important;
+    height: auto !important;
+    min-height: 0 !important;
+    row-gap: 8px !important;
+    column-gap: 10px !important;
+  }
+  .nf-brand { order: 1 !important; text-align: left !important; }
+  .nf-nav-r { order: 2 !important; }
+  .brand, .bd-brand, .brand-silly, .op-brand, .ll-logo, .nf-brand, .zw-brand, .mb-brand,
+  .cm-logo, .jb-brand, .ky-brand, .fv-brand, .ys-logo, .fm-brand, .ms-brand, .wj-logo, .br-logo {
+    font-size: 19px !important;
+  }
+  .cart-btn, .bd-cart, .cart-pill, .op-cart-btn, .ll-bag-btn, .nf-cart, .zw-bag,
+  .mb-cart-btn, .cm-bag, .jb-cta, .ky-cta, .fv-cta, .fm-cta, .wj-cta, .br-cta {
+    padding: 7px 12px !important;
+    font-size: 13px !important;
+  }
+  .nav-links, .bd-links, .op-links, .ll-nav-links, .nf-nav-l, .zw-links, .mb-links,
+  .cm-nav, .jb-nav, .ky-nav, .fv-links, .ys-nav, .fm-nav, .ms-qnav, .wj-nav, .br-nav {
+    order: 3 !important;
+    flex: 0 0 100% !important;
+    width: 100% !important;
+    justify-content: flex-start !important;
+    padding-top: 7px !important;
+    margin-top: 2px !important;
+    border-top: 1px solid rgba(128, 128, 128, 0.18) !important;
+    row-gap: 5px !important;
+    column-gap: 14px !important;
+    font-size: 13.5px !important;
+  }
+  /* db3 compact 2-row header */
+  .header-r1 {
+    padding: 10px 16px 6px !important;
+    row-gap: 6px !important;
+    column-gap: 10px !important;
+    flex-wrap: wrap !important;
+  }
+  .search-underline { display: none !important; }
+  .r1-actions { gap: 10px !important; font-size: 13px !important; }
+  .header-r2 {
+    padding: 4px 16px 10px !important;
+    row-gap: 6px !important;
+    column-gap: 10px !important;
+    flex-wrap: wrap !important;
+  }
+  .cat-links {
+    row-gap: 5px !important;
+    column-gap: 13px !important;
+    font-size: 13.5px !important;
+  }
+  .pill-trial { padding: 5px 12px !important; font-size: 12.5px !important; }
+  .hero-copy, .zw-hero-in, .nf-hero-in, .op-hero-in, .zw-sec, .nf-sec, .sec {
+    padding-top: 34px !important;
+    padding-bottom: 38px !important;
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+}
+</style>
 </head>
 <body>
 <div class="op-top">
@@ -103,8 +231,8 @@ a { color: inherit; text-decoration: none; }
   <div class="op-nav-in">
     <a href="#top" class="op-brand">1-TOP STUDIO</a>
     <div class="op-links">
-      <a href="#compare" class="hl" data-vn="So Sánh Cơ Chế" data-en="Mechanism">So Sánh Cơ Chế</a>
-      <a href="#shop" data-vn="Bộ Sưu Tập" data-en="Collection">Bộ Sưu Tập</a>
+      <a href="#shop" class="hl" data-vn="Bộ Sưu Tập" data-en="Collection">Bộ Sưu Tập</a>
+      <a href="#compare" data-vn="So Sánh Cơ Chế" data-en="Mechanism">So Sánh Cơ Chế</a>
       <a href="#quiz" data-vn="Chọn Bộ 30s" data-en="30s Finder">Chọn Bộ 30s</a>
       <a href="#footer" data-vn="Quatest 1 &amp; BCT" data-en="Safety &amp; BCT">Quatest 1 &amp; BCT</a>
     </div>
@@ -130,32 +258,7 @@ a { color: inherit; text-decoration: none; }
 <div class="terra-ribbon" data-vn="Ưu Đãi Chính Hãng Việt Nam: Bộ 10P SK Ecozen 732.000đ · Kiểm định Quatest 1 đạt 5/5 hạng mục an toàn thực phẩm"
      data-en="Official Vietnam Launch: 10P SK Ecozen Set 732.000đ · Verified 5/5 Quatest 1 Food Safety">Ưu Đãi Chính Hãng Việt Nam: Bộ 10P SK Ecozen 732.000đ · Kiểm định Quatest 1 đạt 5/5 hạng mục an toàn thực phẩm</div>
 
-<section class="sec" id="compare">
-  <div class="sec-center">
-    <h2 class="sec-h2" data-vn="Hộp 4 Tai Gài Cũ vs. Khóa Tự Động 1 Giây" data-en="4-Clip Legacy Boxes vs. 1-Second Auto-Lock">Hộp 4 Tai Gài Cũ vs. Khóa Tự Động 1 Giây</h2>
-    <p class="sec-p" data-vn="Thiết kế cơ khí Hàn Quốc giải quyết triệt để 2 điểm phiền toái lớn nhất trong gian bếp: đóng mở rườm rà và gioăng bám bẩn." data-en="Korean structural engineering eliminates two kitchen headaches: clumsy locking flaps and trapped gasket residue.">Thiết kế cơ khí Hàn Quốc giải quyết triệt để 2 điểm phiền toái lớn nhất trong gian bếp: đóng mở rườm rà và gioăng bám bẩn.</p>
-  </div>
-  <div class="story-2col">
-    <div class="story-card">
-      <img src="img/feat-lock.jpg" alt="Cơ chế khóa 1 giây 1-TOP">
-      <div class="story-body">
-        <span class="story-tag" data-vn="ĐIỂM 01 · KHÓA TỰ ĐỘNG 1 GIÂY" data-en="01 · ONE-SECOND LOCK">ĐIỂM 01 · KHÓA TỰ ĐỘNG 1 GIÂY</span>
-        <h3 data-vn="Ấn Nhẹ Chính Giữa — Khóa Kín 2 Cánh Tức Thì" data-en="Press Once in Center — Instant Dual-Wing Seal">Ấn Nhẹ Chính Giữa — Khóa Kín 2 Cánh Tức Thì</h3>
-        <p data-vn="Hộp cũ phải bẻ từng bên rất mất sức và hay gãy khớp sau 6 tháng. 1-TOP dùng cơ chế lò xo khóa 2 cánh đối xứng, thao tác nhanh bằng 1 tay." data-en="Legacy boxes force four tiring snaps per lid. 1-TOP uses a patented two-wing spring-assisted closure built for rapid one-hand sealing.">Hộp cũ phải bẻ từng bên rất mất sức và hay gãy khớp sau 6 tháng. 1-TOP dùng cơ chế lò xo khóa 2 cánh đối xứng, thao tác nhanh bằng 1 tay.</p>
-      </div>
-    </div>
-    <div class="story-card dark">
-      <img src="img/feat-truss.jpg" alt="Khung Truss và Tháo Gioăng">
-      <div class="story-body">
-        <span class="story-tag" data-vn="ĐIỂM 02 · TRUSS 6 GÓC &amp; THÁO GIOĂNG" data-en="02 · HEX TRUSS &amp; PULL GASKET">ĐIỂM 02 · TRUSS 6 GÓC &amp; THÁO GIOĂNG</span>
-        <h3 data-vn="Khung Chịu Lực 6 Góc · Tháo Rửa Vệ Sinh Trong 3 Giây" data-en="6-Point Structural Truss · Clean Silicone in 3s">Khung Chịu Lực 6 Góc · Tháo Rửa Vệ Sinh Trong 3 Giây</h3>
-        <p data-vn="Vành hộp gia cố khung Truss kết hợp mép 2mm·10mm xếp chồng cực vững, gioăng silicone tháo rời vệ sinh sạch sẽ không ẩm mốc." data-en="Hexagonal structural truss and 2mm·10mm stacking rim hold heavy fridge stacks cleanly, with an easy-pull silicone gasket for spotless washing.">Vành hộp gia cố khung Truss kết hợp mép 2mm·10mm xếp chồng cực vững, gioăng silicone tháo rời vệ sinh sạch sẽ không ẩm mốc.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="shop" style="padding-top:0;">
+<section class="sec" id="shop">
   <div class="sec-center">
     <h2 class="sec-h2" data-vn="Chọn Bộ Cho Gian Bếp Nhà Bạn" data-en="Curated Kitchen Storage Sets">Chọn Bộ Cho Gian Bếp Nhà Bạn</h2>
     <p class="sec-p" data-vn="Chọn màu nắp pastel tinh tế — Minh bạch chất liệu SK Ecozen (5P/10P/20P) và BPA Free PP (OT-12)." data-en="Choose pastel lid tones — SK Ecozen (5P/10P/20P) clearly separated from Virgin BPA Free PP (OT-12).">Chọn màu nắp pastel tinh tế — Minh bạch chất liệu SK Ecozen (5P/10P/20P) và BPA Free PP (OT-12).</p>
@@ -218,6 +321,31 @@ a { color: inherit; text-decoration: none; }
           <span class="js-swatch-label">Trắng Tối Giản / Clean White</span>
         </div>
         <button type="button" class="op-add-pill js-add" data-id="ot12" data-name="Hũ Gia Vị 1-TOP OT-12 (BPA Free PP)" data-price="159000" data-vn="Thêm OT-12 Vào Giỏ" data-en="Add OT-12">Thêm OT-12 Vào Giỏ</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="compare" style="padding-top:0;">
+  <div class="sec-center">
+    <h2 class="sec-h2" data-vn="Hộp 4 Tai Gài Cũ vs. Khóa Tự Động 1 Giây" data-en="4-Clip Legacy Boxes vs. 1-Second Auto-Lock">Hộp 4 Tai Gài Cũ vs. Khóa Tự Động 1 Giây</h2>
+    <p class="sec-p" data-vn="Thiết kế cơ khí Hàn Quốc giải quyết triệt để 2 điểm phiền toái lớn nhất trong gian bếp: đóng mở rườm rà và gioăng bám bẩn." data-en="Korean structural engineering eliminates two kitchen headaches: clumsy locking flaps and trapped gasket residue.">Thiết kế cơ khí Hàn Quốc giải quyết triệt để 2 điểm phiền toái lớn nhất trong gian bếp: đóng mở rườm rà và gioăng bám bẩn.</p>
+  </div>
+  <div class="story-2col">
+    <div class="story-card">
+      <img src="img/feat-lock.jpg" alt="Cơ chế khóa 1 giây 1-TOP">
+      <div class="story-body">
+        <span class="story-tag" data-vn="ĐIỂM 01 · KHÓA TỰ ĐỘNG 1 GIÂY" data-en="01 · ONE-SECOND LOCK">ĐIỂM 01 · KHÓA TỰ ĐỘNG 1 GIÂY</span>
+        <h3 data-vn="Ấn Nhẹ Chính Giữa — Khóa Kín 2 Cánh Tức Thì" data-en="Press Once in Center — Instant Dual-Wing Seal">Ấn Nhẹ Chính Giữa — Khóa Kín 2 Cánh Tức Thì</h3>
+        <p data-vn="Hộp cũ phải bẻ từng bên rất mất sức và hay gãy khớp sau 6 tháng. 1-TOP dùng cơ chế lò xo khóa 2 cánh đối xứng, thao tác nhanh bằng 1 tay." data-en="Legacy boxes force four tiring snaps per lid. 1-TOP uses a patented two-wing spring-assisted closure built for rapid one-hand sealing.">Hộp cũ phải bẻ từng bên rất mất sức và hay gãy khớp sau 6 tháng. 1-TOP dùng cơ chế lò xo khóa 2 cánh đối xứng, thao tác nhanh bằng 1 tay.</p>
+      </div>
+    </div>
+    <div class="story-card dark">
+      <img src="img/feat-truss.jpg" alt="Khung Truss và Tháo Gioăng">
+      <div class="story-body">
+        <span class="story-tag" data-vn="ĐIỂM 02 · TRUSS 6 GÓC &amp; THÁO GIOĂNG" data-en="02 · HEX TRUSS &amp; PULL GASKET">ĐIỂM 02 · TRUSS 6 GÓC &amp; THÁO GIOĂNG</span>
+        <h3 data-vn="Khung Chịu Lực 6 Góc · Tháo Rửa Vệ Sinh Trong 3 Giây" data-en="6-Point Structural Truss · Clean Silicone in 3s">Khung Chịu Lực 6 Góc · Tháo Rửa Vệ Sinh Trong 3 Giây</h3>
+        <p data-vn="Vành hộp gia cố khung Truss kết hợp mép 2mm·10mm xếp chồng cực vững, gioăng silicone tháo rời vệ sinh sạch sẽ không ẩm mốc." data-en="Hexagonal structural truss and 2mm·10mm stacking rim hold heavy fridge stacks cleanly, with an easy-pull silicone gasket for spotless washing.">Vành hộp gia cố khung Truss kết hợp mép 2mm·10mm xếp chồng cực vững, gioăng silicone tháo rời vệ sinh sạch sẽ không ẩm mốc.</p>
       </div>
     </div>
   </div>

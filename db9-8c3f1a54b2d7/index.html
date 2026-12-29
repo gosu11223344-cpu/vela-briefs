@@ -63,6 +63,134 @@ a { color: inherit; text-decoration: none; }
   .cm-prod-2col, .cm-look-4 { grid-template-columns: 1fr; }
 }
 </style>
+<style id="typo-spacing-tune">
+/* Proportional Typography & Compact Header Calibration */
+body { font-size: 15.5px !important; line-height: 1.62 !important; }
+
+/* Hero H1 Display Titles (Toned down from 50~56px -> 22~35px) */
+h1, .hero-h1, .op-hero-h1, .zw-h1, .nf-h1, .mb-h1, .cm-h1, .chap-h1,
+.hero__text h2, .ky-h1, .fv-h1, .ys-h1, .fm-h1, .ms-h1, .wj-h1, .jb-h1 {
+  font-size: clamp(22px, 2.3vw, 35px) !important;
+  line-height: 1.25 !important;
+  letter-spacing: -0.02em !important;
+}
+
+/* Mid-Page Section H2 Titles (Toned down from 34~46px -> 19~27px) */
+h2:not(.hero__text h2), .sec-h2, .sec-title, .zw-h2, .nf-sec-h2, .mb-h2, .cm-h2,
+.chap-h2, .fm-h2, .wj-h2, .jb-h2, .banner__item__text h2, .categories__text h2 {
+  font-size: clamp(19px, 1.85vw, 27px) !important;
+  line-height: 1.28 !important;
+}
+
+/* Mid-Page Card H3 & Product Titles */
+h3, .zw-gift-b h3, .zw-sku h3, .nf-item h3, .op-sku h3, .daily-name {
+  font-size: clamp(16.5px, 1.35vw, 19.5px) !important;
+  line-height: 1.35 !important;
+}
+
+/* Subtitles, Body Copy & Prices */
+.hero-sub, .op-hero-p, .zw-sub, .nf-p, .nf-sec-p, .sec-p, .sec-sub, .chap-p, .hero__text p {
+  font-size: clamp(14.5px, 1.08vw, 16.5px) !important;
+  line-height: 1.6 !important;
+}
+.zw-gift-price, .zw-sku-p, .daily-price, .daily-disc, .nf-price-row strong,
+.op-sku-price, .bd-card-price, .kpi-num, .spot-num, .b-num {
+  font-size: clamp(18.5px, 1.65vw, 24px) !important;
+}
+
+/* Tight Row-Gap & Non-Breaking Menu Items Across All Headers */
+.nav-links, .bd-links, .cat-links, .op-links, .ll-nav-links, .nf-nav-l,
+.zw-links, .mb-links, .cm-nav, .jb-nav, .ky-nav, .fv-links, .ys-nav,
+.fm-nav, .ms-qnav, .wj-nav, .br-nav {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  row-gap: 6px !important;
+  column-gap: 20px !important;
+  line-height: 1.35 !important;
+  font-size: 14.5px !important;
+}
+.nav-links a, .bd-links a, .cat-links a, .op-links a, .ll-nav-links a, .nf-nav-l a,
+.zw-links a, .mb-links a, .cm-nav a, .jb-nav a, .ky-nav a, .fv-links a, .ys-nav a,
+.fm-nav a, .ms-qnav a, .wj-nav a, .br-nav a {
+  white-space: nowrap !important;
+}
+
+.top-strip, .topbar-k, .op-top, .ll-top, .zw-top, .mb-top, .ky-top, .fv-top, .ys-util, .ms-top {
+  padding: 7px 18px !important;
+  font-size: 12.5px !important;
+  line-height: 1.4 !important;
+  row-gap: 6px !important;
+  column-gap: 12px !important;
+  flex-wrap: wrap !important;
+}
+
+/* Clean 2-Row Mobile/Narrow-Window Header Layout (No Vertical Chimney, No Huge Vertical Gaps!) */
+@media (max-width: 1040px) {
+  .hdr-inner, .bd-n-in, .op-nav-in, .ll-h-in, .nf-h-in, .zw-nav-in, .mb-nav,
+  .cm-h-in, .jb-h-in, .ky-header, .fv-nav, .ys-h-in, .fm-h-in, .ms-h-in, .wj-h-in, .br-h-in {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding: 10px 16px !important;
+    height: auto !important;
+    min-height: 0 !important;
+    row-gap: 8px !important;
+    column-gap: 10px !important;
+  }
+  .nf-brand { order: 1 !important; text-align: left !important; }
+  .nf-nav-r { order: 2 !important; }
+  .brand, .bd-brand, .brand-silly, .op-brand, .ll-logo, .nf-brand, .zw-brand, .mb-brand,
+  .cm-logo, .jb-brand, .ky-brand, .fv-brand, .ys-logo, .fm-brand, .ms-brand, .wj-logo, .br-logo {
+    font-size: 19px !important;
+  }
+  .cart-btn, .bd-cart, .cart-pill, .op-cart-btn, .ll-bag-btn, .nf-cart, .zw-bag,
+  .mb-cart-btn, .cm-bag, .jb-cta, .ky-cta, .fv-cta, .fm-cta, .wj-cta, .br-cta {
+    padding: 7px 12px !important;
+    font-size: 13px !important;
+  }
+  .nav-links, .bd-links, .op-links, .ll-nav-links, .nf-nav-l, .zw-links, .mb-links,
+  .cm-nav, .jb-nav, .ky-nav, .fv-links, .ys-nav, .fm-nav, .ms-qnav, .wj-nav, .br-nav {
+    order: 3 !important;
+    flex: 0 0 100% !important;
+    width: 100% !important;
+    justify-content: flex-start !important;
+    padding-top: 7px !important;
+    margin-top: 2px !important;
+    border-top: 1px solid rgba(128, 128, 128, 0.18) !important;
+    row-gap: 5px !important;
+    column-gap: 14px !important;
+    font-size: 13.5px !important;
+  }
+  /* db3 compact 2-row header */
+  .header-r1 {
+    padding: 10px 16px 6px !important;
+    row-gap: 6px !important;
+    column-gap: 10px !important;
+    flex-wrap: wrap !important;
+  }
+  .search-underline { display: none !important; }
+  .r1-actions { gap: 10px !important; font-size: 13px !important; }
+  .header-r2 {
+    padding: 4px 16px 10px !important;
+    row-gap: 6px !important;
+    column-gap: 10px !important;
+    flex-wrap: wrap !important;
+  }
+  .cat-links {
+    row-gap: 5px !important;
+    column-gap: 13px !important;
+    font-size: 13.5px !important;
+  }
+  .pill-trial { padding: 5px 12px !important; font-size: 12.5px !important; }
+  .hero-copy, .zw-hero-in, .nf-hero-in, .op-hero-in, .zw-sec, .nf-sec, .sec {
+    padding-top: 34px !important;
+    padding-bottom: 38px !important;
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+}
+</style>
 </head>
 <body>
 <header class="cm-header">

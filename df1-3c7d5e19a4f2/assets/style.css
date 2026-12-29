@@ -37,8 +37,8 @@ body {
   background: var(--bg-ivory);
   color: var(--ink);
   font-family: var(--sans);
-  font-size: 20px;
-  line-height: 1.82;
+  font-size: 17.5px;
+  line-height: 1.74;
   letter-spacing: -0.01em;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
@@ -264,18 +264,18 @@ td.mono, td .mono { white-space: nowrap; }
 }
 .lux-h1 {
   font-family: var(--display);
-  font-size: clamp(40px, 3.35vw, 56px);
-  line-height: 1.22;
+  font-size: clamp(25px, 2.65vw, 40px);
+  line-height: 1.24;
   font-weight: 800;
   letter-spacing: -0.025em;
-  margin: 26px 0 24px;
+  margin: 22px 0 20px;
   color: #ffffff;
 }
 .lux-lead {
-  font-size: 21px;
-  line-height: 1.82;
+  font-size: 17.5px;
+  line-height: 1.74;
   color: #d7dce6;
-  margin: 0 0 38px;
+  margin: 0 0 32px;
   max-width: 720px;
 }
 
@@ -499,8 +499,8 @@ td.mono, td .mono { white-space: nowrap; }
 }
 .sec-h2 {
   font-family: var(--display);
-  font-size: clamp(32px, 2.8vw, 46px);
-  line-height: 1.25;
+  font-size: clamp(23px, 2.25vw, 34px);
+  line-height: 1.26;
   font-weight: 800;
   margin: 0;
   color: var(--ink);

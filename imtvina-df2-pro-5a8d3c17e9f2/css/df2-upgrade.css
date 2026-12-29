@@ -24,8 +24,8 @@ html, body, p, a, li, div, input, button, select, textarea, label, h1, h2, h3, h
 html:lang(ko) * { word-break: keep-all; }
 
 body {
-    font-size: 19.5px;
-    line-height: 1.78;
+    font-size: 17.5px;
+    line-height: 1.72;
     color: var(--ink-body);
     background-color: #ffffff;
     overflow-x: hidden !important;
@@ -261,9 +261,9 @@ td.mono-spec { white-space: nowrap; }
     margin-bottom: 16px;
 }
 .sec-title {
-    font-size: clamp(32px, 2.75vw, 44px);
+    font-size: clamp(23px, 2.25vw, 34px);
     font-weight: 800;
-    line-height: 1.26;
+    line-height: 1.28;
     color: var(--dark);
     letter-spacing: -0.02em;
 }
@@ -310,17 +310,17 @@ td.mono-spec { white-space: nowrap; }
     margin-bottom: 22px;
 }
 .header-carousel h1 {
-    font-size: clamp(36px, 3.45vw, 54px);
+    font-size: clamp(25px, 2.75vw, 41px);
     font-weight: 800;
-    line-height: 1.22;
+    line-height: 1.24;
     letter-spacing: -0.02em;
     text-shadow: 0 4px 24px rgba(0, 0, 0, 0.45);
 }
 .header-carousel p {
-    font-size: 20.5px !important;
-    line-height: 1.78;
+    font-size: 17.5px !important;
+    line-height: 1.72;
     color: #e6eaf2 !important;
-    max-width: 760px;
+    max-width: 740px;
 }
 .header-carousel .owl-dots .owl-dot {
     width: 54px;
