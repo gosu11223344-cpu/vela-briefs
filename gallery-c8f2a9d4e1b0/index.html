@@ -32,6 +32,8 @@ body {
 .g-code { position: absolute; top: 14px; left: 14px; padding: 6px 14px; border-radius: 999px; font-size: 14.5px; font-weight: 800; color: #fff; }
 .badge-b2c { background: #dc2626; }
 .badge-b2b { background: #1d4ed8; }
+.badge-prod { background: #059669; }
+.g-card.is-prod { border: 2px solid #0f172a; box-shadow: 0 12px 30px rgba(15,23,42,.10); }
 .g-body { padding: 22px 24px; flex: 1; display: flex; flex-direction: column; }
 .g-body h3 { font-size: 20px; font-weight: 800; margin: 0 0 8px; color: #0f172a; line-height: 1.35; }
 .g-body p { font-size: 15.5px; color: #475569; margin: 0 0 14px; }
@@ -59,13 +61,73 @@ body {
 </header>
 
 <div class="filter-bar">
-  <button type="button" class="f-btn active" data-flt="ALL">전체 시안 20종</button>
-  <button type="button" class="f-btn" data-flt="NEW">신규 추가 8종 (db7~10 · df7~10)</button>
-  <button type="button" class="f-btn" data-flt="B2C">베트남 B2C 쇼핑몰 10종 (db1 ~ db10)</button>
-  <button type="button" class="f-btn" data-flt="B2B">베트남 공장 B2B 쇼룸 10종 (df1 ~ df10)</button>
+  <button type="button" class="f-btn active" data-flt="ALL">전체 모음 (실전본 4종 + 시안 20종)</button>
+  <button type="button" class="f-btn" data-flt="PROD">★ 실전 완성 후보 4종 (B2C + B2B)</button>
+  <button type="button" class="f-btn" data-flt="B2C">베트남 B2C 쇼핑몰 (실전몰 + db1~10)</button>
+  <button type="button" class="f-btn" data-flt="B2B">베트남 공장 B2B 쇼룸 (실전 3종 + df1~10)</button>
+  <button type="button" class="f-btn" data-flt="NEW">신규 시안 8종 (db7~10 · df7~10)</button>
 </div>
 
 <main class="grid-wrap">
+      <article class="g-card is-prod" data-kind="B2B" data-new="0" data-prod="1">
+        <a href="https://gosu11223344-cpu.github.io/vela-briefs/imtvina-df2-pro-5a8d3c17e9f2/" target="_blank" rel="noopener" class="g-thumb">
+          <img src="img/prod_df2_pro.jpg" alt="DF2 업그레이드 프로덕션 쇼룸">
+          <span class="g-code badge-prod">★ 실전 B2B · DF2 업그레이드</span>
+        </a>
+        <div class="g-body">
+          <h3>[실전 B2B-1] DF2 업그레이드 프로덕션 쇼룸 (정식 CI · 접이식 규격표)</h3>
+          <p>정통 iMT-VINA 투톤 블루 CI + 보정 실사/글로벌 OEM 25종 + 클릭 펼침 8+7 규격·물성표 + 5대 PDF</p>
+          <div class="lang-quick"><a href="https://gosu11223344-cpu.github.io/vela-briefs/imtvina-df2-pro-5a8d3c17e9f2/?lang=kr" target="_blank" rel="noopener">KR (한국어)</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/imtvina-df2-pro-5a8d3c17e9f2/?lang=en" target="_blank" rel="noopener">EN</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/imtvina-df2-pro-5a8d3c17e9f2/?lang=vn" target="_blank" rel="noopener">VN (Tiếng Việt)</a></div>
+          <div class="g-foot">
+            <a href="https://gosu11223344-cpu.github.io/vela-briefs/imtvina-df2-pro-5a8d3c17e9f2/" target="_blank" rel="noopener" class="g-open-btn">DF2 업그레이드본 열기 &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="g-card is-prod" data-kind="B2B" data-new="0" data-prod="1">
+        <a href="https://gosu11223344-cpu.github.io/vela-briefs/imtvina-df1-lux-8c4a2e91f5b7/" target="_blank" rel="noopener" class="g-thumb">
+          <img src="img/df1.jpg" alt="DF1 하이엔드 럭셔리 쇼룸">
+          <span class="g-code badge-prod">★ 실전 B2B · DF1 럭셔리</span>
+        </a>
+        <div class="g-body">
+          <h3>[실전 B2B-2] DF1 하이엔드 아키텍처 쇼룸 (포슬린 화이트 × 부분 블랙·골드)</h3>
+          <p>60분 실시간 오딧 4구역 스테이지 + 스위스 직각 그리드 + 블랙 벨벳 인증금고 + 투톤 RFQ</p>
+          <div class="lang-quick"><a href="https://gosu11223344-cpu.github.io/vela-briefs/imtvina-df1-lux-8c4a2e91f5b7/?lang=kr" target="_blank" rel="noopener">KR (한국어)</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/imtvina-df1-lux-8c4a2e91f5b7/?lang=en" target="_blank" rel="noopener">EN</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/imtvina-df1-lux-8c4a2e91f5b7/?lang=vn" target="_blank" rel="noopener">VN (Tiếng Việt)</a></div>
+          <div class="g-foot">
+            <a href="https://gosu11223344-cpu.github.io/vela-briefs/imtvina-df1-lux-8c4a2e91f5b7/" target="_blank" rel="noopener" class="g-open-btn">DF1 럭셔리본 열기 &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="g-card is-prod" data-kind="B2B" data-new="0" data-prod="1">
+        <a href="https://gosu11223344-cpu.github.io/vela-briefs/imtvina-b2b-7e4a9c21d8b5/" target="_blank" rel="noopener" class="g-thumb">
+          <img src="img/prod_b2b_8p.jpg" alt="8페이지 독립형 B2B 쇼룸">
+          <span class="g-code badge-prod">★ 실전 B2B · 8페이지 독립형</span>
+        </a>
+        <div class="g-body">
+          <h3>[실전 B2B-3] 8개 독립 페이지 멀티 쇼룸 (상단 블랙 × 본문 순백 화이트)</h3>
+          <p>홈·설비·품질·금형이전·FDI·공단특판·5대 PDF·RFQ 8페이지 분리 구조 (폰트 정돈 완료)</p>
+          <div class="lang-quick"><a href="https://gosu11223344-cpu.github.io/vela-briefs/imtvina-b2b-7e4a9c21d8b5/?lang=kr" target="_blank" rel="noopener">KR (한국어)</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/imtvina-b2b-7e4a9c21d8b5/?lang=en" target="_blank" rel="noopener">EN</a><a href="https://gosu11223344-cpu.github.io/vela-briefs/imtvina-b2b-7e4a9c21d8b5/?lang=vn" target="_blank" rel="noopener">VN (Tiếng Việt)</a></div>
+          <div class="g-foot">
+            <a href="https://gosu11223344-cpu.github.io/vela-briefs/imtvina-b2b-7e4a9c21d8b5/" target="_blank" rel="noopener" class="g-open-btn">8페이지 B2B 쇼룸 열기 &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="g-card is-prod" data-kind="B2C" data-new="0" data-prod="1">
+        <a href="https://gosu11223344-cpu.github.io/vela-briefs/onetop-b2c-3f9c2a74e1d8/" target="_blank" rel="noopener" class="g-thumb">
+          <img src="img/db3.jpg" alt="1-top.vn 실전 6페이지 자사몰">
+          <span class="g-code badge-b2c">★ 실전 B2C · 6페이지 자사몰</span>
+        </a>
+        <div class="g-body">
+          <h3>[실전 B2C] 1-top.vn 6페이지 3개국어 리뉴얼 자사몰 (DB3 기반)</h3>
+          <p>주력 세트 장바구니·VietQR/MoMo/COD 주문·Quatest 1·OT-12 양념통(PP)·Zalo 고객센터</p>
+          <div class="lang-quick"><span class="tag-vn">VN / KR / EN · 6 Pages · Cart &amp; Checkout</span></div>
+          <div class="g-foot">
+            <a href="https://gosu11223344-cpu.github.io/vela-briefs/onetop-b2c-3f9c2a74e1d8/" target="_blank" rel="noopener" class="g-open-btn">실전 B2C 쇼핑몰 열기 &rarr;</a>
+          </div>
+        </div>
+      </article>
   
       <article class="g-card" data-kind="B2C" data-new="0">
         <a href="https://gosu11223344-cpu.github.io/vela-briefs/db1-8f2a9c41e7b0/" target="_blank" rel="noopener" class="g-thumb">
@@ -360,7 +422,10 @@ document.querySelectorAll('.f-btn').forEach(function(btn){
     btn.classList.add('active');
     var k = btn.getAttribute('data-flt');
     document.querySelectorAll('.g-card').forEach(function(card){
-      var show = (k==='ALL') || (k==='NEW' && card.getAttribute('data-new')==='1') || (card.getAttribute('data-kind')===k);
+      var show = (k==='ALL')
+        || (k==='PROD' && card.getAttribute('data-prod')==='1')
+        || (k==='NEW' && card.getAttribute('data-new')==='1')
+        || (card.getAttribute('data-kind')===k);
       card.style.display = show ? '' : 'none';
     });
   });
