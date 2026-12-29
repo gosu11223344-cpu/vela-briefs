@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://1-top.vn/sitemap.xml
