@@ -213,7 +213,7 @@ h3, .zw-gift-b h3, .zw-sku h3, .nf-item h3, .op-sku h3, .daily-name {
   <div class="mb-links">
     <a href="#picker" data-vn="Chọn Combo" data-en="Bundle Picker">Chọn Combo</a>
     <a href="#commuter" data-vn="Mang Cơm Xe Máy" data-en="Commuter Proof">Mang Cơm Xe Máy</a>
-    <a href="#footer" data-vn="Quatest 1 &amp; BCT" data-en="Safety &amp; BCT">Quatest 1 &amp; BCT</a>
+    <a href="#features" data-vn="Đặc Điểm &amp; Quatest 1" data-en="Features &amp; Lab">Đặc Điểm &amp; Quatest 1</a>
   </div>
   <button type="button" class="mb-cart-btn js-open-cart"><span data-vn="Giỏ" data-en="Cart">Giỏ</span> (<span class="js-cart-cnt">1</span>) · <span class="js-cart-sum">732.000đ</span></button>
 </nav>
@@ -283,6 +283,541 @@ h3, .zw-gift-b h3, .zw-sku h3, .nf-item h3, .op-sku h3, .daily-name {
     <div class="mb-mod-card"><img src="img/reel-4.jpg" alt="Fridge"><div><h3 data-vn="Xếp Chồng Gấp Đôi" data-en="2X Modular Stack">Xếp Chồng Gấp Đôi</h3><p data-vn="[Bố cục hiển thị đánh giá sau khi tích lũy phản hồi thực tế]" data-en="[Review display layout example — verified ratings appear post-launch]">[Bố cục hiển thị đánh giá sau khi tích lũy phản hồi thực tế]</p></div></div>
   </div>
 </section>
+
+<!-- BEGIN B2C-PRODUCT-FEATURES -->
+<style id="b2c-ft-style">
+.b2c-ft-wrap {
+  background: #f2ede2;
+  color: #1f332c;
+  border-top: 1px solid #d7e3dd;
+}
+.b2c-ft-in {
+  max-width: 1380px;
+  margin: 0 auto;
+  padding: 54px 28px;
+}
+.b2c-ft-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 26px;
+  padding-bottom: 14px;
+  border-bottom: 1.5px solid #d7e3dd;
+}
+.b2c-ft-kicker {
+  font-size: 12px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.13em !important;
+  text-transform: uppercase !important;
+  color: #2e5e4e !important;
+  margin-bottom: 6px !important;
+}
+.b2c-ft-h2 {
+  font-size: clamp(19px, 1.85vw, 26px) !important;
+  line-height: 1.28 !important;
+  font-weight: 800 !important;
+  margin: 0 !important;
+  color: #1f332c !important;
+  letter-spacing: -0.02em !important;
+}
+.b2c-ft-lead {
+  font-size: clamp(14px, 1.04vw, 15.5px) !important;
+  line-height: 1.58 !important;
+  color: #475f56 !important;
+  margin: 6px 0 0 !important;
+  max-width: 740px;
+}
+.b2c-ft-pills {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.b2c-ft-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 11px;
+  font-size: 12.5px !important;
+  font-weight: 700 !important;
+  border-radius: 20px;
+  background: #eef6f2;
+  color: #2e5e4e;
+  border: 1px solid #d7e3dd;
+  white-space: nowrap;
+}
+.b2c-ft-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 24px;
+}
+.b2c-ft-card {
+  min-width: 0;
+  background: #ffffff;
+  border: 1px solid #d7e3dd;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.b2c-ft-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #f1f5f9;
+}
+.b2c-ft-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.b2c-ft-media img.pos-gasket { object-position: center 76%; }
+.b2c-ft-media img.pos-table { object-position: center 82%; }
+.b2c-ft-media img.pos-ot12 { transform: scale(1.22); transform-origin: center 44%; object-position: center 44%; }
+.b2c-ft-chip {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  background: rgba(15, 23, 42, 0.84);
+  color: #ffffff;
+  padding: 4px 9px;
+  font-size: 11px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.05em;
+  border-radius: 4px;
+}
+.b2c-ft-chip.live { background: #2e5e4e; }
+.b2c-ft-chip.pp { background: #b45309; }
+.b2c-ft-body {
+  padding: 16px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+.b2c-ft-tag {
+  display: inline-block;
+  width: fit-content;
+  padding: 3px 9px;
+  font-size: 11.5px !important;
+  font-weight: 800 !important;
+  background: #eef6f2;
+  color: #2e5e4e;
+  border-radius: 999px;
+}
+.b2c-ft-tag.pp {
+  background: #fef3c7;
+  color: #92400e;
+}
+.b2c-ft-card h3 {
+  font-size: clamp(15.5px, 1.22vw, 18px) !important;
+  line-height: 1.35 !important;
+  font-weight: 800 !important;
+  margin: 2px 0 0 !important;
+  color: #1f332c !important;
+}
+.b2c-ft-card p {
+  font-size: 14px !important;
+  line-height: 1.58 !important;
+  color: #475f56 !important;
+  margin: 0 !important;
+}
+/* Pastel Color Strip + Quatest 1 Proof 2-Col Band */
+.b2c-ft-proof {
+  display: grid;
+  grid-template-columns: 1.28fr 0.92fr;
+  gap: 20px;
+  margin-bottom: 18px;
+  align-items: stretch;
+}
+.b2c-ft-qbox {
+  min-width: 0;
+  background: #1f332c;
+  color: #faf7f0;
+  border-radius: 20px;
+  padding: 22px 24px;
+  display: grid;
+  grid-template-columns: 168px 1fr;
+  gap: 20px;
+  align-items: center;
+}
+.b2c-ft-cert-thumb {
+  background: #ffffff;
+  padding: 6px;
+  border-radius: 8px;
+  cursor: zoom-in;
+  border: 1px solid rgba(255,255,255,0.22);
+  text-align: center;
+}
+.b2c-ft-cert-thumb img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  display: block;
+}
+.b2c-ft-cert-cap {
+  display: block;
+  margin-top: 5px;
+  font-size: 11.5px !important;
+  font-weight: 700 !important;
+  color: #0f172a;
+}
+.b2c-ft-qk {
+  font-size: 11.5px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #fb923c;
+  margin-bottom: 5px;
+}
+.b2c-ft-qbox h3 {
+  font-size: clamp(16px, 1.32vw, 19px) !important;
+  line-height: 1.34 !important;
+  font-weight: 800 !important;
+  color: #faf7f0 !important;
+  margin: 0 0 8px !important;
+}
+.b2c-ft-qbox p {
+  font-size: 13.8px !important;
+  line-height: 1.56 !important;
+  color: #d7e3dd !important;
+  margin: 0 0 12px !important;
+}
+.b2c-ft-qbadges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.b2c-ft-qbadges span {
+  font-size: 12px !important;
+  font-weight: 700;
+  padding: 4px 9px;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.18);
+  color: #faf7f0;
+  border-radius: 6px;
+}
+.b2c-ft-colorbox {
+  min-width: 0;
+  background: #ffffff;
+  border: 1px solid #d7e3dd;
+  border-radius: 20px;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.b2c-ft-colorbox img {
+  width: 100%;
+  height: 88px;
+  object-fit: contain;
+  display: block;
+  margin-bottom: 10px;
+}
+.b2c-ft-colorbox h3 {
+  font-size: clamp(15.5px, 1.2vw, 17.5px) !important;
+  line-height: 1.34 !important;
+  margin: 0 0 5px !important;
+  font-weight: 800 !important;
+  color: #1f332c !important;
+}
+.b2c-ft-colorbox p {
+  font-size: 13.8px !important;
+  line-height: 1.54 !important;
+  color: #475f56 !important;
+  margin: 0 !important;
+}
+/* Click-to-Expand Official Size & Material Spec Drawer */
+.b2c-ft-spec {
+  background: #ffffff;
+  border: 1px solid #d7e3dd;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.b2c-ft-spec summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 14.5px !important;
+  font-weight: 800 !important;
+  color: #1f332c;
+  user-select: none;
+}
+.b2c-ft-spec summary::-webkit-details-marker { display: none; }
+.b2c-ft-spec-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  font-size: 12.5px !important;
+  font-weight: 800;
+  background: #eef6f2;
+  color: #2e5e4e;
+  border: 1px solid #d7e3dd;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.b2c-ft-spec[open] summary {
+  border-bottom: 1px solid #d7e3dd;
+}
+.b2c-ft-tbl-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 14px 18px 18px;
+}
+.b2c-ft-tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px !important;
+  min-width: 540px;
+}
+.b2c-ft-tbl th {
+  text-align: left;
+  padding: 9px 10px;
+  background: #f2ede2;
+  color: #1f332c;
+  font-weight: 800;
+  border-bottom: 1.5px solid #d7e3dd;
+}
+.b2c-ft-tbl td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #d7e3dd;
+  color: #475f56;
+}
+.b2c-ft-tbl td strong { color: #1f332c; }
+/* Lightbox for Quatest 1 Certificate */
+.b2c-ft-lb {
+  position: fixed;
+  inset: 0;
+  background: rgba(9, 13, 22, 0.86);
+  z-index: 10050;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+}
+.b2c-ft-lb.open { display: flex; }
+.b2c-ft-lb-box {
+  position: relative;
+  max-width: 1020px;
+  width: 100%;
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 10px;
+}
+.b2c-ft-lb-box img {
+  width: 100%;
+  max-height: 82vh;
+  object-fit: contain;
+  display: block;
+}
+.b2c-ft-lb-close {
+  position: absolute;
+  top: -14px;
+  right: -10px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 0;
+  background: #111827;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 800;
+  cursor: pointer;
+}
+@media (max-width: 1040px) {
+  .b2c-ft-in { padding: 38px 16px !important; }
+  .b2c-ft-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .b2c-ft-proof { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .b2c-ft-grid { grid-template-columns: 1fr; }
+  .b2c-ft-qbox { grid-template-columns: 1fr; padding: 18px; }
+  .b2c-ft-cert-thumb { max-width: 240px; margin: 0 auto; }
+  .b2c-ft-spec summary { flex-wrap: wrap; padding: 12px 15px; font-size: 13.8px !important; }
+}
+</style>
+
+<section class="b2c-ft-wrap" id="features">
+  <div class="b2c-ft-in">
+    <div class="b2c-ft-head">
+      <div>
+        <div class="b2c-ft-kicker" data-vn="6 ĐẶC ĐIỂM CỐT LÕI &amp; KIỂM ĐỊNH QUATEST 1" data-en="6 CORE PRODUCT FEATURES &amp; QUATEST 1 PROOF">6 ĐẶC ĐIỂM CỐT LÕI &amp; KIỂM ĐỊNH QUATEST 1</div>
+        <h2 class="b2c-ft-h2" data-vn="Vì Sao Hộp Bảo Quản 1-TOP Khác Biệt Hoàn Toàn Với Hộp 4 Tai Gài Cũ?" data-en="Why 1-TOP Outperforms Ordinary 4-Clip Kitchen Containers">Vì Sao Hộp Bảo Quản 1-TOP Khác Biệt Hoàn Toàn Với Hộp 4 Tai Gài Cũ?</h2>
+        <p class="b2c-ft-lead" data-vn="Kết hợp cơ chế khóa tự động 1 giây bằng sáng chế Hàn Quốc, thân hộp SK Ecozen® trong suốt như pha lê (tách bạch với hũ gia vị OT-12 dùng BPA-Free PP nguyên sinh) và thiết kế gioăng tháo rời chống ẩm mốc." data-en="Combining Korean-patented 1-second auto-locking, glass-clear SK Ecozen® bodies (transparently separated from OT-12 Virgin BPA-Free PP spice jars), and a crevice-free removable platinum silicone seal.">Kết hợp cơ chế khóa tự động 1 giây bằng sáng chế Hàn Quốc, thân hộp SK Ecozen® trong suốt như pha lê (tách bạch với hũ gia vị OT-12 dùng BPA-Free PP nguyên sinh) và thiết kế gioăng tháo rời chống ẩm mốc.</p>
+      </div>
+      <div class="b2c-ft-pills">
+        <span class="b2c-ft-pill">Patent KR 10-2878885</span>
+        <span class="b2c-ft-pill">SK Ecozen® T110G</span>
+        <span class="b2c-ft-pill">Quatest 1 (5/5)</span>
+      </div>
+    </div>
+
+    <div class="b2c-ft-grid">
+      <article class="b2c-ft-card">
+        <div class="b2c-ft-media">
+          <img src="../onetop-b2c-3f9c2a74e1d8/assets/img/gif-01-autolock.gif" alt="1-TOP 1-Second Auto-Lock Real Action GIF" loading="eager" decoding="async">
+          <span class="b2c-ft-chip live" data-vn="GIF THỰC TẾ · KHÓA 1S" data-en="LIVE GIF · 1S LOCK">GIF THỰC TẾ · KHÓA 1S</span>
+        </div>
+        <div class="b2c-ft-body">
+          <span class="b2c-ft-tag" data-vn="01 · BẰNG SÁNG CHẾ HÀN QUỐC" data-en="01 · KOREAN PATENTED LOCK">01 · BẰNG SÁNG CHẾ HÀN QUỐC</span>
+          <h3 data-vn="Ấn Nhẹ Khóa Tự Động 1 Giây · Mở 1 Tay" data-en="1-Second One-Press Auto-Lock">Ấn Nhẹ Khóa Tự Động 1 Giây · Mở 1 Tay</h3>
+          <p data-vn="Không còn cảnh bẻ từng tai gài 4 cạnh đau cổ tay hay gãy khớp nhựa. Ấn nhẹ chính giữa nắp để ép kín khí tức thì và mở nhẹ chỉ với 1 lẫy." data-en="Eliminates stiff, brittle 4-side clips. Press center once to expel excess air for a tight seal, and lift one tab effortlessly with a single hand.">Không còn cảnh bẻ từng tai gài 4 cạnh đau cổ tay hay gãy khớp nhựa. Ấn nhẹ chính giữa nắp để ép kín khí tức thì và mở nhẹ chỉ với 1 lẫy.</p>
+        </div>
+      </article>
+
+      <article class="b2c-ft-card">
+        <div class="b2c-ft-media">
+          <img src="../onetop-b2c-3f9c2a74e1d8/assets/img/ed-05-gasket.jpg" class="pos-gasket" alt="1-Second Removable Platinum Silicone Gasket" loading="eager" decoding="async">
+          <span class="b2c-ft-chip" data-vn="KHÔNG KHE ĐỌNG NƯỚC" data-en="ZERO-MOLD CHANNEL">KHÔNG KHE ĐỌNG NƯỚC</span>
+        </div>
+        <div class="b2c-ft-body">
+          <span class="b2c-ft-tag" data-vn="02 · VỆ SINH VẬT LÝ 3 LỚP" data-en="02 · 3-LAYER HYGIENE DESIGN">02 · VỆ SINH VẬT LÝ 3 LỚP</span>
+          <h3 data-vn="Gioăng Silicon Bạch Kim Tháo Rời 1 Giây" data-en="Finger-Pull Platinum Silicone Gasket">Gioăng Silicon Bạch Kim Tháo Rời 1 Giây</h3>
+          <p data-vn="Tháo gioăng bằng ngón tay không cần dao nhọn hay tăm cạy, giúp rửa sạch 100% dầu mỡ và ngăn mốc đen khe nắp trong mùa nồm ẩm Việt Nam." data-en="Pull out the platinum-cured silicone gasket with your fingers—no sharp knives required—blocking trapped residue and black mold in humid kitchens.">Tháo gioăng bằng ngón tay không cần dao nhọn hay tăm cạy, giúp rửa sạch 100% dầu mỡ và ngăn mốc đen khe nắp trong mùa nồm ẩm Việt Nam.</p>
+        </div>
+      </article>
+
+      <article class="b2c-ft-card">
+        <div class="b2c-ft-media">
+          <img src="../onetop-b2c-3f9c2a74e1d8/assets/img/ed-03-table.jpg" class="pos-table" alt="Crystal-Clear SK Ecozen T110G Container" loading="eager" decoding="async">
+          <span class="b2c-ft-chip" data-vn="ĐỘ TRONG SUỐT 86%" data-en="86% LIGHT CLARITY">ĐỘ TRONG SUỐT 86%</span>
+        </div>
+        <div class="b2c-ft-body">
+          <span class="b2c-ft-tag" data-vn="03 · SK ECOZEN® BIO-COPOLYESTER" data-en="03 · SK ECOZEN® BIO-COPOLYESTER">03 · SK ECOZEN® BIO-COPOLYESTER</span>
+          <h3 data-vn="Trong Như Thủy Tinh · Không Bám Mùi Nước Mắm" data-en="Glass-Like Clarity · Stain &amp; Odor Free">Trong Như Thủy Tinh · Không Bám Mùi Nước Mắm</h3>
+          <p data-vn="Vật liệu sinh học SK Chemicals Hàn Quốc (BPA/Phthalate Free) sáng bóng như pha lê nhưng nhẹ và rơi không vỡ; đựng kim chi, cà ri, nước mắm không ố màu." data-en="Plant-derived Korean SK Ecozen® T110G delivers crystal table presentation without glass breakage, resisting fish sauce, curry, and kimchi odors.">Vật liệu sinh học SK Chemicals Hàn Quốc (BPA/Phthalate Free) sáng bóng như pha lê nhưng nhẹ và rơi không vỡ; đựng kim chi, cà ri, nước mắm không ố màu.</p>
+        </div>
+      </article>
+
+      <article class="b2c-ft-card">
+        <div class="b2c-ft-media">
+          <img src="../onetop-b2c-3f9c2a74e1d8/assets/img/life-dishwasher.jpg" alt="-20C to 110C Dishwasher and Microwave Safe" loading="eager" decoding="async">
+          <span class="b2c-ft-chip" data-vn="-20°C ĐẾN 110°C" data-en="-20°C TO 110°C">-20°C ĐẾN 110°C</span>
+        </div>
+        <div class="b2c-ft-body">
+          <span class="b2c-ft-tag" data-vn="04 · ĐỘ BỀN NHIỆT TOÀN DIỆN" data-en="04 · FULL THERMAL ENDURANCE">04 · ĐỘ BỀN NHIỆT TOÀN DIỆN</span>
+          <h3 data-vn="Ngăn Đông -20°C · Lò Vi Sóng &amp; Máy Rửa Chén 110°C" data-en="Freezer, Microwave &amp; Dishwasher Ready">Ngăn Đông -20°C · Lò Vi Sóng &amp; Máy Rửa Chén 110°C</h3>
+          <p data-vn="Bảo quản cấp đông sâu, rã đông hâm nóng lò vi sóng (mở khóa nắp) và rửa máy nước nóng 110°C mỗi ngày mà không biến dạng hay đục bề mặt." data-en="Engineered to transition from -20°C deep-freeze meal prep to microwave reheating (lid unlocked) and 110°C dishwasher sanitizing without clouding.">Bảo quản cấp đông sâu, rã đông hâm nóng lò vi sóng (mở khóa nắp) và rửa máy nước nóng 110°C mỗi ngày mà không biến dạng hay đục bề mặt.</p>
+        </div>
+      </article>
+
+      <article class="b2c-ft-card">
+        <div class="b2c-ft-media">
+          <img src="../onetop-b2c-3f9c2a74e1d8/assets/img/life-fridge.jpg" alt="2X Fridge Modular Stacking and Hex Truss" loading="eager" decoding="async">
+          <span class="b2c-ft-chip" data-vn="GỌN TỦ LẠNH 2X" data-en="2X FRIDGE SPACE">GỌN TỦ LẠNH 2X</span>
+        </div>
+        <div class="b2c-ft-body">
+          <span class="b2c-ft-tag" data-vn="05 · TRUSS 6 GÓC &amp; GỜ 10MM" data-en="05 · HEX TRUSS &amp; 10MM RIM">05 · TRUSS 6 GÓC &amp; GỜ 10MM</span>
+          <h3 data-vn="Xếp Chồng Vững Gấp Đôi &amp; Úp Ngược Đậy Bánh" data-en="2X Modular Stacking &amp; Cake Dome Mode">Xếp Chồng Vững Gấp Đôi &amp; Úp Ngược Đậy Bánh</h3>
+          <p data-vn="Khung chịu lực Truss 6 góc cùng gờ định vị 10mm giữ chồng hộp đứng vững không trượt đổ; khi úp ngược, nắp phẳng trở thành khay đậy bánh kem tiện dụng." data-en="6-angle structural truss ribs and a 10mm nesting rim lock tall stacks securely in the fridge, or flip upside-down into a crystal cake dome.">Khung chịu lực Truss 6 góc cùng gờ định vị 10mm giữ chồng hộp đứng vững không trượt đổ; khi úp ngược, nắp phẳng trở thành khay đậy bánh kem tiện dụng.</p>
+        </div>
+      </article>
+
+      <article class="b2c-ft-card">
+        <div class="b2c-ft-media">
+          <img src="../onetop-b2c-3f9c2a74e1d8/assets/img/ot12-spread.jpg" class="pos-ot12" alt="OT-12 3-Step Spice Jar Virgin BPA-Free PP" loading="eager" decoding="async">
+          <span class="b2c-ft-chip pp" data-vn="BPA-FREE PP RIÊNG BIỆT" data-en="DEDICATED BPA-FREE PP">BPA-FREE PP RIÊNG BIỆT</span>
+        </div>
+        <div class="b2c-ft-body">
+          <span class="b2c-ft-tag pp" data-vn="06 · MINH BẠCH CHẤT LIỆU OT-12" data-en="06 · HONEST OT-12 MATERIAL SPLIT">06 · MINH BẠCH CHẤT LIỆU OT-12</span>
+          <h3 data-vn="Hũ Gia Vị Xoay 3 Mức OT-12 (BPA-Free PP)" data-en="OT-12 3-Step Click Spice Jar (Virgin PP)">Hũ Gia Vị Xoay 3 Mức OT-12 (BPA-Free PP)</h3>
+          <p data-vn="Công bố rõ từng dòng: hộp kín (5P·10P·20P) dùng SK Ecozen®, riêng hũ gia vị OT-12 (300ml) dùng nhựa nguyên sinh BPA-Free PP chống ẩm vón cục muối đường." data-en="100% transparent labeling: airtight containers (5P·10P·20P) use SK Ecozen®, while OT-12 (300ml) uses dedicated Virgin BPA-Free PP to block spice clumping.">Công bố rõ từng dòng: hộp kín (5P·10P·20P) dùng SK Ecozen®, riêng hũ gia vị OT-12 (300ml) dùng nhựa nguyên sinh BPA-Free PP chống ẩm vón cục muối đường.</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="b2c-ft-proof" id="quatest-proof">
+      <div class="b2c-ft-qbox">
+        <div class="b2c-ft-cert-thumb js-ft-zoom" data-zoom-src="../onetop-b2c-3f9c2a74e1d8/assets/img/cert-quatest.jpg" title="Click to zoom Quatest 1 report">
+          <img src="../onetop-b2c-3f9c2a74e1d8/assets/img/cert-quatest.jpg" alt="Phiếu kết quả thử nghiệm Quatest 1 Việt Nam (5/5)" loading="eager" decoding="async">
+          <span class="b2c-ft-cert-cap" data-vn="🔍 Bấm xem bản gốc Quatest 1" data-en="🔍 Click to Zoom Full Report">🔍 Bấm xem bản gốc Quatest 1</span>
+        </div>
+        <div>
+          <div class="b2c-ft-qk" data-vn="CHỨNG NHẬN AN TOÀN QUỐC GIA VIỆT NAM" data-en="OFFICIAL VIETNAM NATIONAL LAB VERIFIED">CHỨNG NHẬN AN TOÀN QUỐC GIA VIỆT NAM</div>
+          <h3 data-vn="Đạt 5/5 Phiếu Kiểm Nghiệm Quatest 1 (QCVN 12-1 &amp; 12-2/BYT)" data-en="Passed All 5 Vietnam Quatest 1 Food-Contact Safety Reports">Đạt 5/5 Phiếu Kiểm Nghiệm Quatest 1 (QCVN 12-1 &amp; 12-2/BYT)</h3>
+          <p data-vn="Toàn bộ thân hộp SK Ecozen®, nắp PP, gioăng silicon bạch kim và hũ gia vị OT-12 (26/TN4/2028/01~05) đều đạt chuẩn không thôi nhiễm kim loại nặng của Bộ Y Tế Việt Nam, dán tem phụ 893 chính hãng." data-en="Every component—SK Ecozen® body, PP lid, platinum silicone gasket, and OT-12 spice jar (Reports 26/TN4/2028/01~05)—passed zero heavy-metal migration under Vietnam Ministry of Health QCVN standards.">Toàn bộ thân hộp SK Ecozen®, nắp PP, gioăng silicon bạch kim và hũ gia vị OT-12 (26/TN4/2028/01~05) đều đạt chuẩn không thôi nhiễm kim loại nặng của Bộ Y Tế Việt Nam, dán tem phụ 893 chính hãng.</p>
+          <div class="b2c-ft-qbadges">
+            <span>Quatest 1 · 5/5 KPH</span>
+            <span>QCVN 12-1 &amp; 12-2:2011/BYT</span>
+            <span>Tem Phụ 893 · BCT</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="b2c-ft-colorbox">
+        <img src="../onetop-b2c-3f9c2a74e1d8/assets/img/lids-3colors.jpg" alt="3 Tông Nắp Pastel 1-TOP: Light Purple, Mute Pink, Cool Gray" loading="eager" decoding="async">
+        <h3 data-vn="3 Tông Nắp Pastel Đồng Bộ &amp; Bảo Hành Mở Hộp" data-en="3 Signature Pastel Lid Tones &amp; Unbox Guarantee">3 Tông Nắp Pastel Đồng Bộ &amp; Bảo Hành Mở Hộp</h3>
+        <p data-vn="Tùy chọn Hồng Mute Pink · Xám Cool Gray · Tím Light Purple đồng bộ thẩm mỹ bàn ăn. Hỗ trợ đổi mới 100% trong 24h khi có video mở hộp (Video Unbox)." data-en="Available in Mute Pink, Cool Gray, and Light Purple to unify modern dining tables, backed by our 24-hour 100% free replacement guarantee with Unbox Video.">Tùy chọn Hồng Mute Pink · Xám Cool Gray · Tím Light Purple đồng bộ thẩm mỹ bàn ăn. Hỗ trợ đổi mới 100% trong 24h khi có video mở hộp (Video Unbox).</p>
+      </div>
+    </div>
+
+    <details class="b2c-ft-spec">
+      <summary>
+        <span data-vn="📐 Bảng Quy Cách Chi Tiết 8 Cỡ Hộp Chính Hãng &amp; Thành Phần Bộ 5P · 10P · 20P" data-en="📐 Official Capacity, Dimensions (mm) &amp; 5P · 10P · 20P Set Composition">📐 Bảng Quy Cách Chi Tiết 8 Cỡ Hộp Chính Hãng &amp; Thành Phần Bộ 5P · 10P · 20P</span>
+        <span class="b2c-ft-spec-btn" data-vn="Bấm để xem chi tiết ▼" data-en="Click to Expand ▼">Bấm để xem chi tiết ▼</span>
+      </summary>
+      <div class="b2c-ft-tbl-wrap">
+        <table class="b2c-ft-tbl">
+          <thead>
+            <tr>
+              <th data-vn="Mã / Bộ Sản Phẩm" data-en="Model / Set">Mã / Bộ Sản Phẩm</th>
+              <th data-vn="Dung Tích / Cấu Hình" data-en="Capacity / Composition">Dung Tích / Cấu Hình</th>
+              <th data-vn="Kích Thước (mm)" data-en="Dimensions (mm)">Kích Thước (mm)</th>
+              <th data-vn="Chất Liệu Chính Thức" data-en="Verified Material">Chất Liệu Chính Thức</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>AL350R / AL770R</strong></td><td data-vn="Chữ nhật 350ml · 770ml" data-en="Rectangular 350ml · 770ml">Chữ nhật 350ml · 770ml</td><td>153×113×56 / 183×136×67</td><td>SK Chemicals ECOZEN® T110G</td></tr>
+            <tr><td><strong>AL1400R / AL1750R / AL2600R</strong></td><td data-vn="Chữ nhật 1.4L · 1.75L · 2.6L" data-en="Rectangular 1.4L · 1.75L · 2.6L">Chữ nhật 1.4L · 1.75L · 2.6L</td><td>215×160×78 / 215×160×95 / 248×185×104</td><td>SK Chemicals ECOZEN® T110G</td></tr>
+            <tr><td><strong>AL360C / AL490C</strong></td><td data-vn="Hộp tròn 360ml · 490ml" data-en="Round 360ml · 490ml">Hộp tròn 360ml · 490ml</td><td>Ø126×63 / Ø126×80</td><td>SK Chemicals ECOZEN® T110G</td></tr>
+            <tr><td><strong>OT-12 (HJ300RS)</strong></td><td data-vn="Hũ gia vị xoay 3 mức 300ml" data-en="3-Step Click Spice Jar 300ml">Hũ gia vị xoay 3 mức 300ml</td><td>114×64×85 (0.5g · 1g · Free)</td><td data-vn="Nhựa nguyên sinh BPA-Free PP (Quatest 1 #04)" data-en="Dedicated Virgin Food-Grade BPA-Free PP (#04)">Nhựa nguyên sinh BPA-Free PP (Quatest 1 #04)</td></tr>
+            <tr><td><strong>Bộ 5P · 10P · 20P</strong></td><td data-vn="5P (Khởi đầu) · 10P (350×4 + 770×4 + 1750×2) · 20P (18 Ecozen + 2 OT-12)" data-en="5P Starter · 10P (350×4 + 770×4 + 1750×2) · 20P (18 Ecozen + 2 OT-12)">5P (Khởi đầu) · 10P (350×4 + 770×4 + 1750×2) · 20P (18 Ecozen + 2 OT-12)</td><td data-vn="Xếp lồng &amp; xếp chồng module 2X" data-en="Modular 2X Nesting &amp; Stacking">Xếp lồng &amp; xếp chồng module 2X</td><td data-vn="Nắp PP + Gioăng Silicon Bạch Kim (-20°C~110°C)" data-en="PP Lid + Platinum Silicone (-20°C~110°C)">Nắp PP + Gioăng Silicon Bạch Kim (-20°C~110°C)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+  </div>
+</section>
+
+<div class="b2c-ft-lb" id="b2c-ft-lightbox" role="dialog" aria-label="Quatest 1 Certificate Preview">
+  <div class="b2c-ft-lb-box">
+    <button type="button" class="b2c-ft-lb-close" id="b2c-ft-lb-close" aria-label="Close">&times;</button>
+    <img id="b2c-ft-lb-img" src="../onetop-b2c-3f9c2a74e1d8/assets/img/cert-quatest.jpg" alt="Quatest 1 Full Certificate">
+  </div>
+</div>
+<script id="b2c-ft-script">
+(function(){
+  var lb = document.getElementById('b2c-ft-lightbox');
+  var lbImg = document.getElementById('b2c-ft-lb-img');
+  var lbClose = document.getElementById('b2c-ft-lb-close');
+  if(!lb) return;
+  document.addEventListener('click', function(e){
+    var z = e.target.closest('.js-ft-zoom');
+    if(z){
+      var s = z.getAttribute('data-zoom-src');
+      if(s && lbImg) lbImg.src = s;
+      lb.classList.add('open');
+      return;
+    }
+    if(e.target === lb || e.target === lbClose){
+      lb.classList.remove('open');
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') lb.classList.remove('open');
+  });
+})();
+</script>
+<!-- END B2C-PRODUCT-FEATURES -->
 
 <footer class="mb-footer" id="footer">
   <div class="mb-f-in">
