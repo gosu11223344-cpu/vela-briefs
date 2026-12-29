@@ -4,419 +4,118 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow, noarchive">
-<title>1-TOP 상단 로고 &amp; 모바일 헤더 시인성 개선 디자인 아이디어 5종 (원본 보존)</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800;900&display=swap" rel="stylesheet">
+<title>1TOP 공식 브로셔 정품 벡터 CI 로고 &amp; 고시인성 헤더 적용 보드 (원본 보존)</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 *, *::before, *::after { box-sizing: border-box; }
-body {
-  margin: 0; background: #f1f5f9; color: #0f172a; font-size: 15.5px; line-height: 1.6;
-  font-family: 'Pretendard Variable', 'Plus Jakarta Sans', 'Be Vietnam Pro', sans-serif;
-  word-break: keep-all;
-}
-.top-ban { background: #0f172a; color: #f8fafc; padding: 32px 24px; border-bottom: 3px solid #e11d48; }
-.top-in { max-width: 1380px; margin: 0 auto; display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; }
-.eyebrow { color: #fb7185; font-size: 13px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 6px; }
-h1 { font-size: clamp(22px, 2.3vw, 32px); margin: 0 0 8px; font-weight: 800; line-height: 1.26; }
-.sub { color: #cbd5e1; margin: 0; font-size: 15px; max-width: 860px; }
-.back-btn { background: #ffffff; color: #0f172a; padding: 10px 18px; border-radius: 999px; font-weight: 800; font-size: 14px; text-decoration: none; white-space: nowrap; }
-
-.diag-box {
-  max-width: 1380px; margin: 24px auto 0; padding: 0 24px;
-}
-.diag-in {
-  background: #ffffff; border: 1px solid #cbd5e1; border-left: 5px solid #e11d48; border-radius: 12px;
-  padding: 18px 22px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px;
-}
-.diag-in strong { display: block; font-size: 15px; color: #0f172a; margin-bottom: 4px; }
-.diag-in span { font-size: 13.8px; color: #475569; }
-
-.ideas-grid {
-  max-width: 1380px; margin: 24px auto 56px; padding: 0 24px;
-  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px;
-}
-.idea-card {
-  background: #ffffff; border: 1px solid #dbe3ee; border-radius: 16px; padding: 22px;
-  display: flex; flex-direction: column; gap: 16px; box-shadow: 0 8px 22px rgba(15,23,42,0.05);
-}
-.idea-badge {
-  display: inline-block; background: #fff1f2; color: #be123c; border: 1px solid #fecdd3;
-  padding: 4px 11px; border-radius: 999px; font-size: 12.5px; font-weight: 800; margin-bottom: 8px;
-}
-.idea-meta h2 { font-size: 19px; margin: 0 0 6px; font-weight: 800; line-height: 1.32; }
-.idea-meta p { font-size: 14.2px; color: #475569; margin: 0; }
-
-.phone-wrap { background: #f8fafc; border: 1px dashed #cbd5e1; border-radius: 14px; padding: 14px; }
-.phone-lbl { font-size: 12.5px; font-weight: 800; color: #64748b; margin-bottom: 10px; text-align: center; }
-.phone-frame {
-  max-width: 390px; margin: 0 auto; border: 6px solid #1e293b; border-radius: 22px;
-  overflow: hidden; background: #ffffff; box-shadow: 0 12px 28px rgba(15,23,42,0.14);
-}
-.ph-top { padding: 5px 12px; font-size: 11px; display: flex; justify-content: space-between; }
-.ph-hdr { padding: 10px 12px; }
-.ph-r1 { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
-.ph-logo .ot-brand-svg { height: 38px; width: auto; max-width: 198px; display: block; }
-.ph-cart { padding: 6px 11px; border-radius: 999px; font-size: 12px; font-weight: 800; white-space: nowrap; }
-.ph-r2 {
-  display: flex; gap: 12px; overflow-x: auto; white-space: nowrap; padding: 6px 10px;
-  border-radius: 7px; font-size: 12px; font-weight: 700; scrollbar-width: none;
-}
-.ph-hero { background: #e7e5e4; padding: 18px 14px; }
-.ph-hero small { display: block; font-size: 10.5px; font-weight: 800; color: #57534e; margin-bottom: 4px; }
-.ph-hero strong { font-size: 17px; line-height: 1.28; color: #1c1917; display: block; }
-
-.apply-links { margin-top: auto; border-top: 1px solid #f1f5f9; padding-top: 12px; }
-.apply-links > span { display: block; font-size: 12.8px; font-weight: 800; color: #334155; margin-bottom: 8px; }
-.apply-btns { display: flex; flex-wrap: wrap; gap: 7px; }
-.apply-btns a {
-  background: #0f172a; color: #ffffff; padding: 7px 12px; border-radius: 8px;
-  font-size: 12.8px; font-weight: 700; text-decoration: none;
-}
-.apply-btns a:hover { background: #e11d48; }
-
-.orig-bar {
-  max-width: 1380px; margin: 0 auto 48px; padding: 0 24px;
-}
-.orig-in {
-  background: #ffffff; border: 1px solid #cbd5e1; border-radius: 14px; padding: 18px 22px;
-  display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap;
-}
-@media (max-width: 960px) {
-  .diag-in, .ideas-grid { grid-template-columns: 1fr; }
-  .ideas-grid, .diag-box, .orig-bar { padding: 0 12px; }
-  .idea-card { padding: 14px; min-width: 0; }
-  .phone-wrap { padding: 10px; }
-  .ph-logo .ot-brand-svg { height: 34px; max-width: 170px; }
+body { margin: 0; background: #F1F5F9; color: #0F172A; font-family: 'Pretendard Variable', sans-serif; font-size: 15px; line-height: 1.6; word-break: keep-all; }
+.hero { background: #00464A; color: #FFFFFF; padding: 34px 24px; border-bottom: 3px solid #10B981; }
+.hero-in { max-width: 1320px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
+.hero h1 { font-size: clamp(21px, 2.2vw, 30px); margin: 6px 0 8px; font-weight: 800; }
+.hero p { margin: 0; color: #D1FAE5; font-size: 14.5px; max-width: 780px; }
+.back { background: #FFFFFF; color: #00464A; padding: 10px 18px; border-radius: 999px; font-weight: 800; text-decoration: none; font-size: 14px; }
+.grid { max-width: 1320px; margin: 28px auto 48px; padding: 0 24px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.c-card { background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.c-badge { width: fit-content; background: #ECFDF5; color: #047857; border: 1px solid #A7F3D0; padding: 4px 11px; border-radius: 999px; font-size: 12.5px; font-weight: 800; }
+.c-card h2 { font-size: 18.5px; margin: 0; font-weight: 800; }
+.c-card p { margin: 0; color: #475569; font-size: 14px; }
+.ph-mock { background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 14px; padding: 14px; }
+.ph-bar { border-radius: 10px; padding: 12px 14px; color: #FFFFFF; }
+.ph-r1 { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+.ph-r1 .ot-authentic-ci { height: 36px; width: auto; display: block; }
+.ph-bag { padding: 6px 11px; border-radius: 999px; font-size: 12px; font-weight: 800; white-space: nowrap; }
+.ph-r2 { display: flex; gap: 14px; overflow-x: auto; white-space: nowrap; background: rgba(255,255,255,0.09); padding: 7px 11px; border-radius: 7px; font-size: 12.5px; font-weight: 700; color: #F1F5F9; scrollbar-width: none; }
+.c-btns { margin-top: auto; display: flex; gap: 10px; flex-wrap: wrap; padding-top: 6px; }
+.b-main { background: #0F172A; color: #FFFFFF; padding: 9px 16px; border-radius: 8px; font-weight: 800; font-size: 13.5px; text-decoration: none; }
+.b-orig { background: #F1F5F9; color: #334155; border: 1px solid #CBD5E1; padding: 9px 14px; border-radius: 8px; font-weight: 700; font-size: 13.5px; text-decoration: none; }
+.extra-box { max-width: 1320px; margin: 0 auto 56px; padding: 0 24px; }
+.extra-in { background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 14px; padding: 18px 22px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+@media (max-width: 900px) {
+  .grid { grid-template-columns: 1fr; padding: 0 14px; }
+  .c-card { padding: 16px; }
+  .ph-r1 .ot-authentic-ci { height: 32px; }
 }
 </style>
 </head>
 <body>
-<header class="top-ban">
-  <div class="top-in">
+<header class="hero">
+  <div class="hero-in">
     <div>
-      <div class="eyebrow">1-TOP MOBILE-FIRST BRAND IDENTITY LAB · ORIGINAL PRESERVED</div>
-      <h1>1-TOP 상단 로고 &amp; 모바일 헤더 시인성 개선 아이디어 5종 비교</h1>
-      <p class="sub">기존 원본은 삭제하지 않고 100% 보존했습니다(각 사이트 최상단 <b>[⓪ 기존 원본]</b> 버튼으로 언제든 전환 가능). 스마트폰에서도 로고가 0.1초 만에 눈에 들어오도록 설계한 5가지 벡터 로고·헤더 배색 안을 비교해 골라주세요.</p>
+      <div style="font-size:12.5px;font-weight:800;letter-spacing:0.1em;color:#6EE7B7;">OFFICIAL BROCHURE ILLUSTRATOR VECTOR CI · ORIGINAL SITES PRESERVED</div>
+      <h1>1TOP 공식 브로셔 정품 벡터 CI 로고 &amp; 모바일 고시인성 헤더 적용 현황</h1>
+      <p>임의로 그린 배지가 아니라 <b>공식 『1TOP Auto락킹 브로셔』 PDF에서 추출한 100% 정품 일러스트레이터 벡터 로고(1T + 레드·블루 오토락 스월 O + P)</b>를 적용했습니다. 기존 원본 5종도 삭제 없이 별도 보존되어 바로 비교하실 수 있습니다.</p>
     </div>
-    <a href="../gallery-c8f2a9d4e1b0/" class="back-btn">&larr; 전체 20종 통합 갤러리로</a>
+    <a href="../gallery-c8f2a9d4e1b0/" class="back">&larr; 통합 갤러리로</a>
   </div>
 </header>
-
-<section class="diag-box">
-  <div class="diag-in">
-    <div>
-      <strong>1. 기존에 폰에서 안 보였던 원인 ①</strong>
-      <span>흰 배경 위에 일반 글씨(19px)만 놓여 바로 아래 5~6개 굵은 메뉴 글씨와 구분이 안 되었습니다 &rarr; <b>고대비 솔리드 컬러 엠블럼 명판(40~44px)</b>으로 해결!</span>
-    </div>
-    <div>
-      <strong>2. 기존에 폰에서 안 보였던 원인 ②</strong>
-      <span>최상단 검정 공지바가 너무 진해 시선을 다 뺏고, 메뉴가 4~5줄로 줄바꿈되며 로고를 파묻었습니다 &rarr; <b>공지바 톤다운 + 메뉴 1줄 가로 스와이프 분리</b>로 해결!</span>
-    </div>
-    <div>
-      <strong>3. 기존 원본 100% 보존 (무삭제)</strong>
-      <span>DB7 · DB3 · DB5 · DB4 · DB2 모든 사이트 상단에 <b>[①~⑤ 시안 스위치 + ⓪ 기존 원본]</b> 바를 달아 원본 손실 없이 실시간 비교 후 확정할 수 있습니다.</span>
-    </div>
-  </div>
-</section>
-
-<main class="ideas-grid">
-  
-    <article class="idea-card">
-      <div class="idea-meta">
-        <span class="idea-badge">아이디어 ① · 시그니처 크림슨 레드 블록 (DB3 · 실전몰 기본)</span>
-        <h2>Zwilling · Staub 백화점식 솔리드 크림슨 엠블럼 배지</h2>
-        <p>흰색 배경 위에서 일반 글씨가 묻히던 문제를 ‘솔리드 크림슨 레드(#D91B38) 명판 + 1초 잠금 심볼 + 3px 레드 언더라인’으로 해결. 상단 검정 공지바는 연회색으로 힘을 빼고, 모바일 메뉴는 1줄 가로 스와이프로 정리해 로고가 1순위로 들어옵니다.</p>
-      </div>
-      <div class="phone-wrap">
-        <div class="phone-lbl">📱 스마트폰(390px) 상단 실제 화면 미리보기</div>
-        <div class="phone-frame">
-          <div class="ph-top" style="background:#F1F5F9;color:#334155;">
-            <span>Chính hãng Hàn Quốc · Quatest 1 (5/5)</span>
-            <span><b>VN</b> | EN</span>
-          </div>
-          <div class="ph-hdr" style="background:#FFFFFF;border-bottom:3px solid #D91B38;">
-            <div class="ph-r1">
-              <div class="ph-logo"><svg class="ot-brand-svg" viewBox="0 0 232 46" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="1-TOP Vietnam Official">
-  <defs>
-    <linearGradient id="otg1" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#EE1D3E"/>
-      <stop offset="100%" stop-color="#B8102B"/>
-    </linearGradient>
-  </defs>
-  <rect x="1" y="2" width="142" height="42" rx="9" fill="url(#otg1)"/>
-  <rect x="9" y="9" width="28" height="28" rx="6.5" fill="rgba(255,255,255,0.16)" stroke="#FFFFFF" stroke-width="1.6"/>
-  <path d="M7 19.5h3.2M35.8 19.5H39" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
-  <circle cx="23" cy="23" r="6.5" fill="#FFFFFF"/>
-  <text x="23" y="26.2" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',sans-serif" font-size="8.6" font-weight="900" fill="#C8102E">1s</text>
-  <text x="45" y="31.5" font-family="'Plus Jakarta Sans','Be Vietnam Pro',sans-serif" font-size="24" font-weight="900" letter-spacing="-0.6" fill="#FFFFFF">1-TOP</text>
-  <text x="152" y="19" font-family="'Plus Jakarta Sans',sans-serif" font-size="8.8" font-weight="800" letter-spacing="1.4" fill="#D91B38">KR PATENT</text>
-  <text x="152" y="34.5" class="ot-svg-sub-dark" font-family="'Plus Jakarta Sans','Be Vietnam Pro',sans-serif" font-size="14" font-weight="900" letter-spacing="1.1" fill="#0F172A">VIETNAM</text>
-</svg></div>
-              <div class="ph-cart" style="background:#0F172A;color:#FFFFFF;">Giỏ (1)</div>
-            </div>
-            <div class="ph-r2" style="background:#F4F5F7;color:#111827;">
-              <span>Tất cả 1-TOP</span>
-              <span>Bộ SK Ecozen</span>
-              <span>OT-12 PP</span>
-              <span>Đặc điểm</span>
-            </div>
-          </div>
-          <div class="ph-hero">
-            <small>SK ECOZEN · KOREAN PATENT</small>
-            <strong>Trong suốt như thủy tinh. Khóa tự động 1 giây.</strong>
-          </div>
+<main class="grid">
+    <article class="c-card">
+      <span class="c-badge">DB5 · 실전 B2C 자사몰 적용</span>
+      <h2>공식 브로셔 헤리티지 틸 (#00464A)</h2>
+      <p>공식 브로셔 표지의 정통 딥 헤리티지 틸(#00464A) 배경 위에 정품 1TOP 레드·블루 태극 스월 벡터 CI를 배치한 공식 브랜드몰 표준안.</p>
+      <div class="ph-mock">
+        <div class="ph-bar" style="background:#00464A;border-bottom:2.5px solid #10B981;">
+          <div class="ph-r1"><svg class="ot-authentic-ci" viewBox="0 0 176 36" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="1TOP OFFICIAL"><g transform="translate(-464.5,-750.2)"><path transform="matrix(1,0,0,-1,475.6803,782.7222)" d="M0 0H-4.573V22.632C-4.573 26.383-6.227 28.414-9.535 28.724V29.359H0Z" fill="#FFFFFF"/><path transform="matrix(1,0,0,-1,505.5504,754.8018)" d="M0 0H-10.07V-27.92H-11.53C-13.378-27.92-14.481-27.047-14.838-25.298V0H-17.173C-19.671 0-21.471-.338-22.573-1.015-23.676-1.692-24.227-2.834-24.227-4.442V-4.653H-24.908V1.438H0Z" fill="#FFFFFF"/><path transform="matrix(1,0,0,-1,512.648,772.866)" d="M0 0C2.23-.066 4.252 .777 5.634 2.156 4.74 2.758 4.152 3.779 4.152 4.938 4.152 6.789 5.652 8.289 7.503 8.289 7.632 8.289 7.758 8.28 7.884 8.266 8.884 10.92 11.72 12.788 15.002 12.691 19.031 12.571 22.204 9.537 22.09 5.913 22.318 13.161 15.972 19.23 7.914 19.469 5.727 19.534 3.641 19.156 1.754 18.435 1.756 18.44 1.759 18.445 1.761 18.45 1.752 18.441 1.736 18.432 1.724 18.423 1.502 18.338 1.108 18.235 .685 18.049 .542 17.986 .07 17.809-.031 17.785-1.066 17.541-1.36 17.741-2.325 19.012-2.818 19.66-3.247 20.953-3.827 19.816-4.195 19.098-4.492 16.984-4.129 14.342-4.141 14.328-4.156 14.313-4.168 14.298-4.195 14.278-4.34 14.083-4.392 14.008-6.015 11.966-7.003 9.481-7.088 6.778-7.089 6.749-7.089 6.721-7.09 6.693-7.152 3.106-3.997 .118 0 0" fill="#FF4B44"/><path transform="matrix(1,0,0,-1,527.6593,763.23947)" d="M0 0C-2.155 .066-4.113-.721-5.492-2.017-4.683-2.629-4.158-3.596-4.158-4.689-4.158-6.539-5.658-8.04-7.509-8.04-7.612-8.04-7.715-8.033-7.816-8.024-8.738-10.8-11.638-12.781-15.014-12.677-19.043-12.554-22.213-9.517-22.096-5.893-22.331-13.141-15.99-19.216-7.933-19.462-5.745-19.528-3.659-19.152-1.772-18.433-1.774-18.439-1.777-18.443-1.779-18.449-1.77-18.439-1.753-18.431-1.742-18.421-1.52-18.336-1.125-18.234-.702-18.048-.559-17.986-.087-17.809 .014-17.786 1.05-17.542 1.343-17.742 2.307-19.014 2.799-19.663 3.227-20.956 3.809-19.82 4.176-19.102 4.476-16.988 4.115-14.346 4.127-14.331 4.143-14.316 4.155-14.302 4.182-14.282 4.326-14.087 4.378-14.012 6.004-11.972 6.994-9.487 7.081-6.784 7.082-6.756 7.083-6.727 7.084-6.699 7.149-3.113 3.997-.122 0 0" fill="#4785FF"/><path transform="matrix(1,0,0,-1,550.0347,753.3635)" d="M0 0C3.075 0 5.478-.705 7.21-2.115 8.942-3.526 9.808-5.457 9.808-7.911 9.808-10.477 9.016-12.458 7.432-13.854 5.848-15.251 3.584-15.949 .643-15.949H-.861C-2.64-15.949-3.82-16.104-4.401-16.414-5.21-16.809-5.614-17.683-5.614-19.037V-29.316H-7.121C-8.873-29.316-9.96-28.443-10.381-26.694V-5.711C-10.381-3.68-10.608-2.355-11.062-1.734-11.614-.973-12.831-.592-14.711-.592H-15.1V0ZM-5.614-11.549C-5.614-12.706-5.403-13.495-4.981-13.918-4.56-14.341-3.7-14.552-2.403-14.552 .419-14.552 2.462-14.059 3.727-13.072 4.992-12.085 5.625-10.477 5.625-8.249 5.625-3.709 2.867-1.438-2.646-1.438H-5.614Z" fill="#FFFFFF"/></g><line x1="103" y1="6" x2="103" y2="30" stroke="#A7F3D0" stroke-width="1" opacity="0.45"/><text x="111" y="15.5" font-family="'Plus Jakarta Sans','Pretendard Variable',sans-serif" font-size="7.8" font-weight="700" letter-spacing="1.4" fill="#A7F3D0">KOREA</text><text x="111" y="27.5" font-family="'Plus Jakarta Sans','Be Vietnam Pro',sans-serif" font-size="10.4" font-weight="800" letter-spacing="1.15" fill="#FFFFFF">OFFICIAL</text></svg><span class="ph-bag" style="background:#FFFFFF;color:#00464A;">Giỏ (1) · 732.000đ</span></div>
+          <div class="ph-r2"><span>Bộ sưu tập</span><span>SK Ecozen</span><span>OT-12 PP</span><span>Quatest 1</span></div>
         </div>
       </div>
-      <div class="apply-links">
-        <span>이 로고·헤더로 실제 사이트 바로 열기 (기존 원본 유지):</span>
-        <div class="apply-btns">
-          <a href="../db3-7a1c4e92b0f5/?logo=1" target="_blank" rel="noopener">DB3 열기</a>
-          <a href="../db7-1e9a4c82d5f3/?logo=1" target="_blank" rel="noopener">DB7 열기</a>
-          <a href="../db5-5f2a9d84e1c7/?logo=1" target="_blank" rel="noopener">DB5 열기</a>
-          <a href="../db4-3e8b6d21c9a4/?logo=1" target="_blank" rel="noopener">DB4 열기</a>
-          <a href="../db2-9c4e71a2b5d8/?logo=1" target="_blank" rel="noopener">DB2 열기</a>
-          <a href="../onetop-b2c-3f9c2a74e1d8/?logo=1" target="_blank" rel="noopener">실전 B2C몰 열기</a>
-        </div>
+      <div class="c-btns">
+        <a href="../db5-5f2a9d84e1c7/" target="_blank" rel="noopener" class="b-main">DB5 정품 로고 적용본 열기 &rarr;</a>
+        <a href="../db5-orig/" target="_blank" rel="noopener" class="b-orig">기존 원본(DB5-orig) 보기</a>
       </div>
     </article>
-    
-    <article class="idea-card">
-      <div class="idea-meta">
-        <span class="idea-badge">아이디어 ② · 프레스티지 블랙 × 샴페인 골드 (DB7 기본)</span>
-        <h2>부분 블랙(Obsidian) 전용 브랜드 바 + 골드 프레임 인장</h2>
-        <p>상단 헤더 구역만 딥 차콜 블랙(#0D1017)으로 분리하고 샴페인 골드(#D4AF37) 테두리 인장 안에 화이트 ‘1-TOP’을 배치한 백화점 명품관 스타일. 밝은 본문과 극명하게 대비되어 스마트폰 야외 화면에서도 고급스럽게 눈에 띕니다.</p>
-      </div>
-      <div class="phone-wrap">
-        <div class="phone-lbl">📱 스마트폰(390px) 상단 실제 화면 미리보기</div>
-        <div class="phone-frame">
-          <div class="ph-top" style="background:#07090D;color:#D4AF37;">
-            <span>Chính hãng Hàn Quốc · Quatest 1 (5/5)</span>
-            <span><b>VN</b> | EN</span>
-          </div>
-          <div class="ph-hdr" style="background:#0D1017;border-bottom:2.5px solid #D4AF37;">
-            <div class="ph-r1">
-              <div class="ph-logo"><svg class="ot-brand-svg" viewBox="0 0 246 46" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="1-TOP Prestige">
-  <defs>
-    <linearGradient id="otg2" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#F7E199"/>
-      <stop offset="50%" stop-color="#D4AF37"/>
-      <stop offset="100%" stop-color="#A88220"/>
-    </linearGradient>
-  </defs>
-  <rect x="1.5" y="2.5" width="243" height="41" rx="4" fill="#121620" stroke="url(#otg2)" stroke-width="1.8"/>
-  <rect x="10" y="9" width="28" height="28" rx="3" fill="url(#otg2)"/>
-  <rect x="14.5" y="13.5" width="19" height="19" rx="2" fill="none" stroke="#121620" stroke-width="1.6"/>
-  <text x="24" y="26.8" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10.5" font-weight="900" fill="#121620">1s</text>
-  <text x="48" y="31" font-family="'Plus Jakarta Sans',sans-serif" font-size="22.5" font-weight="900" letter-spacing="0.8" fill="#FFFFFF">1-TOP</text>
-  <line x1="138" y1="12" x2="138" y2="34" stroke="#D4AF37" stroke-width="1.2" opacity="0.65"/>
-  <text x="149" y="20" font-family="'Plus Jakarta Sans',sans-serif" font-size="8.2" font-weight="800" letter-spacing="2" fill="#F3D576">ATELIER</text>
-  <text x="149" y="33" font-family="'Plus Jakarta Sans',sans-serif" font-size="12.5" font-weight="800" letter-spacing="1.8" fill="#D4AF37">PRESTIGE</text>
-</svg></div>
-              <div class="ph-cart" style="background:#171B26; border:1.5px solid #D4AF37;color:#FDE68A;">Giỏ (1)</div>
-            </div>
-            <div class="ph-r2" style="background:#181D29;color:#F1F5F9;">
-              <span>Tất cả 1-TOP</span>
-              <span>Bộ SK Ecozen</span>
-              <span>OT-12 PP</span>
-              <span>Đặc điểm</span>
-            </div>
-          </div>
-          <div class="ph-hero">
-            <small>SK ECOZEN · KOREAN PATENT</small>
-            <strong>Trong suốt như thủy tinh. Khóa tự động 1 giây.</strong>
-          </div>
+    <article class="c-card">
+      <span class="c-badge">DB3 · DB2 부티크 적용</span>
+      <h2>투톤 차콜 마스트헤드 × 화이트 카테고리 (#111827)</h2>
+      <p>로고가 놓이는 1단 마스트헤드만 딥 차콜(#111827)로 분리해 모바일·PC 어디서든 정품 1TOP 로고가 보석처럼 선명하게 떠오르도록 설계한 투톤 헤더.</p>
+      <div class="ph-mock">
+        <div class="ph-bar" style="background:#111827;border-bottom:2.5px solid #EF423C;">
+          <div class="ph-r1"><svg class="ot-authentic-ci" viewBox="0 0 176 36" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="1TOP VIETNAM"><g transform="translate(-464.5,-750.2)"><path transform="matrix(1,0,0,-1,475.6803,782.7222)" d="M0 0H-4.573V22.632C-4.573 26.383-6.227 28.414-9.535 28.724V29.359H0Z" fill="#FFFFFF"/><path transform="matrix(1,0,0,-1,505.5504,754.8018)" d="M0 0H-10.07V-27.92H-11.53C-13.378-27.92-14.481-27.047-14.838-25.298V0H-17.173C-19.671 0-21.471-.338-22.573-1.015-23.676-1.692-24.227-2.834-24.227-4.442V-4.653H-24.908V1.438H0Z" fill="#FFFFFF"/><path transform="matrix(1,0,0,-1,512.648,772.866)" d="M0 0C2.23-.066 4.252 .777 5.634 2.156 4.74 2.758 4.152 3.779 4.152 4.938 4.152 6.789 5.652 8.289 7.503 8.289 7.632 8.289 7.758 8.28 7.884 8.266 8.884 10.92 11.72 12.788 15.002 12.691 19.031 12.571 22.204 9.537 22.09 5.913 22.318 13.161 15.972 19.23 7.914 19.469 5.727 19.534 3.641 19.156 1.754 18.435 1.756 18.44 1.759 18.445 1.761 18.45 1.752 18.441 1.736 18.432 1.724 18.423 1.502 18.338 1.108 18.235 .685 18.049 .542 17.986 .07 17.809-.031 17.785-1.066 17.541-1.36 17.741-2.325 19.012-2.818 19.66-3.247 20.953-3.827 19.816-4.195 19.098-4.492 16.984-4.129 14.342-4.141 14.328-4.156 14.313-4.168 14.298-4.195 14.278-4.34 14.083-4.392 14.008-6.015 11.966-7.003 9.481-7.088 6.778-7.089 6.749-7.089 6.721-7.09 6.693-7.152 3.106-3.997 .118 0 0" fill="#FF4B44"/><path transform="matrix(1,0,0,-1,527.6593,763.23947)" d="M0 0C-2.155 .066-4.113-.721-5.492-2.017-4.683-2.629-4.158-3.596-4.158-4.689-4.158-6.539-5.658-8.04-7.509-8.04-7.612-8.04-7.715-8.033-7.816-8.024-8.738-10.8-11.638-12.781-15.014-12.677-19.043-12.554-22.213-9.517-22.096-5.893-22.331-13.141-15.99-19.216-7.933-19.462-5.745-19.528-3.659-19.152-1.772-18.433-1.774-18.439-1.777-18.443-1.779-18.449-1.77-18.439-1.753-18.431-1.742-18.421-1.52-18.336-1.125-18.234-.702-18.048-.559-17.986-.087-17.809 .014-17.786 1.05-17.542 1.343-17.742 2.307-19.014 2.799-19.663 3.227-20.956 3.809-19.82 4.176-19.102 4.476-16.988 4.115-14.346 4.127-14.331 4.143-14.316 4.155-14.302 4.182-14.282 4.326-14.087 4.378-14.012 6.004-11.972 6.994-9.487 7.081-6.784 7.082-6.756 7.083-6.727 7.084-6.699 7.149-3.113 3.997-.122 0 0" fill="#4785FF"/><path transform="matrix(1,0,0,-1,550.0347,753.3635)" d="M0 0C3.075 0 5.478-.705 7.21-2.115 8.942-3.526 9.808-5.457 9.808-7.911 9.808-10.477 9.016-12.458 7.432-13.854 5.848-15.251 3.584-15.949 .643-15.949H-.861C-2.64-15.949-3.82-16.104-4.401-16.414-5.21-16.809-5.614-17.683-5.614-19.037V-29.316H-7.121C-8.873-29.316-9.96-28.443-10.381-26.694V-5.711C-10.381-3.68-10.608-2.355-11.062-1.734-11.614-.973-12.831-.592-14.711-.592H-15.1V0ZM-5.614-11.549C-5.614-12.706-5.403-13.495-4.981-13.918-4.56-14.341-3.7-14.552-2.403-14.552 .419-14.552 2.462-14.059 3.727-13.072 4.992-12.085 5.625-10.477 5.625-8.249 5.625-3.709 2.867-1.438-2.646-1.438H-5.614Z" fill="#FFFFFF"/></g><line x1="103" y1="6" x2="103" y2="30" stroke="#CBD5E1" stroke-width="1" opacity="0.45"/><text x="111" y="15.5" font-family="'Plus Jakarta Sans','Pretendard Variable',sans-serif" font-size="7.8" font-weight="700" letter-spacing="1.4" fill="#CBD5E1">KOREA</text><text x="111" y="27.5" font-family="'Plus Jakarta Sans','Be Vietnam Pro',sans-serif" font-size="10.4" font-weight="800" letter-spacing="1.15" fill="#FFFFFF">VIETNAM</text></svg><span class="ph-bag" style="background:#FFFFFF;color:#111827;">Giỏ (1) · 732.000đ</span></div>
+          <div class="ph-r2"><span>Bộ sưu tập</span><span>SK Ecozen</span><span>OT-12 PP</span><span>Quatest 1</span></div>
         </div>
       </div>
-      <div class="apply-links">
-        <span>이 로고·헤더로 실제 사이트 바로 열기 (기존 원본 유지):</span>
-        <div class="apply-btns">
-          <a href="../db3-7a1c4e92b0f5/?logo=2" target="_blank" rel="noopener">DB3 열기</a>
-          <a href="../db7-1e9a4c82d5f3/?logo=2" target="_blank" rel="noopener">DB7 열기</a>
-          <a href="../db5-5f2a9d84e1c7/?logo=2" target="_blank" rel="noopener">DB5 열기</a>
-          <a href="../db4-3e8b6d21c9a4/?logo=2" target="_blank" rel="noopener">DB4 열기</a>
-          <a href="../db2-9c4e71a2b5d8/?logo=2" target="_blank" rel="noopener">DB2 열기</a>
-          <a href="../onetop-b2c-3f9c2a74e1d8/?logo=2" target="_blank" rel="noopener">실전 B2C몰 열기</a>
-        </div>
+      <div class="c-btns">
+        <a href="../db3-7a1c4e92b0f5/" target="_blank" rel="noopener" class="b-main">DB3 정품 로고 적용본 열기 &rarr;</a>
+        <a href="../db3-orig/" target="_blank" rel="noopener" class="b-orig">기존 원본(DB3-orig) 보기</a>
       </div>
     </article>
-    
-    <article class="idea-card">
-      <div class="idea-meta">
-        <span class="idea-badge">아이디어 ③ · 로열 블루 × 에코젠 에메랄드 캡슐 (DB5 기본)</span>
-        <h2>LocknLock급 대기업 공식몰 신뢰 캡슐 + 정품 체크 배지</h2>
-        <p>로고 전체를 블루 보더 캡슐(#F0F6FF / #1D4ED8)로 감싸고 ‘정품 체크 실드 + 투톤 1-TOP + 에메랄드 OFFICIAL VN 알약 배지’를 일체화해 베트남 소비자에게 한국 정품 공식몰 신뢰감을 즉시 전달합니다.</p>
-      </div>
-      <div class="phone-wrap">
-        <div class="phone-lbl">📱 스마트폰(390px) 상단 실제 화면 미리보기</div>
-        <div class="phone-frame">
-          <div class="ph-top" style="background:#F1F5F9;color:#1E293B;">
-            <span>Chính hãng Hàn Quốc · Quatest 1 (5/5)</span>
-            <span><b>VN</b> | EN</span>
-          </div>
-          <div class="ph-hdr" style="background:#FFFFFF;border-bottom:3px solid #1D4ED8;">
-            <div class="ph-r1">
-              <div class="ph-logo"><svg class="ot-brand-svg" viewBox="0 0 244 46" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="1-TOP Official Store">
-  <rect x="1.5" y="2.5" width="241" height="41" rx="11" fill="#F0F6FF" stroke="#1D4ED8" stroke-width="1.8"/>
-  <rect x="9" y="8.5" width="29" height="29" rx="7.5" fill="#1D4ED8"/>
-  <path d="M16.5 23.2l4.3 4.3 8.8-9" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="46" y="31.5" font-family="'Plus Jakarta Sans',sans-serif" font-size="23.5" font-weight="900" letter-spacing="-0.6" fill="#E11D48">1-</text>
-  <text x="72" y="31.5" font-family="'Plus Jakarta Sans',sans-serif" font-size="23.5" font-weight="900" letter-spacing="-0.6" fill="#0F172A">TOP</text>
-  <rect x="134" y="11" width="99" height="24" rx="12" fill="#047857"/>
-  <text x="183.5" y="26.8" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10.8" font-weight="800" letter-spacing="0.9" fill="#FFFFFF">OFFICIAL VN</text>
-</svg></div>
-              <div class="ph-cart" style="background:#1D4ED8;color:#FFFFFF;">Giỏ (1)</div>
-            </div>
-            <div class="ph-r2" style="background:#EFF6FF;color:#0F172A;">
-              <span>Tất cả 1-TOP</span>
-              <span>Bộ SK Ecozen</span>
-              <span>OT-12 PP</span>
-              <span>Đặc điểm</span>
-            </div>
-          </div>
-          <div class="ph-hero">
-            <small>SK ECOZEN · KOREAN PATENT</small>
-            <strong>Trong suốt như thủy tinh. Khóa tự động 1 giây.</strong>
-          </div>
+    <article class="c-card">
+      <span class="c-badge">DB7 명품관 적용</span>
+      <h2>백화점 옵시디언 블랙 × 샴페인 골드 (#0E1117)</h2>
+      <p>유럽 백화점 키친 아틀리에 톤에 맞춰 옵시디언 블랙(#0E1117)과 샴페인 골드(#D4AF37) 헤어라인 위에 정품 1TOP 벡터 로고를 올린 럭셔리 시안.</p>
+      <div class="ph-mock">
+        <div class="ph-bar" style="background:#0E1117;border-bottom:2px solid #D4AF37;">
+          <div class="ph-r1"><svg class="ot-authentic-ci" viewBox="0 0 176 36" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="1TOP PRESTIGE"><g transform="translate(-464.5,-750.2)"><path transform="matrix(1,0,0,-1,475.6803,782.7222)" d="M0 0H-4.573V22.632C-4.573 26.383-6.227 28.414-9.535 28.724V29.359H0Z" fill="#FFFFFF"/><path transform="matrix(1,0,0,-1,505.5504,754.8018)" d="M0 0H-10.07V-27.92H-11.53C-13.378-27.92-14.481-27.047-14.838-25.298V0H-17.173C-19.671 0-21.471-.338-22.573-1.015-23.676-1.692-24.227-2.834-24.227-4.442V-4.653H-24.908V1.438H0Z" fill="#FFFFFF"/><path transform="matrix(1,0,0,-1,512.648,772.866)" d="M0 0C2.23-.066 4.252 .777 5.634 2.156 4.74 2.758 4.152 3.779 4.152 4.938 4.152 6.789 5.652 8.289 7.503 8.289 7.632 8.289 7.758 8.28 7.884 8.266 8.884 10.92 11.72 12.788 15.002 12.691 19.031 12.571 22.204 9.537 22.09 5.913 22.318 13.161 15.972 19.23 7.914 19.469 5.727 19.534 3.641 19.156 1.754 18.435 1.756 18.44 1.759 18.445 1.761 18.45 1.752 18.441 1.736 18.432 1.724 18.423 1.502 18.338 1.108 18.235 .685 18.049 .542 17.986 .07 17.809-.031 17.785-1.066 17.541-1.36 17.741-2.325 19.012-2.818 19.66-3.247 20.953-3.827 19.816-4.195 19.098-4.492 16.984-4.129 14.342-4.141 14.328-4.156 14.313-4.168 14.298-4.195 14.278-4.34 14.083-4.392 14.008-6.015 11.966-7.003 9.481-7.088 6.778-7.089 6.749-7.089 6.721-7.09 6.693-7.152 3.106-3.997 .118 0 0" fill="#FF4B44"/><path transform="matrix(1,0,0,-1,527.6593,763.23947)" d="M0 0C-2.155 .066-4.113-.721-5.492-2.017-4.683-2.629-4.158-3.596-4.158-4.689-4.158-6.539-5.658-8.04-7.509-8.04-7.612-8.04-7.715-8.033-7.816-8.024-8.738-10.8-11.638-12.781-15.014-12.677-19.043-12.554-22.213-9.517-22.096-5.893-22.331-13.141-15.99-19.216-7.933-19.462-5.745-19.528-3.659-19.152-1.772-18.433-1.774-18.439-1.777-18.443-1.779-18.449-1.77-18.439-1.753-18.431-1.742-18.421-1.52-18.336-1.125-18.234-.702-18.048-.559-17.986-.087-17.809 .014-17.786 1.05-17.542 1.343-17.742 2.307-19.014 2.799-19.663 3.227-20.956 3.809-19.82 4.176-19.102 4.476-16.988 4.115-14.346 4.127-14.331 4.143-14.316 4.155-14.302 4.182-14.282 4.326-14.087 4.378-14.012 6.004-11.972 6.994-9.487 7.081-6.784 7.082-6.756 7.083-6.727 7.084-6.699 7.149-3.113 3.997-.122 0 0" fill="#4785FF"/><path transform="matrix(1,0,0,-1,550.0347,753.3635)" d="M0 0C3.075 0 5.478-.705 7.21-2.115 8.942-3.526 9.808-5.457 9.808-7.911 9.808-10.477 9.016-12.458 7.432-13.854 5.848-15.251 3.584-15.949 .643-15.949H-.861C-2.64-15.949-3.82-16.104-4.401-16.414-5.21-16.809-5.614-17.683-5.614-19.037V-29.316H-7.121C-8.873-29.316-9.96-28.443-10.381-26.694V-5.711C-10.381-3.68-10.608-2.355-11.062-1.734-11.614-.973-12.831-.592-14.711-.592H-15.1V0ZM-5.614-11.549C-5.614-12.706-5.403-13.495-4.981-13.918-4.56-14.341-3.7-14.552-2.403-14.552 .419-14.552 2.462-14.059 3.727-13.072 4.992-12.085 5.625-10.477 5.625-8.249 5.625-3.709 2.867-1.438-2.646-1.438H-5.614Z" fill="#FFFFFF"/></g><line x1="103" y1="6" x2="103" y2="30" stroke="#D4AF37" stroke-width="1" opacity="0.45"/><text x="111" y="15.5" font-family="'Plus Jakarta Sans','Pretendard Variable',sans-serif" font-size="7.8" font-weight="700" letter-spacing="1.4" fill="#D4AF37">KOREA</text><text x="111" y="27.5" font-family="'Plus Jakarta Sans','Be Vietnam Pro',sans-serif" font-size="10.4" font-weight="800" letter-spacing="1.15" fill="#FFFFFF">PRESTIGE</text></svg><span class="ph-bag" style="background:rgba(212,175,55,0.12);border:1px solid #D4AF37;color:#FDE68A;">Giỏ (1) · 732.000đ</span></div>
+          <div class="ph-r2"><span>Bộ sưu tập</span><span>SK Ecozen</span><span>OT-12 PP</span><span>Quatest 1</span></div>
         </div>
       </div>
-      <div class="apply-links">
-        <span>이 로고·헤더로 실제 사이트 바로 열기 (기존 원본 유지):</span>
-        <div class="apply-btns">
-          <a href="../db3-7a1c4e92b0f5/?logo=3" target="_blank" rel="noopener">DB3 열기</a>
-          <a href="../db7-1e9a4c82d5f3/?logo=3" target="_blank" rel="noopener">DB7 열기</a>
-          <a href="../db5-5f2a9d84e1c7/?logo=3" target="_blank" rel="noopener">DB5 열기</a>
-          <a href="../db4-3e8b6d21c9a4/?logo=3" target="_blank" rel="noopener">DB4 열기</a>
-          <a href="../db2-9c4e71a2b5d8/?logo=3" target="_blank" rel="noopener">DB2 열기</a>
-          <a href="../onetop-b2c-3f9c2a74e1d8/?logo=3" target="_blank" rel="noopener">실전 B2C몰 열기</a>
-        </div>
+      <div class="c-btns">
+        <a href="../db7-1e9a4c82d5f3/" target="_blank" rel="noopener" class="b-main">DB7 정품 로고 적용본 열기 &rarr;</a>
+        <a href="../db7-orig/" target="_blank" rel="noopener" class="b-orig">기존 원본(DB7-orig) 보기</a>
       </div>
     </article>
-    
-    <article class="idea-card">
-      <div class="idea-meta">
-        <span class="idea-badge">아이디어 ④ · 인크 네이비 풀바 × 네온 크림슨 (DB2 기본 · 모바일 최강 시인성)</span>
-        <h2>모바일 시인성 1위(명암비 15.8:1) 다크 네이비 풀바 × 크림슨 포커스</h2>
-        <p>스마트폰에서 로고가 가장 강렬하게 보이도록 상단 바 전체를 인크 네이비(#0B1120)로 깔고, 네온 크림슨(#FF2446) ‘1s’ 심볼과 순백색 ‘1-TOP’ 빅 워드마크를 띄운 모바일 커머스 특화 디자인입니다.</p>
-      </div>
-      <div class="phone-wrap">
-        <div class="phone-lbl">📱 스마트폰(390px) 상단 실제 화면 미리보기</div>
-        <div class="phone-frame">
-          <div class="ph-top" style="background:#070B14;color:#cbd5e1;">
-            <span>Chính hãng Hàn Quốc · Quatest 1 (5/5)</span>
-            <span><b>VN</b> | EN</span>
-          </div>
-          <div class="ph-hdr" style="background:linear-gradient(90deg,#0B1120 0%,#131F38 100%);border-bottom:3px solid #FF2446;">
-            <div class="ph-r1">
-              <div class="ph-logo"><svg class="ot-brand-svg" viewBox="0 0 238 46" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="1-TOP Mobile Max Contrast">
-  <rect x="1" y="4" width="44" height="38" rx="10" fill="#FF2446"/>
-  <circle cx="23" cy="23" r="12" fill="none" stroke="#FFFFFF" stroke-width="2"/>
-  <text x="23" y="27.2" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="12" font-weight="900" fill="#FFFFFF">1s</text>
-  <text x="54" y="32" font-family="'Plus Jakarta Sans',sans-serif" font-size="25.5" font-weight="900" letter-spacing="-0.5" fill="#FFFFFF">1-TOP</text>
-  <rect x="148" y="12" width="84" height="22" rx="6" fill="rgba(56,189,248,0.18)" stroke="#38BDF8" stroke-width="1.3"/>
-  <text x="190" y="26.8" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="10.8" font-weight="800" letter-spacing="1.1" fill="#7DD3FC">VIETNAM</text>
-</svg></div>
-              <div class="ph-cart" style="background:#FF2446;color:#FFFFFF;">Giỏ (1)</div>
-            </div>
-            <div class="ph-r2" style="background:rgba(255,255,255,0.10);color:#F8FAFC;">
-              <span>Tất cả 1-TOP</span>
-              <span>Bộ SK Ecozen</span>
-              <span>OT-12 PP</span>
-              <span>Đặc điểm</span>
-            </div>
-          </div>
-          <div class="ph-hero">
-            <small>SK ECOZEN · KOREAN PATENT</small>
-            <strong>Trong suốt như thủy tinh. Khóa tự động 1 giây.</strong>
-          </div>
+    <article class="c-card">
+      <span class="c-badge">DB4 · DB6 감성 리빙 적용</span>
+      <h2>에스프레소 월넛 × 테라코타 (#221B17)</h2>
+      <p>따뜻한 크림·우드 톤 본문과 고급스럽게 대비되는 딥 에스프레소(#221B17) 헤더 바로 모바일 가독성과 서울 리빙 감성을 동시에 잡은 시안.</p>
+      <div class="ph-mock">
+        <div class="ph-bar" style="background:#221B17;border-bottom:2.5px solid #C87D55;">
+          <div class="ph-r1"><svg class="ot-authentic-ci" viewBox="0 0 176 36" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="1TOP STUDIO"><g transform="translate(-464.5,-750.2)"><path transform="matrix(1,0,0,-1,475.6803,782.7222)" d="M0 0H-4.573V22.632C-4.573 26.383-6.227 28.414-9.535 28.724V29.359H0Z" fill="#FFFDF9"/><path transform="matrix(1,0,0,-1,505.5504,754.8018)" d="M0 0H-10.07V-27.92H-11.53C-13.378-27.92-14.481-27.047-14.838-25.298V0H-17.173C-19.671 0-21.471-.338-22.573-1.015-23.676-1.692-24.227-2.834-24.227-4.442V-4.653H-24.908V1.438H0Z" fill="#FFFDF9"/><path transform="matrix(1,0,0,-1,512.648,772.866)" d="M0 0C2.23-.066 4.252 .777 5.634 2.156 4.74 2.758 4.152 3.779 4.152 4.938 4.152 6.789 5.652 8.289 7.503 8.289 7.632 8.289 7.758 8.28 7.884 8.266 8.884 10.92 11.72 12.788 15.002 12.691 19.031 12.571 22.204 9.537 22.09 5.913 22.318 13.161 15.972 19.23 7.914 19.469 5.727 19.534 3.641 19.156 1.754 18.435 1.756 18.44 1.759 18.445 1.761 18.45 1.752 18.441 1.736 18.432 1.724 18.423 1.502 18.338 1.108 18.235 .685 18.049 .542 17.986 .07 17.809-.031 17.785-1.066 17.541-1.36 17.741-2.325 19.012-2.818 19.66-3.247 20.953-3.827 19.816-4.195 19.098-4.492 16.984-4.129 14.342-4.141 14.328-4.156 14.313-4.168 14.298-4.195 14.278-4.34 14.083-4.392 14.008-6.015 11.966-7.003 9.481-7.088 6.778-7.089 6.749-7.089 6.721-7.09 6.693-7.152 3.106-3.997 .118 0 0" fill="#FF4B44"/><path transform="matrix(1,0,0,-1,527.6593,763.23947)" d="M0 0C-2.155 .066-4.113-.721-5.492-2.017-4.683-2.629-4.158-3.596-4.158-4.689-4.158-6.539-5.658-8.04-7.509-8.04-7.612-8.04-7.715-8.033-7.816-8.024-8.738-10.8-11.638-12.781-15.014-12.677-19.043-12.554-22.213-9.517-22.096-5.893-22.331-13.141-15.99-19.216-7.933-19.462-5.745-19.528-3.659-19.152-1.772-18.433-1.774-18.439-1.777-18.443-1.779-18.449-1.77-18.439-1.753-18.431-1.742-18.421-1.52-18.336-1.125-18.234-.702-18.048-.559-17.986-.087-17.809 .014-17.786 1.05-17.542 1.343-17.742 2.307-19.014 2.799-19.663 3.227-20.956 3.809-19.82 4.176-19.102 4.476-16.988 4.115-14.346 4.127-14.331 4.143-14.316 4.155-14.302 4.182-14.282 4.326-14.087 4.378-14.012 6.004-11.972 6.994-9.487 7.081-6.784 7.082-6.756 7.083-6.727 7.084-6.699 7.149-3.113 3.997-.122 0 0" fill="#4A88FF"/><path transform="matrix(1,0,0,-1,550.0347,753.3635)" d="M0 0C3.075 0 5.478-.705 7.21-2.115 8.942-3.526 9.808-5.457 9.808-7.911 9.808-10.477 9.016-12.458 7.432-13.854 5.848-15.251 3.584-15.949 .643-15.949H-.861C-2.64-15.949-3.82-16.104-4.401-16.414-5.21-16.809-5.614-17.683-5.614-19.037V-29.316H-7.121C-8.873-29.316-9.96-28.443-10.381-26.694V-5.711C-10.381-3.68-10.608-2.355-11.062-1.734-11.614-.973-12.831-.592-14.711-.592H-15.1V0ZM-5.614-11.549C-5.614-12.706-5.403-13.495-4.981-13.918-4.56-14.341-3.7-14.552-2.403-14.552 .419-14.552 2.462-14.059 3.727-13.072 4.992-12.085 5.625-10.477 5.625-8.249 5.625-3.709 2.867-1.438-2.646-1.438H-5.614Z" fill="#FFFDF9"/></g><line x1="103" y1="6" x2="103" y2="30" stroke="#E6B89C" stroke-width="1" opacity="0.45"/><text x="111" y="15.5" font-family="'Plus Jakarta Sans','Pretendard Variable',sans-serif" font-size="7.8" font-weight="700" letter-spacing="1.4" fill="#E6B89C">KOREA</text><text x="111" y="27.5" font-family="'Plus Jakarta Sans','Be Vietnam Pro',sans-serif" font-size="10.4" font-weight="800" letter-spacing="1.15" fill="#FFFDF9">STUDIO</text></svg><span class="ph-bag" style="background:#C87D55;color:#FFFFFF;">Giỏ (1) · 732.000đ</span></div>
+          <div class="ph-r2"><span>Bộ sưu tập</span><span>SK Ecozen</span><span>OT-12 PP</span><span>Quatest 1</span></div>
         </div>
       </div>
-      <div class="apply-links">
-        <span>이 로고·헤더로 실제 사이트 바로 열기 (기존 원본 유지):</span>
-        <div class="apply-btns">
-          <a href="../db3-7a1c4e92b0f5/?logo=4" target="_blank" rel="noopener">DB3 열기</a>
-          <a href="../db7-1e9a4c82d5f3/?logo=4" target="_blank" rel="noopener">DB7 열기</a>
-          <a href="../db5-5f2a9d84e1c7/?logo=4" target="_blank" rel="noopener">DB5 열기</a>
-          <a href="../db4-3e8b6d21c9a4/?logo=4" target="_blank" rel="noopener">DB4 열기</a>
-          <a href="../db2-9c4e71a2b5d8/?logo=4" target="_blank" rel="noopener">DB2 열기</a>
-          <a href="../onetop-b2c-3f9c2a74e1d8/?logo=4" target="_blank" rel="noopener">실전 B2C몰 열기</a>
-        </div>
+      <div class="c-btns">
+        <a href="../db4-3e8b6d21c9a4/" target="_blank" rel="noopener" class="b-main">DB4 정품 로고 적용본 열기 &rarr;</a>
+        <a href="../db4-orig/" target="_blank" rel="noopener" class="b-orig">기존 원본(DB4-orig) 보기</a>
       </div>
-    </article>
-    
-    <article class="idea-card">
-      <div class="idea-meta">
-        <span class="idea-badge">아이디어 ⑤ · 테라코타 & 에스프레소 서울 리빙 명판 (DB4 · DB6 기본)</span>
-        <h2>따뜻한 크림·우드 톤 쇼핑몰에서도 확 살아나는 테라코타 솔리드 명판</h2>
-        <p>베이지·크림 배경에서 갈색 글씨 로고가 흐릿해 보이던 문제를 고밀도 테라코타 브릭(#A8381F) 솔리드 명판과 아이보리 양날개 밀폐용기 심볼로 잡아주어 감성과 가독성을 동시에 확보했습니다.</p>
-      </div>
-      <div class="phone-wrap">
-        <div class="phone-lbl">📱 스마트폰(390px) 상단 실제 화면 미리보기</div>
-        <div class="phone-frame">
-          <div class="ph-top" style="background:#EFE9E0;color:#3A3028;">
-            <span>Chính hãng Hàn Quốc · Quatest 1 (5/5)</span>
-            <span><b>VN</b> | EN</span>
-          </div>
-          <div class="ph-hdr" style="background:#FFFDF9;border-bottom:3px solid #A8381F;">
-            <div class="ph-r1">
-              <div class="ph-logo"><svg class="ot-brand-svg" viewBox="0 0 236 46" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="1-TOP Seoul Living">
-  <defs>
-    <linearGradient id="otg5" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#B94426"/>
-      <stop offset="100%" stop-color="#8A2D15"/>
-    </linearGradient>
-  </defs>
-  <rect x="1" y="3" width="144" height="40" rx="9" fill="url(#otg5)"/>
-  <rect x="9" y="10" width="26" height="26" rx="6" fill="#FFF8F1"/>
-  <rect x="14" y="16" width="16" height="14" rx="3" fill="none" stroke="#9A3412" stroke-width="2"/>
-  <line x1="12" y1="21" x2="32" y2="21" stroke="#9A3412" stroke-width="2"/>
-  <text x="43" y="31.5" font-family="'Plus Jakarta Sans',sans-serif" font-size="23.5" font-weight="900" letter-spacing="-0.4" fill="#FFFDF9">1-TOP</text>
-  <text x="151" y="19.5" font-family="'Plus Jakarta Sans',sans-serif" font-size="8.6" font-weight="800" letter-spacing="1.2" fill="#9A3412">K-LIVING</text>
-  <text x="151" y="33.5" font-family="'Plus Jakarta Sans',sans-serif" font-size="12.2" font-weight="900" letter-spacing="0.6" fill="#29201B">SEOUL · VN</text>
-</svg></div>
-              <div class="ph-cart" style="background:#8A2D15;color:#FFFDF9;">Giỏ (1)</div>
-            </div>
-            <div class="ph-r2" style="background:#F3ECE2;color:#29201B;">
-              <span>Tất cả 1-TOP</span>
-              <span>Bộ SK Ecozen</span>
-              <span>OT-12 PP</span>
-              <span>Đặc điểm</span>
-            </div>
-          </div>
-          <div class="ph-hero">
-            <small>SK ECOZEN · KOREAN PATENT</small>
-            <strong>Trong suốt như thủy tinh. Khóa tự động 1 giây.</strong>
-          </div>
-        </div>
-      </div>
-      <div class="apply-links">
-        <span>이 로고·헤더로 실제 사이트 바로 열기 (기존 원본 유지):</span>
-        <div class="apply-btns">
-          <a href="../db3-7a1c4e92b0f5/?logo=5" target="_blank" rel="noopener">DB3 열기</a>
-          <a href="../db7-1e9a4c82d5f3/?logo=5" target="_blank" rel="noopener">DB7 열기</a>
-          <a href="../db5-5f2a9d84e1c7/?logo=5" target="_blank" rel="noopener">DB5 열기</a>
-          <a href="../db4-3e8b6d21c9a4/?logo=5" target="_blank" rel="noopener">DB4 열기</a>
-          <a href="../db2-9c4e71a2b5d8/?logo=5" target="_blank" rel="noopener">DB2 열기</a>
-          <a href="../onetop-b2c-3f9c2a74e1d8/?logo=5" target="_blank" rel="noopener">실전 B2C몰 열기</a>
-        </div>
-      </div>
-    </article>
-    
-</main>
-
-<section class="orig-bar">
-  <div class="orig-in">
-    <div>
-      <strong>⓪ 기존 원본 상태 그대로 열어서 비교하기 (무삭제 보존)</strong>
-      <div style="font-size:13.8px;color:#475569;">아래 링크는 새 로고를 끄고(`?logo=0`) 기존 로고·헤더 원본 그대로 여는 링크입니다.</div>
-    </div>
-    <div class="apply-btns">
-      <a href="../db3-7a1c4e92b0f5/?logo=0" target="_blank" rel="noopener" style="background:#475569;">DB3 기존원본</a>
-      <a href="../db7-1e9a4c82d5f3/?logo=0" target="_blank" rel="noopener" style="background:#475569;">DB7 기존원본</a>
-      <a href="../db5-5f2a9d84e1c7/?logo=0" target="_blank" rel="noopener" style="background:#475569;">DB5 기존원본</a>
-      <a href="../db4-3e8b6d21c9a4/?logo=0" target="_blank" rel="noopener" style="background:#475569;">DB4 기존원본</a>
-      <a href="../db2-9c4e71a2b5d8/?logo=0" target="_blank" rel="noopener" style="background:#475569;">DB2 기존원본</a>
+    </article></main>
+<section class="extra-box">
+  <div class="extra-in">
+    <div><strong>DB2 (부티크 템플릿) &amp; 실전 6페이지 자사몰 바로 확인</strong></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;">
+      <a href="../db2-9c4e71a2b5d8/" target="_blank" rel="noopener" class="b-main">DB2 정품 로고 적용본 열기 &rarr;</a>
+      <a href="../db2-orig/" target="_blank" rel="noopener" class="b-orig">기존 원본(DB2-orig) 보기</a>
+      <a href="../onetop-b2c-3f9c2a74e1d8/" target="_blank" rel="noopener" class="b-main" style="background:#00464A;">실전 6페이지 B2C몰 열기 &rarr;</a>
     </div>
   </div>
 </section>
