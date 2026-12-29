@@ -100,7 +100,7 @@ img { max-width: 100%; display: block; }
   display: inline-block;
   border-radius: 3px;
 }
-.jb-parent-pill {
+.jb-spec-pill {
   background: rgba(16, 185, 129, 0.14);
   border: 1px solid rgba(52, 211, 153, 0.4);
   color: #a7f3d0;
@@ -842,12 +842,6 @@ tbody tr:hover td { background: #f8fbff; }
   font-size: 17px;
   color: #cbd5e1;
   margin-top: 12px;
-  line-height: 1.75;
-}
-.f-hq {
-  font-size: 17.5px;
-  margin-top: 12px;
-  color: var(--emerald-light);
   line-height: 1.75;
 }
 .jb-f-bot {
