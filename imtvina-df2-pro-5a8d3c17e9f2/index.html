@@ -11,12 +11,11 @@
     <!-- Multilingual Typography -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 
     <!-- Icon Font Stylesheets -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
 
     <!-- Solartec Base Libraries + DF2 Production Upgrade Stylesheet -->
     <link href="lib/animate/animate.min.css" rel="stylesheet">
@@ -30,28 +29,166 @@
 <body>
     <div id="spinner"></div>
 
-    <!-- CLEAN STICKY EXECUTIVE NAVBAR (ZERO TOPBAR CLUTTER) -->
-    <nav class="navbar navbar-expand-xl bg-white navbar-light sticky-top p-0">
-        <a href="#hero" class="navbar-brand d-flex align-items-center border-end px-4">
-            <span class="brand-ingot" aria-hidden="true"></span>
-            <span>
-                <span class="brand-title">IMT-VINA</span>
-                <span class="brand-sub"><span data-en="SUMITOMO 45+ · MAKINO TOOLING" data-kr="전동사출 45+ · 마키노 자체 금형실" data-vn="SUMITOMO 45+ · XƯỞNG KHUÔN MAKINO">전동사출 45+ · 마키노 자체 금형실</span></span>
-            </span>
+    <!-- TOP LIVE 6-LOGO COMPARISON & ONE-CLICK SELECTOR STUDIO -->
+    <div class="logo-studio-wrap" id="logo-studio-bar">
+        <div class="logo-studio-Wrap-in">
+            <div class="logo-studio-head">
+                <div class="logo-studio-title">
+                    <span class="logo-studio-badge">로고 시안 선택</span>
+                    <span>원하시는 로고 카드를 클릭하면 <strong>아래 좌측 상단 실제 로고 자리</strong>에 즉시 적용됩니다! (공식 블루/시안 CI 기반 6종)</span>
+                </div>
+                <button type="button" class="logo-studio-toggle" id="logo-studio-btn" onclick="toggleLogoStudio()">로고 선택창 접기 ▲</button>
+            </div>
+            <div class="logo-studio-grid">
+                
+            <button type="button" class="logo-cand-card active" data-logo-key="logo1" onclick="selectImtLogo('logo1', this)">
+                <div class="logo-cand-top">
+                    <span class="logo-cand-num">LOGO 01</span>
+                    <span class="logo-cand-label">1안 · 정통 CI 복원</span>
+                </div>
+                <div class="logo-cand-preview"><svg viewBox="0 0 242 50" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IMT-VINA Logo 1">
+          
+  <!-- i floating cyan cap & royal stem -->
+  <polygon points="7.5,6 19.5,6 18.0,14.2 6.0,14.2" fill="#0284C7"/>
+  <polygon points="5.2,18.2 17.2,18.2 13.6,39 1.6,39" fill="#1E3A8A"/>
+  <!-- M left-shoulder floating cyan cap -->
+  <polygon points="25.5,6 38.2,6 41.8,14.2 24.0,14.2" fill="#0284C7"/>
+  <!-- M main body with continuous sweeping right peak -->
+  <polygon points="23.2,18.2 43.4,18.2 53.5,6 67.2,6 61.5,39 50.4,39 53.2,22.5 44.6,39 37.8,39 34.4,22.8 31.6,39 19.6,39" fill="#1E3A8A"/>
+  <!-- T floating royal crossbar & vertical stem -->
+  <polygon points="72.5,6 104.5,6 103.0,14.2 71.0,14.2" fill="#1E3A8A"/>
+  <polygon points="82.2,18.2 94.2,18.2 90.6,39 78.6,39" fill="#1E3A8A"/>
+
+          <text x="106" y="38.5" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="25.5" font-weight="800" font-style="italic" fill="#1D4ED8" letter-spacing="-0.4">-VINA</text>
+          <text x="3" y="48.2" font-family="'JetBrains Mono',monospace" font-size="6.9" font-weight="700" fill="#475569" letter-spacing="0.95">INNOVATIVE MANUFACTURING TECH</text>
+        </svg></div>
+            </button>
+            <button type="button" class="logo-cand-card" data-logo-key="logo2" onclick="selectImtLogo('logo2', this)">
+                <div class="logo-cand-top">
+                    <span class="logo-cand-num">LOGO 02</span>
+                    <span class="logo-cand-label">2안 · 글로벌 캡슐 배지</span>
+                </div>
+                <div class="logo-cand-preview"><svg viewBox="0 0 242 50" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IMT-VINA Logo 2">
+          <defs>
+            <linearGradient id="lg2" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#1E3A8A"/><stop offset="100%" stop-color="#0284C7"/>
+            </linearGradient>
+          </defs>
+          
+  <!-- i floating cyan cap & royal stem -->
+  <polygon points="7.5,6 19.5,6 18.0,14.2 6.0,14.2" fill="#0284C7"/>
+  <polygon points="5.2,18.2 17.2,18.2 13.6,39 1.6,39" fill="#1E3A8A"/>
+  <!-- M left-shoulder floating cyan cap -->
+  <polygon points="25.5,6 38.2,6 41.8,14.2 24.0,14.2" fill="#0284C7"/>
+  <!-- M main body with continuous sweeping right peak -->
+  <polygon points="23.2,18.2 43.4,18.2 53.5,6 67.2,6 61.5,39 50.4,39 53.2,22.5 44.6,39 37.8,39 34.4,22.8 31.6,39 19.6,39" fill="#1E3A8A"/>
+  <!-- T floating royal crossbar & vertical stem -->
+  <polygon points="72.5,6 104.5,6 103.0,14.2 71.0,14.2" fill="#1E3A8A"/>
+  <polygon points="82.2,18.2 94.2,18.2 90.6,39 78.6,39" fill="#1E3A8A"/>
+
+          <rect x="111" y="13" width="84" height="26" rx="6" fill="url(#lg2)"/>
+          <text x="153" y="31.5" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="17.5" font-weight="800" fill="#FFFFFF" letter-spacing="2.2">VINA</text>
+          <text x="3" y="48.2" font-family="'JetBrains Mono',monospace" font-size="6.9" font-weight="700" fill="#1E3A8A" letter-spacing="1.1">PRECISION MOLDING · VIETNAM</text>
+        </svg></div>
+            </button>
+            <button type="button" class="logo-cand-card" data-logo-key="logo3" onclick="selectImtLogo('logo3', this)">
+                <div class="logo-cand-top">
+                    <span class="logo-cand-num">LOGO 03</span>
+                    <span class="logo-cand-label">3안 · 4분할 테크 심볼</span>
+                </div>
+                <div class="logo-cand-preview"><svg viewBox="0 0 242 50" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IMT-VINA Logo 3">
+          <!-- 4-quadrant precision mold emblem inspired by imtech+ -->
+          <rect x="3" y="6" width="12" height="12" rx="2" fill="#1E3A8A"/>
+          <path d="M19,6 H43 C43,12.6 38.5,18 31,18 H19 Z" fill="#0284C7"/>
+          <rect x="3" y="22" width="12" height="21" rx="2" fill="#0284C7"/>
+          <path d="M19,22 H31 V37 C31,40.5 28.5,43 25,43 H19 Z" fill="#1E3A8A"/>
+          <text x="51" y="33" font-family="'Plus Jakarta Sans',sans-serif" font-size="27" font-weight="900" fill="#1E3A8A" letter-spacing="-0.6">IMT<tspan fill="#0284C7">-VINA</tspan></text>
+          <text x="52" y="44.5" font-family="'JetBrains Mono',monospace" font-size="7.2" font-weight="700" fill="#64748B" letter-spacing="1.3">ALL-ELECTRIC · MAKINO TOOL</text>
+        </svg></div>
+            </button>
+            <button type="button" class="logo-cand-card" data-logo-key="logo4" onclick="selectImtLogo('logo4', this)">
+                <div class="logo-cand-top">
+                    <span class="logo-cand-num">LOGO 04</span>
+                    <span class="logo-cand-label">4안 · 다이내믹 오빗형</span>
+                </div>
+                <div class="logo-cand-preview"><svg viewBox="0 0 242 50" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IMT-VINA Logo 4">
+          <defs>
+            <linearGradient id="lg4" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#0284C7"/><stop offset="100%" stop-color="#1E3A8A"/>
+            </linearGradient>
+          </defs>
+          <circle cx="23" cy="25" r="19" fill="none" stroke="url(#lg4)" stroke-width="3.6" stroke-dasharray="92 26"/>
+          <polygon points="15,15 21,15 19,35 13,35" fill="#0284C7"/>
+          <polygon points="24,15 34,15 31,35 26,35 28,22 23,35 20,35" fill="#1E3A8A"/>
+          <text x="50" y="32" font-family="'Plus Jakarta Sans',sans-serif" font-size="26.5" font-weight="800" fill="#1D4ED8" letter-spacing="-0.4">IMT<tspan font-weight="800" fill="#0F172A">-VINA</tspan></text>
+          <rect x="51" y="38" width="44" height="2.6" fill="#0284C7"/>
+          <text x="100" y="41.5" font-family="'JetBrains Mono',monospace" font-size="7.5" font-weight="700" fill="#1E3A8A" letter-spacing="1.1">GLOBAL B2B</text>
+        </svg></div>
+            </button>
+            <button type="button" class="logo-cand-card" data-logo-key="logo5" onclick="selectImtLogo('logo5', this)">
+                <div class="logo-cand-top">
+                    <span class="logo-cand-num">LOGO 05</span>
+                    <span class="logo-cand-label">5안 · DF2 코발트 모던</span>
+                </div>
+                <div class="logo-cand-preview"><svg viewBox="0 0 242 50" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IMT-VINA Logo 5">
+          <polygon points="6,8 15,8 9,42 0,42" fill="#1D4ED8"/>
+          <polygon points="18,8 25,8 19,42 12,42" fill="#0284C7"/>
+          <text x="33" y="33.5" font-family="'Plus Jakarta Sans',sans-serif" font-size="29" font-weight="900" fill="#1D4ED8" letter-spacing="-0.8">IMT-VINA</text>
+          <text x="34" y="45" font-family="'JetBrains Mono',monospace" font-size="7.2" font-weight="700" fill="#475569" letter-spacing="1.35">PRECISION INJECTION VIETNAM</text>
+        </svg></div>
+            </button>
+            <button type="button" class="logo-cand-card" data-logo-key="logo6" onclick="selectImtLogo('logo6', this)">
+                <div class="logo-cand-top">
+                    <span class="logo-cand-num">LOGO 06</span>
+                    <span class="logo-cand-label">6안 · 로열 실드 엠블럼</span>
+                </div>
+                <div class="logo-cand-preview"><svg viewBox="0 0 242 50" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IMT-VINA Logo 6">
+          <rect x="2" y="5" width="46" height="40" rx="8" fill="#1E3A8A"/>
+          <polygon points="10,13 17,13 16,18 9,18" fill="#38BDF8"/>
+          <polygon points="9,20 16,20 14,37 7,37" fill="#FFFFFF"/>
+          <polygon points="20,13 28,13 30,18 19,18" fill="#38BDF8"/>
+          <polygon points="19,20 31,20 36,13 43,13 40,37 34,37 36,23 31,37 27,37 25,23 23,37 17,37" fill="#FFFFFF"/>
+          <text x="56" y="30.5" font-family="'Plus Jakarta Sans',sans-serif" font-size="26" font-weight="900" fill="#1E3A8A" letter-spacing="-0.3">IMT-VINA</text>
+          <text x="57" y="42.5" font-family="'JetBrains Mono',monospace" font-size="7.4" font-weight="700" fill="#0284C7" letter-spacing="1.15">SUMITOMO 45+ · MAKINO</text>
+        </svg></div>
+            </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- GUARANTEED 1-ROW HORIZONTAL STICKY NAVBAR (FROM 860PX+ HALF-SCREEN TO FULL DESKTOP) -->
+    <nav class="navbar navbar-expand-custom bg-white navbar-light sticky-top p-0">
+        <a href="#hero" class="navbar-brand" aria-label="IMT-VINA Home">
+            <span id="live-navbar-logo"><svg viewBox="0 0 242 50" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IMT-VINA Logo 1">
+          
+  <!-- i floating cyan cap & royal stem -->
+  <polygon points="7.5,6 19.5,6 18.0,14.2 6.0,14.2" fill="#0284C7"/>
+  <polygon points="5.2,18.2 17.2,18.2 13.6,39 1.6,39" fill="#1E3A8A"/>
+  <!-- M left-shoulder floating cyan cap -->
+  <polygon points="25.5,6 38.2,6 41.8,14.2 24.0,14.2" fill="#0284C7"/>
+  <!-- M main body with continuous sweeping right peak -->
+  <polygon points="23.2,18.2 43.4,18.2 53.5,6 67.2,6 61.5,39 50.4,39 53.2,22.5 44.6,39 37.8,39 34.4,22.8 31.6,39 19.6,39" fill="#1E3A8A"/>
+  <!-- T floating royal crossbar & vertical stem -->
+  <polygon points="72.5,6 104.5,6 103.0,14.2 71.0,14.2" fill="#1E3A8A"/>
+  <polygon points="82.2,18.2 94.2,18.2 90.6,39 78.6,39" fill="#1E3A8A"/>
+
+          <text x="106" y="38.5" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="25.5" font-weight="800" font-style="italic" fill="#1D4ED8" letter-spacing="-0.4">-VINA</text>
+          <text x="3" y="48.2" font-family="'JetBrains Mono',monospace" font-size="6.9" font-weight="700" fill="#475569" letter-spacing="0.95">INNOVATIVE MANUFACTURING TECH</text>
+        </svg></span>
         </a>
         <button type="button" class="navbar-toggler me-3" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navbarCollapse">
-            <div class="navbar-nav ms-auto px-4 px-xl-0">
+            <div class="navbar-nav ms-auto">
                 <a href="#hero" class="nav-item nav-link active"><span data-en="Home" data-kr="홈" data-vn="Trang chủ">홈</span></a>
-                <a href="#about" class="nav-item nav-link"><span data-en="Tool Transfer" data-kr="턴키 금형이전" data-vn="Chuyển khuôn">턴키 금형이전</span></a>
-                <a href="#equip" class="nav-item nav-link"><span data-en="9 Core Systems" data-kr="설비 · 후가공 9종" data-vn="9 Hệ thống máy">설비 · 후가공 9종</span></a>
-                <a href="#tracks" class="nav-item nav-link"><span data-en="3 Tracks &amp; OEM" data-kr="3대 트랙 · OEM" data-vn="3 Tuyến &amp; OEM">3대 트랙 · OEM</span></a>
-                <a href="#specs" class="nav-item nav-link"><span data-en="Specs &amp; 8+7 PB" data-kr="공식 스펙 · 8+7 PB" data-vn="Thông số &amp; PB">공식 스펙 · 8+7 PB</span></a>
-                <a href="#certs" class="nav-item nav-link"><span data-en="Certs &amp; 5 PDFs" data-kr="인증 · 5대 PDF" data-vn="Chứng chỉ &amp; PDF">인증 · 5대 PDF</span></a>
+                <a href="#about" class="nav-item nav-link"><span data-en="Tool Transfer" data-kr="금형이전" data-vn="Chuyển khuôn">금형이전</span></a>
+                <a href="#equip" class="nav-item nav-link"><span data-en="Equipment" data-kr="보유설비" data-vn="Thiết bị">보유설비</span></a>
+                <a href="#tracks" class="nav-item nav-link"><span data-en="3 Tracks" data-kr="3대 트랙" data-vn="3 Tuyến">3대 트랙</span></a>
+                <a href="#specs" class="nav-item nav-link"><span data-en="Specs" data-kr="정밀규격표" data-vn="Quy cách">정밀규격표</span></a>
+                <a href="#certs" class="nav-item nav-link"><span data-en="Certs·PDF" data-kr="인증·PDF" data-vn="Chứng chỉ">인증·PDF</span></a>
             </div>
-            <div class="nav-ctrl-group px-4 px-xl-0">
+            <div class="nav-ctrl-group">
                 <button type="button" id="df2-xl-btn" class="xl-toggle-btn" onclick="toggleDf2XL()" data-en="A+ Large" data-kr="큰글씨 A+" data-vn="Chữ A+">큰글씨 A+</button>
                 <div class="lang-switch-bar">
                     <button type="button" class="lang-switch-btn" data-set-lang="en" onclick="applyLang('en')">EN</button>
@@ -59,7 +196,7 @@
                     <button type="button" class="lang-switch-btn" data-set-lang="vn" onclick="applyLang('vn')">VN</button>
                 </div>
             </div>
-            <a href="#rfq" class="nav-cta-btn d-none d-xl-inline-flex"><span data-en="24h NDA &amp; RFQ" data-kr="24h NDA · 도면 견적" data-vn="NDA 24h · RFQ">24h NDA · 도면 견적</span><i class="fa fa-arrow-right ms-2"></i></a>
+            <a href="#rfq" class="nav-cta-btn"><span data-en="24h NDA · RFQ" data-kr="24h NDA · 견적" data-vn="NDA 24h · RFQ">24h NDA · 견적</span><i class="fa fa-arrow-right ms-2"></i></a>
         </div>
     </nav>
 
@@ -127,7 +264,7 @@
                                 <div class="hero-kicker">ZERO MOLD CAPEX · 8 SINGLE SKUs + 7 OFFICIAL GIFT SETS READY</div>
                                 <h1 class="text-white mb-4"><span data-en="Zero-Tooling Patented Ecozen® PB &amp; 500+ Park Direct Gifts" data-kr="신규 금형비 0원 특허 Ecozen® PB &amp; 북부 500+ 공단 임직원 특판" data-vn="8+7 SKU Nhãn Riêng Không Tốn Phí Khuôn &amp; Quà Tặng 500+ KCN">신규 금형비 0원 특허 Ecozen® PB &amp; 북부 500+ 공단 임직원 특판</span></h1>
                                 <p class="mb-4 pb-2"><span data-en="Launch private-label export sets immediately with our KR-patented 1-second auto-lock molds, or supply 100–5,000 corporate gift boxes factory-direct with red VAT invoices." data-kr="등록특허 2건이 완료된 1초 오토락 금형으로 바이어 자사 브랜드(PB)를 금형비 0원에 즉시 출시하거나, 북부 공단 100~5,000세트 명절·복지 선물을 정식 VAT 포함 공장 직납합니다." data-vn="Ra mắt thương hiệu riêng không tốn phí khuôn hoặc đặt 100–5.000 bộ quà tặng KCN giao thẳng từ nhà máy kèm Hóa đơn đỏ VAT.">등록특허 2건이 완료된 1초 오토락 금형으로 바이어 자사 브랜드(PB)를 금형비 0원에 즉시 출시하거나, 북부 공단 100~5,000세트 명절·복지 선물을 정식 VAT 포함 공장 직납합니다.</span></p>
-                                <a href="#specs" class="btn btn-primary rounded-pill py-3 px-5"><span data-en="Check Official 8+7 Dimensions &amp; TDS →" data-kr="공식 8단품·7세트 치수 &amp; 물성표 보기 →" data-vn="Xem Quy cách 8+7 SKU &amp; Bảng TDS →">공식 8단품·7세트 치수 &amp; 물성표 보기 →</span></a>
+                                <a href="#specs" class="btn btn-primary rounded-pill py-3 px-5"><span data-en="Open Official 8+7 Dimensions &amp; TDS →" data-kr="공식 8단품·7세트 치수 &amp; 물성표 열기 →" data-vn="Mở Quy cách 8+7 SKU &amp; Bảng TDS →">공식 8단품·7세트 치수 &amp; 물성표 열기 →</span></a>
                             </div>
                         </div>
                     </div>
@@ -214,7 +351,7 @@
                             </div>
 
                             <div class="d-flex flex-wrap gap-3">
-                                <a href="#rfq" class="btn btn-obsidian rounded-pill py-3 px-5"><span data-en="Start 48h Mold Transfer Review →" data-kr="금형 이전 48h 기술 검토 신청 →" data-vn="Đăng ký Đánh giá Chuyển khuôn →">금형 이전 48h 기술 검토 신청 →</span></a>
+                                <a href="#rfq" class="btn btn-primary rounded-pill py-3 px-5"><span data-en="Start 48h Mold Transfer Review →" data-kr="금형 이전 48h 기술 검토 신청 →" data-vn="Đăng ký Đánh giá Chuyển khuôn →">금형 이전 48h 기술 검토 신청 →</span></a>
                                 <a href="javascript:void(0)" onclick="openDf2Dossier('pdf3')" class="btn btn-outline-dark rounded-pill py-3 px-4 fw-bold"><span data-en="Open PDF-03 Checklist" data-kr="PDF-03 금형이전 체크리스트" data-vn="Xem PDF-03 Checklist">PDF-03 금형이전 체크리스트</span></a>
                             </div>
                         </div>
@@ -579,22 +716,60 @@
             </div>
         </section>
 
-        <!-- NEW: 3-TAB OFFICIAL ENGINEERING, ECOZEN TDS & 8+7 BROCHURE SPEC CENTER -->
+        <!-- CLICK-TO-REVEAL (COLLAPSED BY DEFAULT) 3-CARD OFFICIAL SPEC DRAWER -->
         <section class="container-fluid bg-light sec-spacious" id="specs">
             <div class="container">
-                <div class="text-center mx-auto mb-4" style="max-width: 860px;">
-                    <span class="sec-eyebrow"><span data-en="OFFICIAL ENGINEERING &amp; BROCHURE SPECIFICATION DATA" data-kr="공식 브로셔 · 등록특허 · SK 에코젠 물성표 통합 스펙 센터" data-vn="TRUNG TÂM DỮ LIỆU KỸ THUẬT, TDS ECOZEN &amp; QUY CÁCH 8+7 SKU">공식 브로셔 · 등록특허 · SK 에코젠 물성표 통합 스펙 센터</span></span>
-                    <h2 class="sec-title mb-3"><span data-en="Transparent Machinery, Resin TDS &amp; 8+7 SKU Dimensions" data-kr="설비 라인업 · SK ECOZEN® 공식 물성 · 8단품/7세트 정밀 규격표" data-vn="Bảng Cấu Hình Máy, TDS SK Ecozen® T110G &amp; Kích Thước 8+7 SKU">설비 라인업 · SK ECOZEN® 공식 물성 · 8단품/7세트 정밀 규격표</span></h2>
+                <div class="text-center mx-auto mb-5" style="max-width: 860px;">
+                    <span class="sec-eyebrow"><span data-en="CLICK TO EXPAND TECHNICAL TABLES" data-kr="클릭 시 상세 스펙 열림 · 공식 브로셔 · 특허 · 물성 데이터" data-vn="NHẤN ĐỂ MỞ BẢNG THÔNG SỐ KỸ THUẬT CHI TIẾT">클릭 시 상세 스펙 열림 · 공식 브로셔 · 특허 · 물성 데이터</span></span>
+                    <h2 class="sec-title mb-2"><span data-en="Machinery Lineup · SK ECOZEN® Official TDS · 8+7 Precision Specs" data-kr="설비 라인업 · SK ECOZEN® 공식 물성 · 8단품/7세트 정밀 규격표" data-vn="Dàn Thiết Bị · TDS SK Ecozen® T110G · Quy Cách 8+7 SKU">설비 라인업 · SK ECOZEN® 공식 물성 · 8단품/7세트 정밀 규격표</span></h2>
+                    <p class="mb-0 text-muted"><span data-en="Click any card below to unfold the detailed specification table (click again to collapse)." data-kr="아래 3개 항목 중 확인하실 카드를 클릭하면 상세 정밀 규격표가 펼쳐집니다 (다시 클릭하면 접힙니다)." data-vn="Nhấn vào từng thẻ bên dưới để mở bảng quy cách chi tiết (nhấn lại để thu gọn).">아래 3개 항목 중 확인하실 카드를 클릭하면 상세 정밀 규격표가 펼쳐집니다 (다시 클릭하면 접힙니다).</span></p>
                 </div>
 
-                <div class="spec-tabs">
-                    <button type="button" class="spec-tab-btn active" onclick="switchDf2Spec(0, this)"><span data-en="01 · Official 8 Single + 7 Gift Set SKUs" data-kr="01 · 공식 단품 8종 &amp; 수출·특판 세트 7종" data-vn="01 · Quy Cách 8 Mã Đơn &amp; 7 Bộ Hộp">01 · 공식 단품 8종 &amp; 수출·특판 세트 7종</span></button>
-                    <button type="button" class="spec-tab-btn" onclick="switchDf2Spec(1, this)"><span data-en="02 · SK Ecozen® T110G TDS &amp; 2 Patents" data-kr="02 · SK 에코젠 공식 물성표 &amp; 등록특허 2건" data-vn="02 · TDS SK Ecozen® T110G &amp; 2 Bằng Sáng Chế">02 · SK 에코젠 공식 물성표 &amp; 등록특허 2건</span></button>
-                    <button type="button" class="spec-tab-btn" onclick="switchDf2Spec(2, this)"><span data-en="03 · Plant Machinery &amp; EVFTA/US Origin" data-kr="03 · 사내 일관 공정 설비 &amp; 무역 원산지" data-vn="03 · Hệ Thống Thiết Bị &amp; Xuất Xứ EVFTA">03 · 사내 일관 공정 설비 &amp; 무역 원산지</span></button>
+                <!-- 3 Trigger Cards (All Closed by Default!) -->
+                <div class="spec-trigger-grid">
+                    <button type="button" class="spec-trigger-card" onclick="toggleDf2Spec(0, this)">
+                        <div>
+                            <div class="spec-trig-code">SPEC 01 // 8 SINGLE + 7 GIFT SETS</div>
+                            <div class="spec-trig-title"><span data-en="Official 8 Single &amp; 7 Gift Set Dimensions" data-kr="공식 단품 8종 &amp; 수출·특판 세트 7종 규격표" data-vn="Bảng Quy Cách 8 Mã Đơn &amp; 7 Bộ Hộp Quà">공식 단품 8종 &amp; 수출·특판 세트 7종 규격표</span></div>
+                            <p class="spec-trig-desc"><span data-en="AL350R–AL2600R, AL360C/490C (SK Ecozen) + HJ300RS (BPA-Free PP) &amp; 7 box sizes." data-kr="용량(ml/oz)·치수(mm)·소재 정직 구분 및 7종 선물박스 외곽 규격." data-vn="Dung tích, kích thước mm, phân loại vật liệu &amp; quy cách hộp quà.">용량(ml/oz)·치수(mm)·소재 정직 구분 및 7종 선물박스 외곽 규격.</span></p>
+                        </div>
+                        <div class="spec-trig-action">
+                            <span class="trig-lbl" data-open-kr="클릭하여 규격표 펼치기" data-close-kr="열림 · 클릭 시 규격표 접기" data-open-en="Click to Expand Table" data-close-en="Open · Click to Collapse" data-open-vn="Nhấn để mở bảng" data-close-vn="Đang mở · Nhấn để đóng">클릭하여 규격표 펼치기</span>
+                            <i class="fa fa-chevron-down trig-ico"></i>
+                        </div>
+                    </button>
+
+                    <button type="button" class="spec-trigger-card" onclick="toggleDf2Spec(1, this)">
+                        <div>
+                            <div class="spec-trig-code">SPEC 02 // SK ECOZEN® TDS &amp; 2 PATENTS</div>
+                            <div class="spec-trig-title"><span data-en="SK ECOZEN® Official TDS &amp; 2 KR Patents" data-kr="SK ECOZEN® 공식 물성표 &amp; 등록특허 2건" data-vn="Bảng TDS SK Ecozen® &amp; 2 Bằng Sáng Chế">SK ECOZEN® 공식 물성표 &amp; 등록특허 2건</span></div>
+                            <p class="spec-trig-desc"><span data-en="10% bio-mass, 86% transmittance, <1.0% haze, 99℃ HDT &amp; KR 10-2878885 / 2742718." data-kr="바이오매스 10% · 광투과율 86% · 내열 99℃ 공식 수치 및 등록특허 번호." data-vn="Thông số ASTM chính thức (độ trong 86%, chịu nhiệt 99℃) &amp; mã bằng sáng chế.">바이오매스 10% · 광투과율 86% · 내열 99℃ 공식 수치 및 등록특허 번호.</span></p>
+                        </div>
+                        <div class="spec-trig-action">
+                            <span class="trig-lbl" data-open-kr="클릭하여 물성표 펼치기" data-close-kr="열림 · 클릭 시 물성표 접기" data-open-en="Click to Expand Table" data-close-en="Open · Click to Collapse" data-open-vn="Nhấn để mở bảng" data-close-vn="Đang mở · Nhấn để đóng">클릭하여 물성표 펼치기</span>
+                            <i class="fa fa-chevron-down trig-ico"></i>
+                        </div>
+                    </button>
+
+                    <button type="button" class="spec-trigger-card" onclick="toggleDf2Spec(2, this)">
+                        <div>
+                            <div class="spec-trig-code">SPEC 03 // MACHINERY &amp; EVFTA ORIGIN</div>
+                            <div class="spec-trig-title"><span data-en="In-House Plant Lineup &amp; EVFTA/US Origin" data-kr="사내 일관 설비 라인업 &amp; 무역 원산지 스펙" data-vn="Cấu Hình Thiết Bị &amp; Xuất Xứ EVFTA/US">사내 일관 설비 라인업 &amp; 무역 원산지 스펙</span></div>
+                            <p class="spec-trig-desc"><span data-en="45+ Sumitomo presses, Makino EDM/CNC, UV coating, OIS coils &amp; EUR.1 0% duty." data-kr="스미토모 45+ · 마키노 금형 · UV 도장 · OIS 코일 · 유럽/북미 원산지 요약." data-vn="45+ máy ép Sumitomo, xưởng Makino, sơn UV, cuộn dây OIS &amp; thuế EU 0%.">스미토모 45+ · 마키노 금형 · UV 도장 · OIS 코일 · 유럽/북미 원산지 요약.</span></p>
+                        </div>
+                        <div class="spec-trig-action">
+                            <span class="trig-lbl" data-open-kr="클릭하여 설비표 펼치기" data-close-kr="열림 · 클릭 시 설비표 접기" data-open-en="Click to Expand Table" data-close-en="Open · Click to Collapse" data-open-vn="Nhấn để mở bảng" data-close-vn="Đang mở · Nhấn để đóng">클릭하여 설비표 펼치기</span>
+                            <i class="fa fa-chevron-down trig-ico"></i>
+                        </div>
+                    </button>
                 </div>
 
-                <!-- Tab 0: 8+7 Official Brochure Catalog -->
-                <div class="spec-pane active">
+                <!-- Drawer 0 (Hidden until clicked) -->
+                <div class="spec-drawer-panel">
+                    <div class="spec-drawer-bar">
+                        <strong class="text-dark"><span data-en="01 · Official 8 Single SKUs &amp; 7 Export/Park Gift Sets" data-kr="01 · 공식 단품 8종 &amp; 수출·특판 세트 7종 정밀 규격표" data-vn="01 · Bảng Quy Cách 8 Mã Đơn &amp; 7 Bộ Hộp Quà">01 · 공식 단품 8종 &amp; 수출·특판 세트 7종 정밀 규격표</span></strong>
+                        <button type="button" class="spec-close-btn" onclick="closeAllDf2Specs()">✕ <span data-en="Collapse Table ▲" data-kr="규격표 접기 ▲" data-vn="Thu gọn bảng ▲">규격표 접기 ▲</span></button>
+                    </div>
                     <div class="row g-4">
                         <div class="col-lg-6">
                             <div class="df2-tbl-wrap">
@@ -648,8 +823,12 @@
                     </div>
                 </div>
 
-                <!-- Tab 1: SK Ecozen TDS & Registered Patents -->
-                <div class="spec-pane">
+                <!-- Drawer 1 (Hidden until clicked) -->
+                <div class="spec-drawer-panel">
+                    <div class="spec-drawer-bar">
+                        <strong class="text-dark"><span data-en="02 · SK ECOZEN® T110G Official TDS &amp; Registered Patents" data-kr="02 · SK ECOZEN® T110G 공식 물성표 &amp; 대한민국 등록특허 2건" data-vn="02 · Thông Số Kỹ Thuật SK Ecozen® T110G &amp; 2 Bằng Sáng Chế">02 · SK ECOZEN® T110G 공식 물성표 &amp; 대한민국 등록특허 2건</span></strong>
+                        <button type="button" class="spec-close-btn" onclick="closeAllDf2Specs()">✕ <span data-en="Collapse Table ▲" data-kr="물성표 접기 ▲" data-vn="Thu gọn bảng ▲">물성표 접기 ▲</span></button>
+                    </div>
                     <div class="df2-tbl-wrap">
                         <table class="df2-tbl">
                             <thead>
@@ -670,8 +849,12 @@
                     </div>
                 </div>
 
-                <!-- Tab 2: Plant Machinery & Origin Matrix -->
-                <div class="spec-pane">
+                <!-- Drawer 2 (Hidden until clicked) -->
+                <div class="spec-drawer-panel">
+                    <div class="spec-drawer-bar">
+                        <strong class="text-dark"><span data-en="03 · In-House Plant Machinery &amp; Trade Origin Matrix" data-kr="03 · 사내 일관 공정 설비 라인업 &amp; 유럽/북미 무역 원산지" data-vn="03 · Hệ Thống Thiết Bị Khép Kín &amp; Xuất Xứ EVFTA/US">03 · 사내 일관 공정 설비 라인업 &amp; 유럽/북미 무역 원산지</span></strong>
+                        <button type="button" class="spec-close-btn" onclick="closeAllDf2Specs()">✕ <span data-en="Collapse Table ▲" data-kr="설비표 접기 ▲" data-vn="Thu gọn bảng ▲">설비표 접기 ▲</span></button>
+                    </div>
                     <div class="df2-tbl-wrap">
                         <table class="df2-tbl">
                             <thead>
@@ -752,12 +935,12 @@
                                     </div>
                                     <div class="col-12">
                                         <label class="d-flex align-items-center gap-2 fw-bold text-dark" style="cursor:pointer;font-size:17px;">
-                                            <input type="checkbox" id="rfq-nda" checked style="width:20px;height:20px;accent-color:#0b0d13;">
+                                            <input type="checkbox" id="rfq-nda" checked style="width:20px;height:20px;accent-color:#1d4ed8;">
                                             <span data-en="Execute 24h Mutual NDA prior to uploading 3D STEP/IGS drawings" data-kr="기밀 3D 도면(STEP/IGS) 전달 전 24시간 내 상호 비밀유지계약(NDA) 선체결 요청" data-vn="Yêu cầu ký NDA bảo mật 2 chiều trong 24h trước khi gửi bản vẽ 3D">기밀 3D 도면(STEP/IGS) 전달 전 24시간 내 상호 비밀유지계약(NDA) 선체결 요청</span>
                                         </label>
                                     </div>
                                     <div class="col-12 pt-1">
-                                        <button class="btn btn-obsidian rounded-pill py-3 px-5 w-100" type="submit"><span data-en="Run Qualification &amp; Generate 48h Engineering Brief →" data-kr="사전 자격 검증 및 48시간 DFM 엔지니어링 브리프 생성 →" data-vn="Kiểm Tra &amp; Tạo Hồ Sơ Kỹ Thuật DFM 48h →">사전 자격 검증 및 48시간 DFM 엔지니어링 브리프 생성 →</span></button>
+                                        <button class="btn btn-primary rounded-pill py-3 px-5 w-100" type="submit"><span data-en="Run Qualification &amp; Generate 48h Engineering Brief →" data-kr="사전 자격 검증 및 48시간 DFM 엔지니어링 브리프 생성 →" data-vn="Kiểm Tra &amp; Tạo Hồ Sơ Kỹ Thuật DFM 48h →">사전 자격 검증 및 48시간 DFM 엔지니어링 브리프 생성 →</span></button>
                                     </div>
                                 </div>
                             </form>
@@ -921,7 +1104,7 @@
     <div class="df2-toast" id="df2-toast"></div>
 
     <!-- Back to Top -->
-    <a href="#hero" class="btn btn-lg btn-obsidian btn-lg-square rounded-circle back-to-top"><i class="fa fa-arrow-up"></i></a>
+    <a href="#hero" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i class="fa fa-arrow-up"></i></a>
 
     <!-- JavaScript Libraries -->
     <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
@@ -936,10 +1119,64 @@
 
     <script>
     window.DF2_DOSSIERS = {"pdf1": {"title": {"en": "PDF-01 · IMT-VINA Corporate Overview, ISO 9001/14001, Quatest 1 & Registered Patents", "kr": "PDF-01 · IMT-VINA 법인 개요 · ISO 9001/14001 · Quatest 1 · 등록특허 오딧 자료집", "vn": "PDF-01 · Hồ Sơ Pháp Nhân IMT-VINA, Chứng Nhận ISO/Quatest & Bằng Sáng Chế"}, "body": {"en": "<h3>1. Manufacturing Entity &amp; Strategic Location</h3><table><tr><th>Entity</th><th>Verified Capability &amp; Corridor</th></tr><tr><td>IMT-VINA CO., LTD.</td><td>MST 2500636319 · Northern Vietnam Industrial Belt (45m Noi Bai Airport · 2h Hai Phong Deep-Sea Port) · 45+ Sumitomo All-Electric Presses, In-House Makino Tool Room, Automated UV Coating, Cleanroom OIS Micro-Coils &amp; Patented Ecozen® Houseware ODM</td></tr></table><h3>2. Official Certifications &amp; Registered Patents</h3><table><tr><th>Standard / IP</th><th>Certificate / Patent No.</th><th>Scope</th></tr><tr><td>ISO 9001 / 14001:2015</td><td>231233.01.QMS/EMS.GS25</td><td>Precision plastic parts for smartphones &amp; plastic boxes</td></tr><tr><td>Quatest 1 (Vietnam)</td><td>26/TN4/2028/01~05</td><td>5/5 Pass QCVN 12-1 &amp; 12-2 Food-contact safety (SK Ecozen body, PP lid, platinum silicone, HJ300RS PP)</td></tr><tr><td>Registered Patents</td><td>KR 10-2878885 · 10-2742718</td><td>1-Second Auto-Locking &amp; One-Touch Airtight Mechanism (+ PCT/KR2026/010549)</td></tr></table>", "kr": "<h3>1. 제조 법인 개요 및 물류 입지</h3><table><tr><th>법인명</th><th>핵심 제조 역량 및 전략 입지</th></tr><tr><td>IMT-VINA CO., LTD.</td><td>MST 2500636319 · 베트남 북부 핵심 산업단지 (노이바이 국제공항 45분 · 하이퐁 항만 2시간) · 스미토모 전동사출(2~45호기+)·마키노 자체 금형실·자동 UV 도장·클린룸 OIS 코일 권선·특허 Ecozen® 밀폐용기 일관 생산</td></tr></table><h3>2. 공인 인증 및 등록특허 현황</h3><table><tr><th>항목</th><th>인증 / 등록 번호</th><th>적용 범위</th></tr><tr><td>ISO 9001 / 14001:2015</td><td>231233.01.QMS/EMS.GS25</td><td>스마트폰 정밀 플라스틱 부품 및 플라스틱 박스</td></tr><tr><td>Quatest 1 (베트남)</td><td>26/TN4/2028/01~05</td><td>식품접촉용기 QCVN 12-1/12-2 5건 전 항목 적합 (에코젠 본체·PP 뚜껑·백금 실리콘·양념통 PP)</td></tr><tr><td>등록특허 2건 &amp; PCT</td><td>10-2878885 · 10-2742718</td><td>1초 오토락킹·원터치 밀폐커버 등록특허 (+ PCT/KR2026/010549)</td></tr></table>", "vn": "<h3>1. Pháp Nhân Sản Xuất Tại Việt Nam</h3><p>IMT-VINA CO., LTD. (MST 2500636319) — 45+ máy ép điện Sumitomo, xưởng khuôn Makino, sơn phủ UV, quấn cuộn dây OIS phòng sạch &amp; gia dụng Ecozen® tại Miền Bắc Việt Nam.</p><h3>2. Chứng Nhận &amp; Bằng Sáng Chế</h3><p>ISO 9001/14001:2015 (231233.01.QMS/EMS.GS25), 05 Phiếu Quatest 1 (26/TN4/2028/01~05), Bằng sáng chế 10-2878885 &amp; 10-2742718.</p>"}}, "pdf2": {"title": {"en": "PDF-02 · Sumitomo All-Electric Fleet, UV Coating, OIS Coils & Tier-1 OEM Track Record", "kr": "PDF-02 · 스미토모 전동사출 · 자동 UV 도장 · OIS 코일 · 글로벌 OEM 양산 실적서", "vn": "PDF-02 · Năng Lực Máy Sumitomo, Sơn UV, Cuộn Dây OIS & Danh Mục OEM"}, "body": {"en": "<h3>Core Machinery &amp; Mass-Production Pedigree</h3><table><tr><th>Division</th><th>Verified Capability</th></tr><tr><td>All-Electric Molding</td><td>45+ Japanese Sumitomo All-Electric Presses + Yushin SA-150 High-Speed Robotics</td></tr><tr><td>Surface &amp; Cleanroom Coils</td><td>In-line Automated UV/Spray Coating Tunnel · Cleanroom OIS/AF &amp; Wireless-Charging Micro-Coil Winding</td></tr><tr><td>Verified OEM Parts</td><td>Galaxy A/Xcover frames &amp; metal-insert brackets, Earbud cases, Laptop/Tablet housings, HP Sprocket shells, VW cluster bezels</td></tr></table>", "kr": "<h3>핵심 생산 설비 및 글로벌 OEM 양산 레퍼런스</h3><table><tr><th>공정 구분</th><th>검증 사양 및 양산 품목</th></tr><tr><td>전동사출 &amp; 자동화</td><td>일본 스미토모 전동사출기(2~45호기+) · 유신 SA-150 고속 취출 로봇 결합 무인 정밀 성형</td></tr><tr><td>후가공 · 클린룸 권선</td><td>인라인 자동 UV/스프레이 도장 컨베이어 · 클린룸 카메라 OIS/AF·무선충전 마이크로 코일 자동 권선</td></tr><tr><td>검증 OEM 포트폴리오</td><td>갤럭시 스마트폰 프레임/메탈 인서트 브라켓, 이어버드 케이스, 노트북·태블릿 하우징, HP 포토프린터 외장, 폭스바겐(VW) 계기판 베젤</td></tr></table>", "vn": "<h3>Thiết Bị &amp; Hồ Sơ Sản Xuất OEM</h3><p>45+ máy ép điện Sumitomo, robot Yushin SA-150, chuyền sơn UV tự động, quấn cuộn dây OIS/AF phòng sạch cho linh kiện điện thoại, laptop, máy in HP và cụm đồng hồ ô tô VW.</p>"}}, "pdf3": {"title": {"en": "PDF-03 · 5-Step Makino Tool Transfer SOP & Zero-Tooling 8+7 White-Label PB Catalog", "kr": "PDF-03 · 마키노 금형 이전 체크리스트 & 신규 금형비 0원 8단품·7세트 PB 규격서", "vn": "PDF-03 · Quy Trình Chuyển Khuôn Makino & Danh Mục 8+7 SKU PB Nhãn Riêng"}, "body": {"en": "<h3>48h Tool Transfer DFM Inputs</h3><ol><li>3D CAD (STEP/IGS) + 2D tolerance drawing</li><li>Mold dimensions, weight, cavity count &amp; gate type</li><li>Press tonnage, cycle time, resin grade &amp; annual EAU</li></ol><h3>Zero-Tooling White-Label PB Lineup</h3><p><strong>8 Single SKUs:</strong> AL350R, AL770R, AL1400R, AL1750R, AL2600R, AL360C, AL490C (SK Ecozen® T110G) + HJ300RS (300ml BPA-Free PP Seasoning Jar).<br><strong>7 Official Sets:</strong> AL-4C-1, HJ-4-1, AL-4R-N1, AL-4R-N2, AL-6R-1, AL-10R-N1, AL-20SET-1.</p>", "kr": "<h3>48시간 금형 이전 타당성 검토 제출 3항목</h3><ol><li>3D 도면(STEP/IGS) + 2D 주요 공차 도면</li><li>금형 외곽 치수·중량·캐비티 수·게이트 방식</li><li>기존 사출기 톤수·사이클타임·원료 등급 및 연간 예상 물량(EAU)</li></ol><h3>즉시 양산 화이트라벨 PB 규격 (신규 금형비 0원)</h3><p><strong>공식 단품 8종:</strong> AL350R · AL770R · AL1400R · AL1750R · AL2600R · AL360C · AL490C (SK Ecozen® T110G) + HJ300RS (300ml 식품용 BPA-Free PP 3단 클릭 양념통).<br><strong>공식 수출 세트 7종:</strong> AL-4C-1 · HJ-4-1 · AL-4R-N1 · AL-4R-N2 · AL-6R-1 · AL-10R-N1 · AL-20SET-1 (3색 뚜껑 선택).</p>", "vn": "<h3>Chuyển Khuôn 48h &amp; 8+7 SKU PB Sẵn Khuôn</h3><p>Xưởng Makino nội bộ bảo dưỡng &amp; thử mẫu T0/T1 trong 2 tuần. Sẵn 8 mã đơn và 7 bộ hộp quà xuất khẩu không tốn chi phí mở khuôn mới.</p>"}}, "pdf4": {"title": {"en": "PDF-04 · Cleanroom, RO/DI Wash, Micro-Vu -0.073mm 3D QC & SK Ecozen® T110G TDS", "kr": "PDF-04 · 클린룸 · RO/DI 초순수 세척 · Micro-Vu 3D 계측 & SK 에코젠 공식 물성표", "vn": "PDF-04 · Phòng Sạch, Rửa RO/DI, Đo 3D Micro-Vu & Thông Số SK Ecozen® T110G"}, "body": {"en": "<h3>Precision Metrology &amp; SK Ecozen® T110G Official TDS</h3><table><tr><th>System / Property</th><th>Verified Spec</th></tr><tr><td>Micro-Vu 3D · WINTEK 2D · CCD</td><td>Non-contact optical 3D/2D inspection + Mitutoyo -0.073mm flatness QC + Auto CCD check</td></tr><tr><td>Air-Shower Cleanroom &amp; RO/DI</td><td>Dedicated reverse-osmosis deionized pure-water multi-stage ultrasonic cleaning</td></tr><tr><td>SK Ecozen® T110G Official TDS</td><td>10% Plant Biomass · Transmittance 86% · Haze &lt;1.0% · HDT 99℃ (@0.455MPa) · BPA/Phthalate Free</td></tr></table>", "kr": "<h3>3D 정밀 계측 · 청정 세척 · SK ECOZEN® T110G 공식 물성</h3><table><tr><th>구분</th><th>검증 사양 및 공식 수치</th></tr><tr><td>Micro-Vu 3D · WINTEK 2D · Mitutoyo</td><td>비접촉 3D/2D 비전 측정 및 -0.073mm 정밀 두께·평탄도 실측 관리</td></tr><tr><td>에어샤워 클린룸 · RO/DI · CCD</td><td>자체 RO/DI 초순수 수처리 다단 초음파 세척 + 자동 CCD 백라이트 광학 검사</td></tr><tr><td>SK ECOZEN® T110G 공식 TDS</td><td>식물 유래 바이오매스 10% · 광투과율 86% · 헤이즈 &lt;1.0% · 열변형 99℃ · BPA/프탈레이트 불검출</td></tr></table>", "vn": "<h3>Đo Kiểm 3D, Phòng Sạch &amp; Vật Liệu SK Ecozen® T110G</h3><p>Đo 3D Micro-Vu (-0.073mm), rửa siêu âm RO/DI, kiểm tra CCD. Nhựa SK Ecozen® T110G độ xuyên sáng 86%, Haze &lt;1.0%, chịu nhiệt 99℃, không BPA.</p>"}}, "pdf5": {"title": {"en": "PDF-05 · Northern Vietnam 500+ FDI Park Corporate Gift Program & 4-Wall Firewall", "kr": "PDF-05 · 북부 500+ 공단 임직원 복지·명절 특판 카탈로그 (3티어 & 4중 방화벽)", "vn": "PDF-05 · Chương Trình Quà Tặng 500+ KCN Miền Bắc & Hàng Rào 4 Lớp"}, "body": {"en": "<h3>3-Tier Corporate Gift Matrix (100–5,000 Sets · 200k–500k VND)</h3><table><tr><th>Tier</th><th>Volume</th><th>Official Package</th></tr><tr><td>Tier 1 · Welcome</td><td>100–1,000 sets</td><td>AL-4R-N1 / AL-4C-1 / HJ-4-1 (BPA-Free PP) + Custom Corporate Logo Sleeve</td></tr><tr><td>Tier 2 · Family</td><td>300–3,000 sets</td><td>AL-6R-1 (6P) or AL-10R-N1 (10P) Handle Gift Box + Quatest 1 Safety Card</td></tr><tr><td>Tier 3 · VIP Tết</td><td>500–5,000 sets</td><td>AL-20SET-1 (20P Full Flagship) + Not-for-Resale Seal + Direct Pallet Delivery + Official VAT</td></tr></table>", "kr": "<h3>북부 공단 3티어 특판 구성 (100~5,000세트 · 1인당 20만~50만 VND 예산 맞춤)</h3><table><tr><th>등급</th><th>권장 수량</th><th>공식 세트 구성 및 납품 혜택</th></tr><tr><td>1단계 · 실속 웰컴팩</td><td>100~1,000세트</td><td>AL-4R-N1(직사각 4P) · AL-4C-1(원형 4P) · HJ-4-1(양념통 4P · BPA-Free PP) + 기업 로고 슬리브</td></tr><tr><td>2단계 · 명절 패밀리팩</td><td>300~3,000세트</td><td>AL-6R-1(6P) 또는 AL-10R-N1(10P) 손잡이 기프트 박스 + Quatest 1 인증 카드</td></tr><tr><td>3단계 · 프리미엄 Tết팩</td><td>500~5,000세트</td><td>AL-20SET-1(20P 풀세트) + 비매품 전용 각인 + 공단 90분 파렛트 직납 + 정식 VAT(Hóa đơn đỏ)</td></tr></table>", "vn": "<h3>3 Gói Quà Tặng Công Đoàn &amp; Doanh Nghiệp FDI (100–5.000 Bộ)</h3><p>Giao thẳng từ nhà máy trong 90 phút, in sleeve logo doanh nghiệp, xuất Hóa đơn đỏ VAT &amp; cam kết 4 lớp bảo vệ giá bán lẻ.</p>"}}};
+    window.IMT_LOGOS = {"logo1": "<svg viewBox=\"0 0 242 50\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"IMT-VINA Logo 1\">\n          \n  <!-- i floating cyan cap & royal stem -->\n  <polygon points=\"7.5,6 19.5,6 18.0,14.2 6.0,14.2\" fill=\"#0284C7\"/>\n  <polygon points=\"5.2,18.2 17.2,18.2 13.6,39 1.6,39\" fill=\"#1E3A8A\"/>\n  <!-- M left-shoulder floating cyan cap -->\n  <polygon points=\"25.5,6 38.2,6 41.8,14.2 24.0,14.2\" fill=\"#0284C7\"/>\n  <!-- M main body with continuous sweeping right peak -->\n  <polygon points=\"23.2,18.2 43.4,18.2 53.5,6 67.2,6 61.5,39 50.4,39 53.2,22.5 44.6,39 37.8,39 34.4,22.8 31.6,39 19.6,39\" fill=\"#1E3A8A\"/>\n  <!-- T floating royal crossbar & vertical stem -->\n  <polygon points=\"72.5,6 104.5,6 103.0,14.2 71.0,14.2\" fill=\"#1E3A8A\"/>\n  <polygon points=\"82.2,18.2 94.2,18.2 90.6,39 78.6,39\" fill=\"#1E3A8A\"/>\n\n          <text x=\"106\" y=\"38.5\" font-family=\"'Plus Jakarta Sans','Segoe UI',sans-serif\" font-size=\"25.5\" font-weight=\"800\" font-style=\"italic\" fill=\"#1D4ED8\" letter-spacing=\"-0.4\">-VINA</text>\n          <text x=\"3\" y=\"48.2\" font-family=\"'JetBrains Mono',monospace\" font-size=\"6.9\" font-weight=\"700\" fill=\"#475569\" letter-spacing=\"0.95\">INNOVATIVE MANUFACTURING TECH</text>\n        </svg>", "logo2": "<svg viewBox=\"0 0 242 50\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"IMT-VINA Logo 2\">\n          <defs>\n            <linearGradient id=\"lg2\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\">\n              <stop offset=\"0%\" stop-color=\"#1E3A8A\"/><stop offset=\"100%\" stop-color=\"#0284C7\"/>\n            </linearGradient>\n          </defs>\n          \n  <!-- i floating cyan cap & royal stem -->\n  <polygon points=\"7.5,6 19.5,6 18.0,14.2 6.0,14.2\" fill=\"#0284C7\"/>\n  <polygon points=\"5.2,18.2 17.2,18.2 13.6,39 1.6,39\" fill=\"#1E3A8A\"/>\n  <!-- M left-shoulder floating cyan cap -->\n  <polygon points=\"25.5,6 38.2,6 41.8,14.2 24.0,14.2\" fill=\"#0284C7\"/>\n  <!-- M main body with continuous sweeping right peak -->\n  <polygon points=\"23.2,18.2 43.4,18.2 53.5,6 67.2,6 61.5,39 50.4,39 53.2,22.5 44.6,39 37.8,39 34.4,22.8 31.6,39 19.6,39\" fill=\"#1E3A8A\"/>\n  <!-- T floating royal crossbar & vertical stem -->\n  <polygon points=\"72.5,6 104.5,6 103.0,14.2 71.0,14.2\" fill=\"#1E3A8A\"/>\n  <polygon points=\"82.2,18.2 94.2,18.2 90.6,39 78.6,39\" fill=\"#1E3A8A\"/>\n\n          <rect x=\"111\" y=\"13\" width=\"84\" height=\"26\" rx=\"6\" fill=\"url(#lg2)\"/>\n          <text x=\"153\" y=\"31.5\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"17.5\" font-weight=\"800\" fill=\"#FFFFFF\" letter-spacing=\"2.2\">VINA</text>\n          <text x=\"3\" y=\"48.2\" font-family=\"'JetBrains Mono',monospace\" font-size=\"6.9\" font-weight=\"700\" fill=\"#1E3A8A\" letter-spacing=\"1.1\">PRECISION MOLDING · VIETNAM</text>\n        </svg>", "logo3": "<svg viewBox=\"0 0 242 50\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"IMT-VINA Logo 3\">\n          <!-- 4-quadrant precision mold emblem inspired by imtech+ -->\n          <rect x=\"3\" y=\"6\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#1E3A8A\"/>\n          <path d=\"M19,6 H43 C43,12.6 38.5,18 31,18 H19 Z\" fill=\"#0284C7\"/>\n          <rect x=\"3\" y=\"22\" width=\"12\" height=\"21\" rx=\"2\" fill=\"#0284C7\"/>\n          <path d=\"M19,22 H31 V37 C31,40.5 28.5,43 25,43 H19 Z\" fill=\"#1E3A8A\"/>\n          <text x=\"51\" y=\"33\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"27\" font-weight=\"900\" fill=\"#1E3A8A\" letter-spacing=\"-0.6\">IMT<tspan fill=\"#0284C7\">-VINA</tspan></text>\n          <text x=\"52\" y=\"44.5\" font-family=\"'JetBrains Mono',monospace\" font-size=\"7.2\" font-weight=\"700\" fill=\"#64748B\" letter-spacing=\"1.3\">ALL-ELECTRIC · MAKINO TOOL</text>\n        </svg>", "logo4": "<svg viewBox=\"0 0 242 50\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"IMT-VINA Logo 4\">\n          <defs>\n            <linearGradient id=\"lg4\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\">\n              <stop offset=\"0%\" stop-color=\"#0284C7\"/><stop offset=\"100%\" stop-color=\"#1E3A8A\"/>\n            </linearGradient>\n          </defs>\n          <circle cx=\"23\" cy=\"25\" r=\"19\" fill=\"none\" stroke=\"url(#lg4)\" stroke-width=\"3.6\" stroke-dasharray=\"92 26\"/>\n          <polygon points=\"15,15 21,15 19,35 13,35\" fill=\"#0284C7\"/>\n          <polygon points=\"24,15 34,15 31,35 26,35 28,22 23,35 20,35\" fill=\"#1E3A8A\"/>\n          <text x=\"50\" y=\"32\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"26.5\" font-weight=\"800\" fill=\"#1D4ED8\" letter-spacing=\"-0.4\">IMT<tspan font-weight=\"800\" fill=\"#0F172A\">-VINA</tspan></text>\n          <rect x=\"51\" y=\"38\" width=\"44\" height=\"2.6\" fill=\"#0284C7\"/>\n          <text x=\"100\" y=\"41.5\" font-family=\"'JetBrains Mono',monospace\" font-size=\"7.5\" font-weight=\"700\" fill=\"#1E3A8A\" letter-spacing=\"1.1\">GLOBAL B2B</text>\n        </svg>", "logo5": "<svg viewBox=\"0 0 242 50\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"IMT-VINA Logo 5\">\n          <polygon points=\"6,8 15,8 9,42 0,42\" fill=\"#1D4ED8\"/>\n          <polygon points=\"18,8 25,8 19,42 12,42\" fill=\"#0284C7\"/>\n          <text x=\"33\" y=\"33.5\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"29\" font-weight=\"900\" fill=\"#1D4ED8\" letter-spacing=\"-0.8\">IMT-VINA</text>\n          <text x=\"34\" y=\"45\" font-family=\"'JetBrains Mono',monospace\" font-size=\"7.2\" font-weight=\"700\" fill=\"#475569\" letter-spacing=\"1.35\">PRECISION INJECTION VIETNAM</text>\n        </svg>", "logo6": "<svg viewBox=\"0 0 242 50\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"IMT-VINA Logo 6\">\n          <rect x=\"2\" y=\"5\" width=\"46\" height=\"40\" rx=\"8\" fill=\"#1E3A8A\"/>\n          <polygon points=\"10,13 17,13 16,18 9,18\" fill=\"#38BDF8\"/>\n          <polygon points=\"9,20 16,20 14,37 7,37\" fill=\"#FFFFFF\"/>\n          <polygon points=\"20,13 28,13 30,18 19,18\" fill=\"#38BDF8\"/>\n          <polygon points=\"19,20 31,20 36,13 43,13 40,37 34,37 36,23 31,37 27,37 25,23 23,37 17,37\" fill=\"#FFFFFF\"/>\n          <text x=\"56\" y=\"30.5\" font-family=\"'Plus Jakarta Sans',sans-serif\" font-size=\"26\" font-weight=\"900\" fill=\"#1E3A8A\" letter-spacing=\"-0.3\">IMT-VINA</text>\n          <text x=\"57\" y=\"42.5\" font-family=\"'JetBrains Mono',monospace\" font-size=\"7.4\" font-weight=\"700\" fill=\"#0284C7\" letter-spacing=\"1.15\">SUMITOMO 45+ · MAKINO</text>\n        </svg>"};
     (function () {
         var LANG_KEY = 'imtvina_df2_pro_lang';
         var XL_KEY = 'imtvina_df2_pro_xl';
+        var LOGO_KEY = 'imtvina_df2_pro_logo';
         var currentLang = 'kr';
+
+        window.selectImtLogo = function (key, btn) {
+            if (!window.IMT_LOGOS || !window.IMT_LOGOS[key]) return;
+            var slot = document.getElementById('live-navbar-logo');
+            if (slot) slot.innerHTML = window.IMT_LOGOS[key];
+            document.querySelectorAll('.logo-cand-card').forEach(function (c) {
+                c.classList.toggle('active', c.getAttribute('data-logo-key') === key);
+            });
+            try { localStorage.setItem(LOGO_KEY, key); } catch (e) {}
+        };
+
+        window.toggleLogoStudio = function () {
+            var bar = document.getElementById('logo-studio-bar');
+            var btn = document.getElementById('logo-studio-btn');
+            if (!bar || !btn) return;
+            var col = bar.classList.toggle('collapsed');
+            btn.textContent = col ? '로고 6종 선택창 펼치기 ▼' : '로고 선택창 접기 ▲';
+        };
+
+        function syncSpecTriggerLabels() {
+            document.querySelectorAll('.spec-trigger-card').forEach(function (card) {
+                var isOpen = card.classList.contains('active');
+                var lbl = card.querySelector('.trig-lbl');
+                var ico = card.querySelector('.trig-ico');
+                if (lbl) {
+                    var attr = (isOpen ? 'data-close-' : 'data-open-') + currentLang;
+                    lbl.textContent = lbl.getAttribute(attr) || lbl.textContent;
+                }
+                if (ico) {
+                    ico.className = isOpen ? 'fa fa-chevron-up trig-ico' : 'fa fa-chevron-down trig-ico';
+                }
+            });
+        }
+
+        window.closeAllDf2Specs = function () {
+            document.querySelectorAll('.spec-drawer-panel').forEach(function (p) { p.classList.remove('active'); });
+            document.querySelectorAll('.spec-trigger-card').forEach(function (c) { c.classList.remove('active'); });
+            syncSpecTriggerLabels();
+        };
+
+        window.toggleDf2Spec = function (idx, btn) {
+            var panels = document.querySelectorAll('.spec-drawer-panel');
+            var cards = document.querySelectorAll('.spec-trigger-card');
+            var wasOpen = panels[idx] && panels[idx].classList.contains('active');
+            panels.forEach(function (p, i) {
+                p.classList.toggle('active', !wasOpen && i === idx);
+            });
+            cards.forEach(function (c, i) {
+                c.classList.toggle('active', !wasOpen && i === idx);
+            });
+            syncSpecTriggerLabels();
+        };
 
         window.applyLang = function (lang) {
             currentLang = (lang === 'en' || lang === 'vn' || lang === 'kr') ? lang : 'kr';
@@ -954,6 +1191,7 @@
             document.querySelectorAll('[data-ph-' + currentLang + ']').forEach(function (el) {
                 el.placeholder = el.getAttribute('data-ph-' + currentLang);
             });
+            syncSpecTriggerLabels();
             if (window.df2RelayoutIsotope) {
                 setTimeout(window.df2RelayoutIsotope, 60);
             }
@@ -966,16 +1204,6 @@
             if (btn) btn.classList.toggle('active', on);
             try { localStorage.setItem(XL_KEY, on ? '1' : '0'); } catch (e) {}
             if (window.df2RelayoutIsotope) setTimeout(window.df2RelayoutIsotope, 80);
-        };
-
-        window.switchDf2Spec = function (idx, btn) {
-            document.querySelectorAll('.spec-pane').forEach(function (p, i) {
-                p.classList.toggle('active', i === idx);
-            });
-            document.querySelectorAll('.spec-tab-btn').forEach(function (b) {
-                b.classList.remove('active');
-            });
-            if (btn) btn.classList.add('active');
         };
 
         window.openDf2Dossier = function (key) {
@@ -1008,6 +1236,10 @@
         try {
             var urlLang = new URLSearchParams(window.location.search).get('lang');
             currentLang = urlLang || localStorage.getItem(LANG_KEY) || 'kr';
+            var savedLogo = localStorage.getItem(LOGO_KEY);
+            if (savedLogo && window.IMT_LOGOS[savedLogo]) {
+                window.selectImtLogo(savedLogo);
+            }
             if (localStorage.getItem(XL_KEY) === '1') {
                 document.body.classList.add('font-xl');
                 var xb = document.getElementById('df2-xl-btn');
