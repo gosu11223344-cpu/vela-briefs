@@ -28,8 +28,8 @@ html {
 
 body {
     font-family: 'Plus Jakarta Sans', 'Be Vietnam Pro', 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
-    font-size: 15.5px;
-    line-height: 1.72;
+    font-size: 17.5px;
+    line-height: 1.75;
     color: var(--ark-ink);
     background-color: var(--ark-white);
     overflow-x: hidden !important;
@@ -74,8 +74,8 @@ html:lang(ko) a {
     background: var(--ark-bronze);
     color: #FFFFFF !important;
     border: 1px solid var(--ark-bronze);
-    padding: 13px 28px;
-    font-size: 14.5px;
+    padding: 15px 30px;
+    font-size: 16.5px;
     font-weight: 600;
     letter-spacing: 0.01em;
     border-radius: 2px;
@@ -98,8 +98,8 @@ html:lang(ko) a {
     background: rgba(255, 255, 255, 0.08);
     color: #FFFFFF !important;
     border: 1px solid rgba(255, 255, 255, 0.34);
-    padding: 13px 26px;
-    font-size: 14.5px;
+    padding: 15px 28px;
+    font-size: 16.5px;
     font-weight: 600;
     border-radius: 2px;
     text-decoration: none;
@@ -121,8 +121,8 @@ html:lang(ko) a {
     background: transparent;
     color: var(--ark-ink) !important;
     border: 1px solid #C9C4B8;
-    padding: 12px 24px;
-    font-size: 14px;
+    padding: 14px 26px;
+    font-size: 16px;
     font-weight: 600;
     border-radius: 2px;
     text-decoration: none;
@@ -142,7 +142,7 @@ html:lang(ko) a {
 .ark-topbar {
     background: var(--ark-obsidian);
     color: rgba(255, 255, 255, 0.76);
-    font-size: 12.5px;
+    font-size: 14px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.07);
 }
 
@@ -214,8 +214,8 @@ html:lang(ko) a {
 
 .ark-nav-links a {
     color: var(--ark-ink);
-    font-size: 14.5px;
-    font-weight: 600;
+    font-size: 16px;
+    font-weight: 700;
     text-decoration: none;
     white-space: nowrap;
     padding: 6px 0;
@@ -261,9 +261,9 @@ html:lang(ko) a {
     border: 0;
     background: transparent;
     color: var(--ark-muted);
-    font-size: 12px;
+    font-size: 13.5px;
     font-weight: 700;
-    padding: 6px 10px;
+    padding: 7px 11px;
     cursor: pointer;
     transition: all 0.2s ease;
 }
@@ -276,8 +276,8 @@ html:lang(ko) a {
 .ark-nav-cta {
     background: var(--ark-obsidian);
     color: #FFFFFF !important;
-    font-size: 13.5px;
-    font-weight: 600;
+    font-size: 15px;
+    font-weight: 700;
     padding: 10px 18px;
     border-radius: 2px;
     text-decoration: none;
@@ -369,9 +369,9 @@ html:lang(ko) a {
     align-items: center;
     gap: 10px;
     color: #E2BE98;
-    font-size: 12.5px;
+    font-size: 14px;
     font-weight: 700;
-    letter-spacing: 0.18em;
+    letter-spacing: 0.14em;
     text-transform: uppercase;
     margin-bottom: 18px;
 }
@@ -386,7 +386,7 @@ html:lang(ko) a {
 
 .ark-hero-title {
     color: #FFFFFF;
-    font-size: clamp(28px, 3.1vw, 43px);
+    font-size: clamp(32px, 3.25vw, 46px);
     font-weight: 700;
     line-height: 1.24;
     letter-spacing: -0.02em;
@@ -396,9 +396,9 @@ html:lang(ko) a {
 
 .ark-hero-sub {
     color: rgba(255, 255, 255, 0.84);
-    font-size: 16px;
-    line-height: 1.72;
-    max-width: 630px;
+    font-size: 18px;
+    line-height: 1.76;
+    max-width: 680px;
     margin-bottom: 32px;
 }
 
@@ -416,14 +416,14 @@ html:lang(ko) a {
     display: block;
     color: #FFFFFF;
     font-family: 'JetBrains Mono', monospace;
-    font-size: 20px;
+    font-size: 23px;
     font-weight: 700;
     line-height: 1.2;
 }
 
 .ark-hero-metric span {
-    font-size: 12.5px;
-    color: rgba(255, 255, 255, 0.68);
+    font-size: 14.5px;
+    color: rgba(255, 255, 255, 0.78);
 }
 
 /* Signature Arkitektur vertical thumbnail dots */
@@ -507,9 +507,9 @@ html:lang(ko) a {
 
 .ark-marquee-label {
     text-align: center;
-    font-size: 11.5px;
+    font-size: 13.5px;
     font-weight: 700;
-    letter-spacing: 0.16em;
+    letter-spacing: 0.12em;
     text-transform: uppercase;
     color: var(--ark-muted);
     margin-bottom: 18px;
@@ -603,15 +603,15 @@ html:lang(ko) a {
 .ark-eyebrow {
     display: inline-block;
     color: var(--ark-bronze);
-    font-size: 12px;
+    font-size: 14px;
     font-weight: 700;
-    letter-spacing: 0.2em;
+    letter-spacing: 0.15em;
     text-transform: uppercase;
     margin-bottom: 12px;
 }
 
 .ark-h2 {
-    font-size: clamp(24px, 2.35vw, 34px);
+    font-size: clamp(28px, 2.65vw, 38px);
     font-weight: 700;
     line-height: 1.28;
     letter-spacing: -0.02em;
@@ -624,8 +624,8 @@ html:lang(ko) a {
 }
 
 .ark-lead {
-    font-size: 15.5px;
-    line-height: 1.75;
+    font-size: 17.5px;
+    line-height: 1.76;
     color: var(--ark-muted);
 }
 
@@ -718,7 +718,7 @@ html:lang(ko) a {
 }
 
 .ark-exp-meta h4 {
-    font-size: 18px;
+    font-size: 20.5px;
     font-weight: 700;
     margin-bottom: 6px;
     color: var(--ark-ink);
@@ -726,7 +726,7 @@ html:lang(ko) a {
 
 .ark-exp-meta p {
     margin: 0;
-    font-size: 14.5px;
+    font-size: 16.5px;
     color: var(--ark-muted);
 }
 
@@ -759,7 +759,7 @@ html:lang(ko) a {
 
 .ark-kpi-num {
     font-family: 'JetBrains Mono', monospace;
-    font-size: clamp(28px, 2.7vw, 38px);
+    font-size: clamp(32px, 2.9vw, 42px);
     font-weight: 700;
     color: #FFFFFF;
     line-height: 1.1;
@@ -773,15 +773,15 @@ html:lang(ko) a {
 }
 
 .ark-kpi-title {
-    font-size: 15px;
-    font-weight: 600;
+    font-size: 17.5px;
+    font-weight: 700;
     color: #FFFFFF;
     margin-bottom: 4px;
 }
 
 .ark-kpi-sub {
-    font-size: 13px;
-    color: rgba(255, 255, 255, 0.58);
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.72);
     margin: 0;
 }
 
@@ -847,7 +847,7 @@ html:lang(ko) a {
 }
 
 .ark-vtab-title {
-    font-size: 17px;
+    font-size: 19px;
     font-weight: 700;
     margin: 0;
     line-height: 1.35;
@@ -890,7 +890,7 @@ html:lang(ko) a {
 
 .ark-vtab-body h3 {
     color: #FFFFFF;
-    font-size: 24px;
+    font-size: 26px;
     font-weight: 700;
     line-height: 1.32;
     margin-bottom: 14px;
@@ -898,8 +898,8 @@ html:lang(ko) a {
 
 .ark-vtab-body p.desc {
     color: rgba(255, 255, 255, 0.74);
-    font-size: 15px;
-    line-height: 1.72;
+    font-size: 17px;
+    line-height: 1.74;
     margin-bottom: 20px;
 }
 
@@ -908,8 +908,8 @@ html:lang(ko) a {
     align-items: flex-start;
     gap: 11px;
     color: rgba(255, 255, 255, 0.88);
-    font-size: 14.5px;
-    margin-bottom: 11px;
+    font-size: 16.5px;
+    margin-bottom: 12px;
 }
 
 .ark-check-row i {
@@ -937,8 +937,8 @@ html:lang(ko) a {
 }
 
 .ark-filter-bar li {
-    padding: 9px 18px;
-    font-size: 13.5px;
+    padding: 10px 20px;
+    font-size: 15.5px;
     font-weight: 600;
     color: var(--ark-muted);
     background: #FFFFFF;
@@ -1010,25 +1010,25 @@ html:lang(ko) a {
 
 .ark-work-cat {
     display: block;
-    font-size: 11.5px;
+    font-size: 13px;
     font-weight: 700;
-    letter-spacing: 0.12em;
+    letter-spacing: 0.1em;
     text-transform: uppercase;
     color: var(--ark-bronze);
     margin-bottom: 8px;
 }
 
 .ark-work-body h4 {
-    font-size: 19px;
+    font-size: 21.5px;
     font-weight: 700;
-    line-height: 1.38;
+    line-height: 1.36;
     color: var(--ark-ink);
     margin-bottom: 10px;
 }
 
 .ark-work-body p {
-    font-size: 14.5px;
-    line-height: 1.68;
+    font-size: 16.5px;
+    line-height: 1.72;
     color: var(--ark-muted);
     margin: 0;
 }
@@ -1067,12 +1067,12 @@ html:lang(ko) a {
 
 .ark-cert-frame strong {
     display: block;
-    font-size: 14.5px;
+    font-size: 16.5px;
     color: var(--ark-ink);
 }
 
 .ark-cert-frame span {
-    font-size: 12.5px;
+    font-size: 14.5px;
     color: var(--ark-muted);
 }
 
@@ -1110,8 +1110,8 @@ html:lang(ko) a {
 }
 
 .ark-spec-pill strong {
-    font-size: 14px;
-    font-weight: 600;
+    font-size: 18px;
+    font-weight: 700;
     color: var(--ark-ink);
     transition: color 0.22s ease;
 }
@@ -1161,7 +1161,7 @@ html:lang(ko) a {
 
 .ark-doc-main strong {
     display: block;
-    font-size: 16px;
+    font-size: 18px;
     font-weight: 700;
     color: var(--ark-ink);
     margin-bottom: 2px;
@@ -1169,12 +1169,12 @@ html:lang(ko) a {
 
 .ark-doc-main span {
     display: block;
-    font-size: 13.5px;
+    font-size: 15.5px;
     color: var(--ark-muted);
 }
 
 .ark-doc-action {
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 700;
     color: var(--ark-ink);
     white-space: nowrap;
@@ -1247,11 +1247,11 @@ html:lang(ko) a {
 }
 
 .ark-input {
-    height: 52px;
+    height: 54px;
     border-radius: 2px !important;
     border: 1px solid #D5D1C7 !important;
     background: #FFFFFF !important;
-    font-size: 15px !important;
+    font-size: 16.5px !important;
     color: var(--ark-ink) !important;
     padding: 10px 16px !important;
     box-shadow: none !important;
@@ -1306,7 +1306,7 @@ textarea.ark-input {
 .ark-footer {
     background: #101216;
     color: rgba(255, 255, 255, 0.72);
-    font-size: 14.5px;
+    font-size: 16px;
 }
 
 .ark-footer h5 {
@@ -1425,7 +1425,7 @@ textarea.ark-input {
     padding: 28px;
     overflow-y: auto;
     color: var(--ark-ink);
-    font-size: 14.5px;
+    font-size: 16px;
 }
 
 .dos-modal-body h3 {
@@ -1443,7 +1443,7 @@ textarea.ark-input {
     width: 100%;
     border-collapse: collapse;
     margin-bottom: 20px;
-    font-size: 14px;
+    font-size: 15.8px;
 }
 
 .dos-modal-body th {
@@ -1498,4 +1498,16 @@ textarea.ark-input {
     .dos-modal-bg.open { position: static; background: #FFFFFF; padding: 0; }
     .dos-modal-box { max-height: none; box-shadow: none; border: 0; }
     .dos-modal-tabs, .dos-modal-head button { display: none !important; }
+}
+
+body.font-xl main, body.font-xl footer, body.font-xl .dos-modal-box { zoom: 1.12; }
+.ark-xl-btn {
+    border: 1px solid var(--ark-line); background: var(--ark-ivory); color: var(--ark-ink);
+    font-size: 13.5px; font-weight: 700; padding: 7px 11px; border-radius: 2px; cursor: pointer; white-space: nowrap;
+}
+.ark-xl-btn.active { background: var(--ark-bronze); border-color: var(--ark-bronze); color: #FFFFFF; }
+@media (max-width: 1180px) and (min-width: 860px) {
+    .ark-nav-links { gap: 14px; }
+    .ark-nav-links a { font-size: 14px; }
+    .ark-xl-btn { padding: 6px 8px; font-size: 12px; }
 }

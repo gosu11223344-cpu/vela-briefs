@@ -16,8 +16,8 @@
 html { scroll-behavior: smooth; overflow-x: hidden; }
 body {
     font-family: 'Plus Jakarta Sans', 'Be Vietnam Pro', 'Pretendard Variable', 'Pretendard', -apple-system, sans-serif;
-    font-size: 15.5px;
-    line-height: 1.72;
+    font-size: 17.5px;
+    line-height: 1.75;
     color: var(--sw-ink);
     background: var(--sw-white);
     overflow-x: hidden !important;
@@ -28,6 +28,9 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
 }
 .mono-spec { font-family: 'JetBrains Mono', monospace !important; }
 
+body.font-xl main, body.font-xl footer, body.font-xl .imtv-modal-box { zoom: 1.12; }
+.sw-xl-btn { border: 1px solid var(--sw-line); background: #F1F5F9; color: var(--sw-navy); font-size: 13.5px; font-weight: 700; padding: 6px 11px; border-radius: 8px; cursor: pointer; white-space: nowrap; }
+.sw-xl-btn.active { background: var(--sw-blue); border-color: var(--sw-blue); color: #FFFFFF; }
 /* 1. Crisp Swiss Header */
 .sw-header {
     position: sticky;
@@ -74,8 +77,8 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
 }
 .sw-nav-links a {
     color: #334155;
-    font-size: 14.5px;
-    font-weight: 600;
+    font-size: 16px;
+    font-weight: 700;
     text-decoration: none;
     white-space: nowrap;
     transition: color 0.2s;
@@ -98,9 +101,9 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
     border: 0;
     background: transparent;
     color: #475569;
-    font-size: 12px;
+    font-size: 13.5px;
     font-weight: 700;
-    padding: 5px 10px;
+    padding: 6px 11px;
     border-radius: 6px;
     cursor: pointer;
 }
@@ -116,8 +119,8 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
     background: var(--sw-navy);
     color: #FFFFFF !important;
     border: 1px solid var(--sw-navy);
-    padding: 12px 24px;
-    font-size: 14.5px;
+    padding: 14px 28px;
+    font-size: 16.5px;
     font-weight: 600;
     border-radius: 10px;
     text-decoration: none;
@@ -137,8 +140,8 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
     background: #FFFFFF;
     color: var(--sw-navy) !important;
     border: 1px solid #CBD5E1;
-    padding: 12px 22px;
-    font-size: 14.5px;
+    padding: 14px 26px;
+    font-size: 16.5px;
     font-weight: 600;
     border-radius: 10px;
     text-decoration: none;
@@ -197,15 +200,15 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
     gap: 8px;
     background: #EEF3FA;
     color: var(--sw-navy);
-    font-size: 12px;
+    font-size: 14px;
     font-weight: 700;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.06em;
     padding: 7px 14px;
     border-radius: 999px;
     margin-bottom: 22px;
 }
 .sw-hero-h1 {
-    font-size: clamp(30px, 3.2vw, 44px);
+    font-size: clamp(33px, 3.3vw, 46px);
     font-weight: 800;
     line-height: 1.22;
     letter-spacing: -0.025em;
@@ -213,8 +216,8 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
     margin-bottom: 20px;
 }
 .sw-hero-lead {
-    font-size: 16px;
-    line-height: 1.74;
+    font-size: 18px;
+    line-height: 1.76;
     color: var(--sw-muted);
     margin-bottom: 30px;
     max-width: 560px;
@@ -230,13 +233,13 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
 .sw-hero-stats strong {
     display: block;
     font-family: 'JetBrains Mono', monospace;
-    font-size: 24px;
+    font-size: 26px;
     font-weight: 800;
     color: var(--sw-navy);
     line-height: 1.15;
 }
 .sw-hero-stats span {
-    font-size: 13px;
+    font-size: 15px;
     color: var(--sw-muted);
 }
 
@@ -283,7 +286,7 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
     align-items: center;
     justify-content: space-between;
     gap: 10px;
-    font-size: 13px;
+    font-size: 14.5px;
 }
 .sw-scene-tabs {
     display: grid;
@@ -297,7 +300,7 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
     color: var(--sw-muted);
     border-radius: 10px;
     padding: 10px 12px;
-    font-size: 12.5px;
+    font-size: 14.5px;
     font-weight: 700;
     text-align: left;
     cursor: pointer;
@@ -333,20 +336,20 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
     align-items: center;
     gap: 8px;
     font-family: 'JetBrains Mono', monospace;
-    font-size: 12.5px;
+    font-size: 14px;
     font-weight: 700;
     color: #7DD3FC;
     margin-bottom: 10px;
 }
 .sw-pillar-card h3 {
-    font-size: 18.5px;
+    font-size: 21px;
     font-weight: 700;
     color: #FFFFFF;
     margin-bottom: 8px;
 }
 .sw-pillar-card p {
-    font-size: 14.5px;
-    color: rgba(255, 255, 255, 0.74);
+    font-size: 16.5px;
+    color: rgba(255, 255, 255, 0.80);
     margin: 0;
     line-height: 1.65;
 }
@@ -360,9 +363,9 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
 }
 .sw-marquee-cap {
     text-align: center;
-    font-size: 11.5px;
+    font-size: 13.5px;
     font-weight: 700;
-    letter-spacing: 0.14em;
+    letter-spacing: 0.11em;
     color: #64748B;
     text-transform: uppercase;
     margin-bottom: 18px;
@@ -404,15 +407,15 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
 .sw-eyebrow {
     display: inline-block;
     font-family: 'JetBrains Mono', monospace;
-    font-size: 12px;
+    font-size: 14px;
     font-weight: 700;
-    letter-spacing: 0.14em;
+    letter-spacing: 0.12em;
     text-transform: uppercase;
     color: var(--sw-blue);
     margin-bottom: 10px;
 }
 .sw-h2 {
-    font-size: clamp(24px, 2.3vw, 33px);
+    font-size: clamp(28px, 2.65vw, 38px);
     font-weight: 800;
     line-height: 1.28;
     letter-spacing: -0.02em;
@@ -453,11 +456,11 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
 .sw-metric-pill strong {
     display: block;
     font-family: 'JetBrains Mono', monospace;
-    font-size: 16px;
+    font-size: 18.5px;
     color: var(--sw-navy);
 }
 .sw-metric-pill span {
-    font-size: 12.5px;
+    font-size: 14.5px;
     color: var(--sw-muted);
 }
 
@@ -477,9 +480,9 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
     border: 1px solid rgba(255, 255, 255, 0.18);
     background: rgba(255, 255, 255, 0.06);
     color: rgba(255, 255, 255, 0.8);
-    padding: 8px 16px;
+    padding: 10px 20px;
     border-radius: 999px;
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 600;
     cursor: pointer;
     transition: all 0.2s;
@@ -517,7 +520,7 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
 .sw-prod-body { padding: 24px; }
 .sw-prod-tag {
     font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
+    font-size: 13px;
     font-weight: 700;
     color: #7DD3FC;
     letter-spacing: 0.1em;
@@ -525,15 +528,15 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
     margin-bottom: 8px;
 }
 .sw-prod-body h4 {
-    font-size: 18.5px;
+    font-size: 21px;
     font-weight: 700;
     color: #FFFFFF;
     line-height: 1.38;
     margin-bottom: 10px;
 }
 .sw-prod-body p {
-    font-size: 14.5px;
-    color: rgba(255, 255, 255, 0.74);
+    font-size: 16.5px;
+    color: rgba(255, 255, 255, 0.80);
     margin: 0;
     line-height: 1.66;
 }
@@ -586,7 +589,7 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
 }
 .sw-spec-btn small { display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--sw-blue); font-weight: 700; }
 .sw-spec-btn:hover small { color: #7DD3FC; }
-.sw-spec-btn strong { font-size: 13.8px; font-weight: 700; }
+.sw-spec-btn strong { font-size: 16px; font-weight: 700; }
 
 .sw-doc-list {
     border-top: 2px solid var(--sw-navy);
@@ -620,9 +623,9 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
     flex-shrink: 0;
 }
 .sw-doc-info { flex: 1; min-width: 0; }
-.sw-doc-info strong { display: block; font-size: 15.5px; color: var(--sw-navy); margin-bottom: 2px; }
-.sw-doc-info span { display: block; font-size: 13.5px; color: var(--sw-muted); }
-.sw-doc-cta { font-size: 13px; font-weight: 700; color: var(--sw-blue); white-space: nowrap; }
+.sw-doc-info strong { display: block; font-size: 17.5px; color: var(--sw-navy); margin-bottom: 2px; }
+.sw-doc-info span { display: block; font-size: 15.5px; color: var(--sw-muted); }
+.sw-doc-cta { font-size: 15px; font-weight: 700; color: var(--sw-blue); white-space: nowrap; }
 
 .sw-rfq-card {
     background: #FFFFFF;
@@ -650,10 +653,10 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
 .sw-map-embed iframe { width: 100%; height: 100%; border: 0; display: block; }
 .sw-form-side { padding: 44px 44px; background: #FFFFFF; }
 .sw-input {
-    height: 50px;
+    height: 54px;
     border-radius: 10px !important;
     border: 1px solid #CBD5E1 !important;
-    font-size: 14.8px !important;
+    font-size: 16.5px !important;
     padding: 10px 15px !important;
     box-shadow: none !important;
 }
@@ -714,13 +717,13 @@ textarea.sw-input { height: auto !important; padding-top: 13px !important; }
 }
 .imtv-tab-btn {
     border: 1px solid transparent; background: transparent; color: #475569;
-    font-size: 13.5px; font-weight: 600; padding: 8px 14px; border-radius: 4px; cursor: pointer;
+    font-size: 15px; font-weight: 700; padding: 9px 16px; border-radius: 4px; cursor: pointer;
 }
 .imtv-tab-btn.active { background: #0F172A; color: #FFFFFF; }
-.imtv-modal-body { padding: 26px; overflow-y: auto; color: #0F172A; font-size: 14.5px; }
-.imtv-modal-body h3 { font-size: 17.5px; font-weight: 700; margin: 18px 0 12px; color: #0F172A; }
+.imtv-modal-body { padding: 28px; overflow-y: auto; color: #0F172A; font-size: 16.5px; line-height: 1.7; }
+.imtv-modal-body h3 { font-size: 20px; font-weight: 800; margin: 18px 0 12px; color: #0F172A; }
 .imtv-modal-body h3:first-child { margin-top: 0; }
-.imtv-modal-body table { width: 100%; border-collapse: collapse; margin-bottom: 18px; font-size: 13.8px; }
+.imtv-modal-body table { width: 100%; border-collapse: collapse; margin-bottom: 18px; font-size: 15.8px; }
 .imtv-modal-body th { background: #F1F5F9; color: #0F172A; font-weight: 700; padding: 10px 14px; border: 1px solid #CBD5E1; text-align: left; }
 .imtv-modal-body td { padding: 10px 14px; border: 1px solid #E2E8F0; vertical-align: top; }
 .imtv-toast {

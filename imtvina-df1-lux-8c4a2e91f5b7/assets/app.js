@@ -1,7 +1,27 @@
-/* IMT-VINA DF1 Ultra-Luxury Showroom Interactive Controller (EN / KR / VN) */
+/* IMT-VINA DF1 Ultra-Luxury Showroom Interactive Controller v2 (EN / KR / VN) */
 (function () {
   const LANG_KEY = 'imtvina_df1_lux_lang';
   const XL_KEY = 'imtvina_df1_lux_xl';
+  const FREE_DOMAINS = ['gmail.com', 'naver.com', 'yahoo.com', 'daum.net', 'hanmail.net', 'hotmail.com'];
+  let activeSpecKey = null;
+
+  function syncSpecTabs(lang) {
+    document.querySelectorAll('[data-lux-spec]').forEach(btn => {
+      const k = btn.getAttribute('data-lux-spec');
+      const s = window.LUX_SPECS && window.LUX_SPECS[k];
+      if (s) btn.textContent = s.tab[lang] || s.tab.kr;
+      btn.classList.toggle('active', k === activeSpecKey);
+    });
+  }
+
+  function showToast(msg) {
+    const t = document.getElementById('lux-toast');
+    if (t) {
+      t.textContent = msg;
+      t.style.display = 'block';
+      setTimeout(() => { t.style.display = 'none'; }, 2600);
+    }
+  }
 
   window.setLuxLang = function (lang) {
     if (!['en', 'kr', 'vn'].includes(lang)) lang = 'kr';
@@ -19,6 +39,7 @@
     document.querySelectorAll('.lbtn').forEach(btn => {
       btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
     });
+    syncSpecTabs(lang);
   };
 
   window.toggleLuxXL = function () {
@@ -85,8 +106,24 @@
     document.getElementById('zoom-modal').classList.remove('open');
   };
 
+  window.openLuxSpec = function (key) {
+    if (!window.LUX_SPECS || !window.LUX_SPECS[key]) return;
+    activeSpecKey = key;
+    const lang = localStorage.getItem(LANG_KEY) || 'kr';
+    const s = window.LUX_SPECS[key];
+    const tabBar = document.getElementById('lux-spec-tabs');
+    if (tabBar) tabBar.style.display = 'flex';
+    syncSpecTabs(lang);
+    document.getElementById('dos-title').textContent = s.title[lang] || s.title.kr;
+    document.getElementById('dos-body').innerHTML = s.body[lang] || s.body.kr;
+    document.getElementById('dos-modal').classList.add('open');
+  };
+
   window.openLuxDossier = function (key) {
     if (!window.LUX_DOSSIERS || !window.LUX_DOSSIERS[key]) return;
+    activeSpecKey = null;
+    const tabBar = document.getElementById('lux-spec-tabs');
+    if (tabBar) tabBar.style.display = 'none';
     const lang = localStorage.getItem(LANG_KEY) || 'kr';
     const d = window.LUX_DOSSIERS[key];
     document.getElementById('dos-title').textContent = d.title[lang] || d.title.kr;
@@ -100,25 +137,27 @@
 
   window.copySpecPassUrl = function () {
     const url = window.location.href.split('#')[0];
-    if (navigator.clipboard && window.isSecureContext) {
-      navigator.clipboard.writeText(url);
-    }
-    const t = document.getElementById('lux-toast');
-    if (t) {
-      const lang = localStorage.getItem(LANG_KEY) || 'kr';
-      t.textContent = lang === 'en'
-        ? 'Digital Spec Pass URL copied to clipboard.'
-        : (lang === 'vn' ? 'Đã sao chép đường dẫn Hồ sơ năng lực IMT-VINA.' : 'IMT-VINA 디지털 스펙 패스 링크가 복사되었습니다.');
-      t.style.display = 'block';
-      setTimeout(() => { t.style.display = 'none'; }, 2600);
-    }
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url);
+    const lang = localStorage.getItem(LANG_KEY) || 'kr';
+    showToast(lang === 'en'
+      ? 'Digital Spec Pass URL copied to clipboard.'
+      : (lang === 'vn' ? 'Đã sao chép đường dẫn Hồ sơ năng lực IMT-VINA.' : 'IMT-VINA 디지털 스펙 패스 링크가 복사되었습니다.'));
+  };
+
+  window.copyLuxAddress = function () {
+    const addr = 'IMT-VINA Lot CN-16, Van Trung Industrial Zone, Nenh Ward, Bac Ninh City, Viet Nam (Postal Code: 26169)';
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(addr);
+    const lang = localStorage.getItem(LANG_KEY) || 'kr';
+    showToast(lang === 'en'
+      ? 'Official Google-verified address (Code 26169) copied.'
+      : (lang === 'vn' ? 'Đã sao chép địa chỉ nhà máy Bắc Ninh (Code 26169).' : '구글 공식 주소 + 우편번호(26169)가 복사되었습니다.'));
   };
 
   window.submitLuxRFQ = function (ev) {
     ev.preventDefault();
     const lang = localStorage.getItem(LANG_KEY) || 'kr';
     const comp = (document.getElementById('rfq-comp').value || '').trim();
-    const mail = (document.getElementById('rfq-mail').value || '').trim();
+    const mail = (document.getElementById('rfq-mail').value || '').trim().toLowerCase();
     const trkSel = document.getElementById('rfq-trk');
     const trkTxt = trkSel.options[trkSel.selectedIndex].text;
     const moq = document.getElementById('rfq-moq').value;
@@ -126,6 +165,7 @@
     const note = (document.getElementById('rfq-note').value || '').trim();
     const nda = document.getElementById('rfq-nda').checked;
     const box = document.getElementById('rfq-out');
+    const isFree = FREE_DOMAINS.some(d => mail.endsWith('@' + d));
 
     if (!comp || !mail) {
       box.className = 'rfq-result warn';
@@ -136,19 +176,19 @@
       return;
     }
 
-    if (moq === 'under') {
+    if (moq === 'under' || isFree) {
       box.className = 'rfq-result warn';
       box.style.display = 'block';
       box.innerHTML = lang === 'en'
-        ? '<strong>[Auto-Filter Notice]</strong> Orders under 500 pcs are routed to standard retail distributors so our Makino/DFM engineers can guarantee 48h turnaround for mass OEM & corporate programs.'
+        ? '<strong>[Auto-Filter Notice]</strong> Orders under 500 pcs or personal webmail accounts are held from direct engineering escalation. Please submit with a corporate domain and production MOQ (100+ sets for park gifts).'
         : (lang === 'vn'
-          ? '<strong>[Thông báo Sàng lọc MOQ]</strong> Đơn hàng dưới 500 sản phẩm thuộc nhóm bán lẻ tiêu chuẩn. Cổng DFM 48h ưu tiên dự án OEM/chuyển khuôn và quà tặng KCN từ 100–5.000 bộ.'
-          : '<strong>[소량 MOQ 자동 필터 안내]</strong> 500개 미만 일반 소량 구매는 엔지니어 48시간 DFM 회신 품질 유지를 위해 표준 유통 안내로 자동 분류됩니다 (공단 특판은 100세트부터 가능).');
+          ? '<strong>[Thông báo Sàng lọc Tự động]</strong> Đơn dưới 500 sp hoặc email cá nhân không chuyển thẳng kỹ sư khuôn mẫu. Vui lòng dùng email công ty và đạt MOQ.'
+          : '<strong>[사전 자동 필터 안내]</strong> 500개 미만 일반 소량 또는 개인 웹메일(Gmail/Naver 등) 문의는 엔지니어 48시간 DFM 회신 보장을 위해 자동 분류됩니다. 법인 공식 이메일과 양산 물량(공단 특판 100세트+)으로 접수해 주세요.');
       return;
     }
 
     const brief = [
-      '=== IMT-VINA PRE-QUALIFIED B2B RFQ BRIEF ===',
+      '=== IMT-VINA PRE-QUALIFIED B2B RFQ BRIEF (imt-vina.com) ===',
       'Company    : ' + comp,
       'Email      : ' + mail,
       'Track      : ' + trkTxt,
@@ -156,16 +196,17 @@
       'Resin / CAD: ' + (spec || 'To be shared after Mutual NDA'),
       '24h NDA    : ' + (nda ? 'REQUESTED PRIOR TO 3D STEP UPLOAD' : 'Standard'),
       'Notes      : ' + (note || '60-min live/on-site audit & 48h DFM requested'),
+      'Plant Addr : IMT-VINA Lot CN-16, Van Trung IZ, Nenh Ward, Bac Ninh City, Viet Nam (26169)',
       'Desk       : rfq@imt-vina.com'
     ].join('\n');
 
     box.className = 'rfq-result ok';
     box.style.display = 'block';
     const head = lang === 'en'
-      ? '<strong>[Qualification Passed · 24h NDA &amp; 48h DFM Queued]</strong> Send this auto-generated brief to <code>rfq@imt-vina.com</code>:'
+      ? '<strong>[Qualification Passed · 24h NDA &amp; 48h DFM Queued]</strong> Official desk (<code>rfq@imt-vina.com</code>) receives this brief:'
       : (lang === 'vn'
-        ? '<strong>[Đạt Điều Kiện B2B · Kích Hoạt NDA 24h &amp; DFM 48h]</strong> Bản tóm tắt kỹ thuật đã sẵn sàng gửi tới <code>rfq@imt-vina.com</code>:'
-        : '<strong>[B2B 적격 판정 완료 · 24h 상호 NDA &amp; 48h DFM 브리프 생성]</strong> 도메인 공식 메일(<code>rfq@imt-vina.com</code>) 연동 즉시 아래 브리프가 기술팀으로 직결됩니다:');
+        ? '<strong>[Đạt Điều Kiện B2B · Kích Hoạt NDA 24h &amp; DFM 48h]</strong> Hồ sơ kỹ thuật gửi tới <code>rfq@imt-vina.com</code>:'
+        : '<strong>[B2B 적격 판정 완료 · 24h 상호 NDA &amp; 48h DFM 브리프 생성]</strong> 공식 메일(<code>rfq@imt-vina.com</code>) 연동 즉시 아래 브리프가 기술팀으로 직결됩니다:');
     box.innerHTML = head + '<div class="rfq-pre">' + brief.replace(/</g, '&lt;') + '</div>';
   };
 

@@ -18,8 +18,8 @@
 html { scroll-behavior: smooth; overflow-x: hidden; }
 body {
     font-family: 'Plus Jakarta Sans', 'Be Vietnam Pro', 'Pretendard Variable', 'Pretendard', -apple-system, sans-serif;
-    font-size: 15.5px;
-    line-height: 1.72;
+    font-size: 17.5px;
+    line-height: 1.75;
     color: var(--ed-ink);
     background: var(--ed-linen);
     overflow-x: hidden !important;
@@ -30,6 +30,9 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
 }
 .mono-spec { font-family: 'JetBrains Mono', monospace !important; }
 
+body.font-xl main, body.font-xl footer, body.font-xl .imtv-modal-box { zoom: 1.12; }
+.ed-xl-btn { border: 1px solid var(--ed-rule); background: var(--ed-paper); color: var(--ed-ink); font-size: 13.5px; font-weight: 700; padding: 7px 11px; cursor: pointer; white-space: nowrap; }
+.ed-xl-btn.active { background: var(--ed-copper); border-color: var(--ed-copper); color: #FFFFFF; }
 /* 1. Magazine Masthead Header (90-degree sharp hairlines) */
 .ed-header {
     position: sticky;
@@ -75,8 +78,8 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
 }
 .ed-nav-links a {
     color: var(--ed-ink);
-    font-size: 14.5px;
-    font-weight: 600;
+    font-size: 16px;
+    font-weight: 700;
     text-decoration: none;
     white-space: nowrap;
     transition: color 0.2s;
@@ -97,9 +100,9 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
     border: 0;
     background: transparent;
     color: var(--ed-muted);
-    font-size: 12px;
+    font-size: 13.5px;
     font-weight: 700;
-    padding: 6px 10px;
+    padding: 7px 11px;
     cursor: pointer;
 }
 .lang-switch-btn.active {
@@ -114,8 +117,8 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
     background: var(--ed-obsidian);
     color: #FFFFFF !important;
     border: 1px solid var(--ed-obsidian);
-    padding: 12px 24px;
-    font-size: 14px;
+    padding: 14px 28px;
+    font-size: 16.5px;
     font-weight: 600;
     border-radius: 0;
     text-decoration: none;
@@ -134,8 +137,8 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
     background: var(--ed-copper);
     color: #FFFFFF !important;
     border: 1px solid var(--ed-copper);
-    padding: 12px 24px;
-    font-size: 14px;
+    padding: 14px 28px;
+    font-size: 16.5px;
     font-weight: 600;
     border-radius: 0;
     text-decoration: none;
@@ -154,8 +157,8 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
     background: var(--ed-white);
     color: var(--ed-ink) !important;
     border: 1px solid var(--ed-ink);
-    padding: 12px 22px;
-    font-size: 14px;
+    padding: 14px 26px;
+    font-size: 16.5px;
     font-weight: 600;
     border-radius: 0;
     text-decoration: none;
@@ -208,15 +211,15 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
 .ed-kicker {
     display: block;
     font-family: 'JetBrains Mono', monospace;
-    font-size: 11.5px;
+    font-size: 13.8px;
     font-weight: 700;
-    letter-spacing: 0.2em;
+    letter-spacing: 0.14em;
     text-transform: uppercase;
     color: var(--ed-copper);
     margin-bottom: 14px;
 }
 .ed-hero-h1 {
-    font-size: clamp(30px, 3.35vw, 46px);
+    font-size: clamp(33px, 3.4vw, 48px);
     font-weight: 700;
     line-height: 1.2;
     letter-spacing: -0.025em;
@@ -268,9 +271,9 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
     background: rgba(17, 18, 20, 0.78);
     backdrop-filter: blur(6px);
     color: rgba(255, 255, 255, 0.85);
-    font-size: 12px;
-    font-weight: 600;
-    padding: 7px 13px;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 9px 15px;
     cursor: pointer;
     transition: all 0.2s;
 }
@@ -289,7 +292,7 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
     justify-content: space-between;
 }
 .ed-spec-monograph h3 {
-    font-size: 22px;
+    font-size: 24px;
     font-weight: 700;
     line-height: 1.34;
     margin-bottom: 14px;
@@ -305,13 +308,13 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
 .ed-mono-grid strong {
     display: block;
     font-family: 'JetBrains Mono', monospace;
-    font-size: 22px;
+    font-size: 25px;
     font-weight: 800;
     color: var(--ed-ink);
     line-height: 1.15;
 }
 .ed-mono-grid span {
-    font-size: 12.5px;
+    font-size: 16.5px;
     color: var(--ed-muted);
 }
 
@@ -326,9 +329,9 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
 .ed-marquee-cap {
     text-align: center;
     font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
+    font-size: 13.5px;
     font-weight: 700;
-    letter-spacing: 0.16em;
+    letter-spacing: 0.12em;
     color: var(--ed-muted);
     text-transform: uppercase;
     margin-bottom: 16px;
@@ -363,7 +366,7 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
 /* 4. Asymmetric Bento Product Lookbook (#bento — ZERO uniform 3x2 grid!) */
 .ed-sec { padding: 104px 0; }
 .ed-h2 {
-    font-size: clamp(24px, 2.35vw, 34px);
+    font-size: clamp(28px, 2.65vw, 38px);
     font-weight: 700;
     line-height: 1.26;
     letter-spacing: -0.02em;
@@ -416,21 +419,21 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
 .ed-bento-tag {
     display: block;
     font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
+    font-size: 13px;
     font-weight: 700;
-    letter-spacing: 0.14em;
+    letter-spacing: 0.11em;
     color: var(--ed-copper);
     text-transform: uppercase;
     margin-bottom: 7px;
 }
 .ed-bento-body h4 {
-    font-size: 19px;
+    font-size: 21.5px;
     font-weight: 700;
     line-height: 1.36;
     margin-bottom: 8px;
 }
 .ed-bento-body p {
-    font-size: 14.5px;
+    font-size: 16.5px;
     color: var(--ed-muted);
     margin: 0;
     line-height: 1.66;
@@ -479,14 +482,14 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
 }
 .ed-eng-text { flex: 1; }
 .ed-eng-text h3 {
-    font-size: 20px;
+    font-size: 22px;
     font-weight: 700;
     color: inherit !important;
     margin-bottom: 5px;
 }
 .ed-eng-text p {
-    font-size: 14px;
-    color: rgba(255, 255, 255, 0.62);
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.72);
     margin: 0;
 }
 .ed-eng-row.active .ed-eng-text p {
@@ -513,14 +516,14 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
     margin-bottom: 18px;
 }
 .ed-eng-pane h4 {
-    font-size: 20px;
+    font-size: 23px;
     font-weight: 700;
     color: #FFFFFF;
     margin-bottom: 8px;
 }
 .ed-eng-pane p {
-    font-size: 14.5px;
-    color: rgba(255, 255, 255, 0.74);
+    font-size: 16.5px;
+    color: rgba(255, 255, 255, 0.80);
     margin-bottom: 16px;
 }
 
@@ -569,7 +572,7 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
 }
 .ed-spec-trig small { display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--ed-copper); font-weight: 700; }
 .ed-spec-trig:hover small { color: #FB923C; }
-.ed-spec-trig strong { font-size: 13.8px; font-weight: 700; }
+.ed-spec-trig strong { font-size: 16px; font-weight: 700; }
 
 .ed-doc-table {
     border-top: 2px solid var(--ed-ink);
@@ -594,9 +597,9 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
 .ed-doc-row:hover { background: var(--ed-paper); }
 .ed-doc-num { font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 700; color: var(--ed-copper); width: 64px; flex-shrink: 0; }
 .ed-doc-body { flex: 1; min-width: 0; }
-.ed-doc-body strong { display: block; font-size: 15.5px; color: var(--ed-ink); }
-.ed-doc-body span { display: block; font-size: 13.2px; color: var(--ed-muted); }
-.ed-doc-btn { font-size: 12.8px; font-weight: 700; color: var(--ed-ink); white-space: nowrap; }
+.ed-doc-body strong { display: block; font-size: 17.5px; color: var(--ed-ink); }
+.ed-doc-body span { display: block; font-size: 15.5px; color: var(--ed-muted); }
+.ed-doc-btn { font-size: 15px; font-weight: 700; color: var(--ed-ink); white-space: nowrap; }
 
 .ed-rfq-grid {
     background: var(--ed-white);
@@ -619,11 +622,11 @@ html:lang(ko) body, html:lang(ko) h1, html:lang(ko) h2, html:lang(ko) h3, html:l
 .ed-map-frame iframe { width: 100%; height: 100%; border: 0; display: block; }
 .ed-form-col { padding: 46px 46px; background: var(--ed-white); }
 .ed-input {
-    height: 50px;
+    height: 54px;
     border-radius: 0 !important;
     border: 1px solid var(--ed-rule) !important;
     background: var(--ed-paper) !important;
-    font-size: 14.8px !important;
+    font-size: 16.5px !important;
     padding: 10px 15px !important;
     box-shadow: none !important;
 }
@@ -686,13 +689,13 @@ textarea.ed-input { height: auto !important; padding-top: 13px !important; }
 }
 .imtv-tab-btn {
     border: 1px solid transparent; background: transparent; color: #475569;
-    font-size: 13.5px; font-weight: 600; padding: 8px 14px; border-radius: 4px; cursor: pointer;
+    font-size: 15px; font-weight: 700; padding: 9px 16px; border-radius: 4px; cursor: pointer;
 }
 .imtv-tab-btn.active { background: #0F172A; color: #FFFFFF; }
-.imtv-modal-body { padding: 26px; overflow-y: auto; color: #0F172A; font-size: 14.5px; }
-.imtv-modal-body h3 { font-size: 17.5px; font-weight: 700; margin: 18px 0 12px; color: #0F172A; }
+.imtv-modal-body { padding: 28px; overflow-y: auto; color: #0F172A; font-size: 16.5px; line-height: 1.7; }
+.imtv-modal-body h3 { font-size: 20px; font-weight: 800; margin: 18px 0 12px; color: #0F172A; }
 .imtv-modal-body h3:first-child { margin-top: 0; }
-.imtv-modal-body table { width: 100%; border-collapse: collapse; margin-bottom: 18px; font-size: 13.8px; }
+.imtv-modal-body table { width: 100%; border-collapse: collapse; margin-bottom: 18px; font-size: 15.8px; }
 .imtv-modal-body th { background: #F1F5F9; color: #0F172A; font-weight: 700; padding: 10px 14px; border: 1px solid #CBD5E1; text-align: left; }
 .imtv-modal-body td { padding: 10px 14px; border: 1px solid #E2E8F0; vertical-align: top; }
 .imtv-toast {

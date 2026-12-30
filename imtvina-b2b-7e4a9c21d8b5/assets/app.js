@@ -176,6 +176,11 @@
       </div>`;
   };
 
+  window.copyOfficialAddress = function () {
+    const addr = 'IMT-VINA Lot CN-16, Van Trung Industrial Zone, Nenh Ward, Bac Ninh City, Viet Nam (Postal Code: 26169)';
+    navigator.clipboard?.writeText(addr).then(() => alert('박닌 본공장 공식 영문주소 + 우편번호(26169)가 복사되었습니다!'));
+  };
+
   window.copyBrief = function () {
     const el = document.getElementById('generated-brief');
     if (!el) return;
