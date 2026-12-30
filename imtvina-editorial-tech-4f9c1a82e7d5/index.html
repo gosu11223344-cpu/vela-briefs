@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <title>IMT-VINA (imt-vina.com) — Editorial Engineering Monograph &amp; Asymmetric Bento Flagship</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/editorial-tech.css" rel="stylesheet">
+</head>
+<body>
+    <!-- 1. MAGAZINE MASTHEAD HEADER -->
+    <header class="ed-header">
+        <div class="ed-nav-inner">
+            <a href="#top" class="ed-brand-wrap" aria-label="IMT-VINA Home">
+                <svg viewBox="0 0 242 50" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IMT-VINA" style="height:39px;width:auto;display:block;">
+  <polygon points="7.5,6 19.5,6 18.0,14.2 6.0,14.2" fill="#9A3412"/>
+  <polygon points="5.2,18.2 17.2,18.2 13.6,39 1.6,39" fill="#111214"/>
+  <polygon points="25.5,6 38.2,6 41.8,14.2 24.0,14.2" fill="#9A3412"/>
+  <polygon points="23.2,18.2 43.4,18.2 53.5,6 67.2,6 61.5,39 50.4,39 53.2,22.5 44.6,39 37.8,39 34.4,22.8 31.6,39 19.6,39" fill="#111214"/>
+  <polygon points="72.5,6 104.5,6 103.0,14.2 71.0,14.2" fill="#111214"/>
+  <polygon points="82.2,18.2 94.2,18.2 90.6,39 78.6,39" fill="#111214"/>
+  <text x="106" y="38.5" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="25.5" font-weight="800" font-style="italic" fill="#111214" letter-spacing="-0.4">-VINA</text>
+  <text x="3" y="48.2" font-family="'JetBrains Mono',monospace" font-size="6.9" font-weight="700" fill="#57534E" letter-spacing="0.95">INNOVATIVE MANUFACTURING TECH</text>
+</svg>
+                <span class="ed-issue-tag">BAC NINH MONOGRAPH · EST. 2016</span>
+            </a>
+
+            <ul class="ed-nav-links" id="site-nav-menu">
+                <li><a href="#bento" onclick="closeSiteMenu()"><span data-en="Lookbook" data-kr="양산룩북" data-vn="Danh mục">양산룩북</span></a></li>
+                <li><a href="#engineering" onclick="closeSiteMenu()"><span data-en="4 Core Lines" data-kr="4대공정·설비" data-vn="4 Dây chuyền">4대공정·설비</span></a></li>
+                <li><a href="#specs" onclick="closeSiteMenu()"><span data-en="Archive &amp; ISO" data-kr="기술아카이브·인증" data-vn="Hồ sơ &amp; ISO">기술아카이브·인증</span></a></li>
+                <li><a href="#rfq" onclick="closeSiteMenu()"><span data-en="Project RFQ" data-kr="프로젝트·오시는길" data-vn="Gửi RFQ &amp; Bản đồ">프로젝트·오시는길</span></a></li>
+            </ul>
+
+            <div class="ed-nav-actions">
+                <div class="lang-switch-bar">
+                    <button type="button" class="lang-switch-btn" data-set-lang="en" onclick="applyLang('en')">EN</button>
+                    <button type="button" class="lang-switch-btn active" data-set-lang="kr" onclick="applyLang('kr')">KR</button>
+                    <button type="button" class="lang-switch-btn" data-set-lang="vn" onclick="applyLang('vn')">VN</button>
+                </div>
+                <a href="#rfq" class="btn-ed-copper" style="padding:10px 18px;font-size:13.5px;"><span data-en="Project Inquiry" data-kr="프로젝트 의뢰" data-vn="Liên hệ RFQ">프로젝트 의뢰</span></a>
+                <button type="button" class="ed-burger" onclick="toggleSiteMenu()" aria-label="Menu"><i class="fa fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- 2. EDITORIAL SPREAD HERO (ATELIER V 4안 '/editorial' 94점 Winner Layout) -->
+        <section class="ed-hero">
+            <div class="container">
+                <div class="row g-4 align-items-end">
+                    <div class="col-lg-7">
+                        <span class="ed-kicker">PRECISION MOLDING · IN-HOUSE TOOLING · 543㎡ CLEANROOM · <span class="text-nowrap">IMT-VINA.COM</span></span>
+                        <h1 class="ed-hero-h1"><span data-en="Engineered Like an Artbook. Executed at 7,000,000 Parts a Month." data-kr="한 권의 엔지니어링 도감처럼 정교한 베트남 박닌 일괄 제조 캠퍼스" data-vn="Chuẩn Xác Từng Vi Mạch — Vận Hành Khép Kín 7.000.000 Sản Phẩm/Tháng">한 권의 엔지니어링 도감처럼 정교한 베트남 박닌 일괄 제조 캠퍼스</span></h1>
+                    </div>
+                    <div class="col-lg-5 ps-lg-4">
+                        <p class="mb-4" style="color:var(--ed-muted);font-size:15.2px;">
+                            <span data-en="Sharp tolerances (-0.073mm), 53 zero-oil all-electric presses, 12 new molds/month in-house, and 543㎡ cleanroom micro-coil &amp; RO/DI ultrasonic lines in Van Trung IZ, Bac Ninh." data-kr="불필요한 외주 과정을 덜어내고, 15,600㎡ 박닌 자가 캠퍼스에 전동사출 53대·자체 금형실(월 12벌)·543㎡ 클린룸·자동 UV 도장을 직결해 글로벌 13대 고객사의 납기와 공차를 완성합니다." data-vn="Tích hợp 53 máy ép điện, xưởng khuôn 12 bộ/tháng, phòng sạch 543㎡ và sơn phủ UV tại khuôn viên 15.600㎡ Bắc Ninh phục vụ 13 đối tác lớn.">불필요한 외주 과정을 덜어내고, 15,600㎡ 박닌 자가 캠퍼스에 전동사출 53대·자체 금형실(월 12벌)·543㎡ 클린룸·자동 UV 도장을 직결해 글로벌 13대 고객사의 납기와 공차를 완성합니다.</span>
+                        </p>
+                        <div class="d-flex flex-wrap gap-2">
+                            <a href="#rfq" class="btn-ed-black"><span data-en="48h DFM · Project RFQ" data-kr="48시간 DFM · 견적 의뢰" data-vn="Gửi Bản Vẽ RFQ 48h">48시간 DFM · 견적 의뢰</span></a>
+                            <button type="button" class="btn-ed-hairline" onclick="openSpecModal('capa')"><span data-en="53-Press Spec Table" data-kr="53대 톤수·제원표 열기" data-vn="Bảng Thông Số 53 Máy">53대 톤수·제원표 열기</span></button>
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="ed-hero-rule">
+
+                <!-- 8:4 Panoramic Scene Frame + Monograph Specification Card -->
+                <div class="row g-4 align-items-stretch">
+                    <div class="col-lg-8">
+                        <div class="ed-hero-stage">
+                            <div class="ed-hero-slide active" data-hero-slide="0">
+                                <img src="img/injection-line-53.jpg" alt="53 All-Electric Injection Presses">
+                            </div>
+                            <div class="ed-hero-slide" data-hero-slide="1">
+                                <img src="img/auto-lgp-bsd.jpg" alt="Automotive 0.28t LGP and BSD Optics">
+                            </div>
+                            <div class="ed-hero-slide" data-hero-slide="2">
+                                <img src="img/mold-shop-wide.jpg" alt="In-House CNC EDM Tool Room">
+                            </div>
+                            <div class="ed-hero-slide" data-hero-slide="3">
+                                <img src="img/cleanroom.jpg" alt="543m2 Cleanroom">
+                            </div>
+                            <div class="ed-stage-switcher">
+                                <button type="button" class="ed-stage-pill active" data-hero-btn="0" onclick="switchHeroScene(0)">01 · <span data-en="53 Electric Floor" data-kr="전동사출 53대" data-vn="53 Máy ép điện">전동사출 53대</span></button>
+                                <button type="button" class="ed-stage-pill" data-hero-btn="1" onclick="switchHeroScene(1)">02 · <span data-en="0.28t LGP &amp; BSD" data-kr="0.28t 도광판·BSD" data-vn="Quang học 0.28t">0.28t 도광판·BSD</span></button>
+                                <button type="button" class="ed-stage-pill" data-hero-btn="2" onclick="switchHeroScene(2)">03 · <span data-en="12-Mold Tooling" data-kr="월 12벌 금형실" data-vn="Xưởng khuôn CNC">월 12벌 금형실</span></button>
+                                <button type="button" class="ed-stage-pill" data-hero-btn="3" onclick="switchHeroScene(3)">04 · <span data-en="543㎡ Cleanroom" data-kr="543㎡ 클린룸" data-vn="Phòng sạch 543㎡">543㎡ 클린룸</span></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <div class="ed-spec-monograph">
+                            <div>
+                                <span class="ed-kicker">PLANT SPECIFICATION · CODE 26169</span>
+                                <h3><span data-en="Samsung &amp; LG Approved Precision Vendor Since 2016" data-kr="2016년 설립 · 삼성/LG 2차 벤더 승인 박닌 본공장" data-vn="Vendor Cấp 2 Samsung &amp; LG Từ Năm 2016">2016년 설립 · 삼성/LG 2차 벤더 승인 박닌 본공장</span></h3>
+                                <p style="color:var(--ed-muted);font-size:14.5px;margin:0;">
+                                    <span data-en="Lot CN-16, Van Trung IZ, Bac Ninh City — 45 minutes from Noi Bai International Airport and 2 hours from Hai Phong deep-sea port." data-kr="박닌 번쭝 산업단지 Lot CN-16(노이바이 공항 45분·하이퐁항 2시간). 2025년 11월 중·대형 전동사출기 10대 추가 증설 완료." data-vn="Lô CN-16 KCN Vân Trung, TP. Bắc Ninh. Đã mở rộng thêm 10 máy ép 250T–300T vào tháng 11/2025.">박닌 번쭝 산업단지 Lot CN-16(노이바이 공항 45분·하이퐁항 2시간). 2025년 11월 중·대형 전동사출기 10대 추가 증설 완료.</span>
+                                </p>
+                            </div>
+
+                            <div>
+                                <div class="ed-mono-grid">
+                                    <div><strong>$8.65M</strong><span><span data-en="Paid-in Capital" data-kr="납입자본금 (USD)" data-vn="Vốn điều lệ">납입자본금 (USD)</span></span></div>
+                                    <div><strong>250</strong><span><span data-en="Full-Time Staff" data-kr="상주 전문 인력" data-vn="Nhân sự">상주 전문 인력</span></span></div>
+                                    <div><strong>7,000K</strong><span><span data-en="Monthly PCS CAPA" data-kr="월간 사출 CAPA" data-vn="Công suất/tháng">월간 사출 CAPA</span></span></div>
+                                    <div><strong>12 / Mo</strong><span><span data-en="New Molds (16–28d)" data-kr="사내 금형 신작" data-vn="Khuôn mới/tháng">사내 금형 신작</span></span></div>
+                                </div>
+                                <button type="button" class="btn-ed-hairline w-100 mt-4" onclick="openSpecModal('corp')">
+                                    <span data-en="Read 2016–2026 Corporate Monograph ↗" data-kr="법인 상세 제원 · 10년 양산 연혁 열기 ↗" data-vn="Xem Hồ Sơ Pháp Nhân &amp; Lịch Sử ↗">법인 상세 제원 · 10년 양산 연혁 열기 ↗</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. FRAMED HAIRLINE 13-CUSTOMER TICKER -->
+        <section class="ed-marquee" aria-label="13 Production Partners">
+            <div class="ed-marquee-cap">
+                <span data-en="PRODUCTION ARCHIVE · 13 VERIFIED TIER-1 / TIER-2 CUSTOMERS IN ELECTRONICS, AUTOMOTIVE &amp; OPTICS" data-kr="PRODUCTION ARCHIVE · 삼성전기 · 인탑스 · 이랜텍 · 알머스 · 엠씨넥스 · 해성옵틱스 등 13대 양산 고객사" data-vn="ĐỐI TÁC SẢN XUẤT · 13 KHÁCH HÀNG LỚN NGÀNH ĐIỆN TỬ, Ô TÔ &amp; MODULE QUANG HỌC">PRODUCTION ARCHIVE · 삼성전기 · 인탑스 · 이랜텍 · 알머스 · 엠씨넥스 · 해성옵틱스 등 13대 양산 고객사</span>
+            </div>
+            <div class="ed-marquee-track">
+                <div class="ed-logo-cell" title="Samsung Electro-Mechanics"><img src="img/customers/cust-semco.png" alt="Samsung Electro-Mechanics"></div><div class="ed-logo-cell" title="INTOPS"><img src="img/customers/cust-intops.png" alt="INTOPS"></div><div class="ed-logo-cell" title="Elentec"><img src="img/customers/cust-elentec.png" alt="Elentec"></div><div class="ed-logo-cell" title="ALMUS"><img src="img/customers/cust-almus.png" alt="ALMUS"></div><div class="ed-logo-cell" title="S-Connect"><img src="img/customers/cust-sconnect.png" alt="S-Connect"></div><div class="ed-logo-cell" title="JS Automotive Inc."><img src="img/customers/cust-jsauto.png" alt="JS Automotive Inc."></div><div class="ed-logo-cell" title="MCNEX"><img src="img/customers/cust-mcnex.png" alt="MCNEX"></div><div class="ed-logo-cell" title="Haesung Optics"><img src="img/customers/cust-haesung.png" alt="Haesung Optics"></div><div class="ed-logo-cell" title="Jaeyoung Solutec"><img src="img/customers/cust-jaeyoung.png" alt="Jaeyoung Solutec"></div><div class="ed-logo-cell" title="Hae Hwa"><img src="img/customers/cust-haehwa.png" alt="Hae Hwa"></div><div class="ed-logo-cell" title="SUNGWOO"><img src="img/customers/cust-sungwoo.png" alt="SUNGWOO"></div><div class="ed-logo-cell" title="OPTRONTEC"><img src="img/customers/cust-optrontec.png" alt="OPTRONTEC"></div><div class="ed-logo-cell" title="CAMMSYS"><img src="img/customers/cust-cammsys.png" alt="CAMMSYS"></div><div class="ed-logo-cell" title="Samsung Electro-Mechanics"><img src="img/customers/cust-semco.png" alt="Samsung Electro-Mechanics"></div><div class="ed-logo-cell" title="INTOPS"><img src="img/customers/cust-intops.png" alt="INTOPS"></div><div class="ed-logo-cell" title="Elentec"><img src="img/customers/cust-elentec.png" alt="Elentec"></div><div class="ed-logo-cell" title="ALMUS"><img src="img/customers/cust-almus.png" alt="ALMUS"></div><div class="ed-logo-cell" title="S-Connect"><img src="img/customers/cust-sconnect.png" alt="S-Connect"></div><div class="ed-logo-cell" title="JS Automotive Inc."><img src="img/customers/cust-jsauto.png" alt="JS Automotive Inc."></div><div class="ed-logo-cell" title="MCNEX"><img src="img/customers/cust-mcnex.png" alt="MCNEX"></div><div class="ed-logo-cell" title="Haesung Optics"><img src="img/customers/cust-haesung.png" alt="Haesung Optics"></div><div class="ed-logo-cell" title="Jaeyoung Solutec"><img src="img/customers/cust-jaeyoung.png" alt="Jaeyoung Solutec"></div><div class="ed-logo-cell" title="Hae Hwa"><img src="img/customers/cust-haehwa.png" alt="Hae Hwa"></div><div class="ed-logo-cell" title="SUNGWOO"><img src="img/customers/cust-sungwoo.png" alt="SUNGWOO"></div><div class="ed-logo-cell" title="OPTRONTEC"><img src="img/customers/cust-optrontec.png" alt="OPTRONTEC"></div><div class="ed-logo-cell" title="CAMMSYS"><img src="img/customers/cust-cammsys.png" alt="CAMMSYS"></div>
+            </div>
+        </section>
+
+        <!-- 4. ASYMMETRIC BENTO PRODUCT LOOKBOOK (#bento) -->
+        <section class="ed-sec" id="bento">
+            <div class="container">
+                <div class="row align-items-end mb-5">
+                    <div class="col-lg-7">
+                        <span class="ed-kicker">ISSUE 01 · ASYMMETRIC PRODUCTION LOOKBOOK</span>
+                        <h2 class="ed-h2 mb-0"><span data-en="Six Precision Disciplines Under One Roof" data-kr="비대칭 벤토 도감으로 보는 6대 핵심 양산 제품군" data-vn="6 Lĩnh Vực Chế Tạo Chính Xác Tại Khuôn Viên Bắc Ninh">비대칭 벤토 도감으로 보는 6대 핵심 양산 제품군</span></h2>
+                    </div>
+                    <div class="col-lg-5 ps-lg-4 mt-2 mt-lg-0">
+                        <p class="mb-0" style="color:var(--ed-muted);font-size:14.8px;"><span data-en="Click any studio photograph to inspect full-resolution surface finish, optical clarity, and mold geometry." data-kr="각 스튜디오 화보를 클릭하면 고해상도 원본 표면 마감과 금형·광학 디테일을 확대해 확인하실 수 있습니다." data-vn="Nhấp vào từng ảnh studio để phóng to độ hoàn thiện bề mặt và chi tiết quang học.">각 스튜디오 화보를 클릭하면 고해상도 원본 표면 마감과 금형·광학 디테일을 확대해 확인하실 수 있습니다.</span></p>
+                    </div>
+                </div>
+
+                <!-- Bento Row 1: Asymmetric 7 : 5 -->
+                <div class="row g-4 mb-4">
+                    <div class="col-lg-7">
+                        <article class="ed-bento-card">
+                            <a class="ed-bento-media ratio-wide" href="img/auto-lgp-bsd.jpg" data-lightbox="ed-bento" data-title="0.28t Automotive LGP & BSD Gen 1.5–3">
+                                <span class="ed-bento-idx">BENTO 01 // AUTOMOTIVE OPTICS</span>
+                                <img src="img/auto-lgp-bsd.jpg" alt="0.28t LGP and BSD Indicators">
+                            </a>
+                            <div class="ed-bento-body">
+                                <span class="ed-bento-tag"><span data-en="18 COMPRESSION PRESSES · TOPCON BM-7AC VERIFIED" data-kr="초박형 전용 18대 · TOPCON BM-7AC 휘도 검증" data-vn="18 MÁY ÉP NÉN · ĐO ĐỘ CHÓI TOPCON BM-7AC">초박형 전용 18대 · TOPCON BM-7AC 휘도 검증</span></span>
+                                <h4><span data-en="0.28t Ultra-Thin Automotive LGP, BSD Gen 1.5–3 &amp; EV Clusters" data-kr="자동차 0.28t 초박형 도광판(LGP) · 후측방 경고등(BSD) · EV 계기판" data-vn="Tấm Dẫn Sáng Ô Tô LGP 0.28t, Đèn Cảnh Báo BSD &amp; Đồng Hồ EV">자동차 0.28t 초박형 도광판(LGP) · 후측방 경고등(BSD) · EV 계기판</span></h4>
+                                <p><span data-en="Proven across Apple LGP, Volkswagen EV clusters, and Hyundai/Kia interior optics with inline Laser Auto-Marking." data-kr="애플 도광판·폭스바겐 전기차 계기판·현대/기아 차량용 도광판 및 BSD 1.5~3세대 양산 이력과 사내 레이저 Auto 마킹을 결합했습니다." data-vn="Cung ứng LGP cho Hyundai/Kia, cụm đồng hồ xe điện VW và đèn cảnh báo điểm mù BSD thế hệ 1.5–3.">애플 도광판·폭스바겐 전기차 계기판·현대/기아 차량용 도광판 및 BSD 1.5~3세대 양산 이력과 사내 레이저 Auto 마킹을 결합했습니다.</span></p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-lg-5">
+                        <article class="ed-bento-card">
+                            <a class="ed-bento-media ratio-wide" href="img/smart-fold-ecig.jpg" data-lightbox="ed-bento" data-title="Smartphone Slim/2-Color & E-Cigarette Housings">
+                                <span class="ed-bento-idx">BENTO 02 // MOBILE &amp; E-CIG</span>
+                                <img src="img/smart-fold-ecig.jpg" alt="Smartphone Slim and E-Cigarette Parts">
+                            </a>
+                            <div class="ed-bento-body">
+                                <span class="ed-bento-tag"><span data-en="SAMSUNG/LG 2ND-TIER · DOUBLE INJECTION" data-kr="삼성/LG 2차 벤더 · 고속 이색사출" data-vn="VENDOR CẤP 2 SAMSUNG/LG · ÉP 2 MÀU">삼성/LG 2차 벤더 · 고속 이색사출</span></span>
+                                <h4><span data-en="Smartphone Slim Frames, 2-Color Overmolds &amp; E-Cigarette Shells" data-kr="스마트폰 슬림·이색 사출 부품 및 전자담배 정밀 외장" data-vn="Khung Điện Thoại Siêu Mỏng, Ép 2 Màu &amp; Vỏ Thiết Bị KT&amp;G">스마트폰 슬림·이색 사출 부품 및 전자담배 정밀 외장</span></h4>
+                                <p><span data-en="Supplying INTOPS, Elentec, ALMUS &amp; S-Connect alongside high-cosmetic KT&amp;G e-cigarette housings." data-kr="인탑스·이랜텍·알머스·에스커넥트 1차 벤더 직납 및 KT&amp;G 전자담배 고외관 하우징을 월 700만 개 CAPA로 공급합니다." data-vn="Cung ứng trực tiếp cho INTOPS, Elentec, ALMUS, S-Connect và vỏ thiết bị KT&amp;G.">인탑스·이랜텍·알머스·에스커넥트 1차 벤더 직납 및 KT&amp;G 전자담배 고외관 하우징을 월 700만 개 CAPA로 공급합니다.</span></p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Bento Row 2: 4 : 4 : 4 Studio Trio -->
+                <div class="row g-4 mb-4">
+                    <div class="col-lg-4">
+                        <article class="ed-bento-card">
+                            <a class="ed-bento-media ratio-std" href="img/oem-coils.jpg" data-lightbox="ed-bento" data-title="543m2 Cleanroom Camera Micro-Coils">
+                                <span class="ed-bento-idx">BENTO 03 // 543㎡ CLEANROOM</span>
+                                <img src="img/oem-coils.jpg" alt="Camera Micro-Coils">
+                            </a>
+                            <div class="ed-bento-body">
+                                <span class="ed-bento-tag"><span data-en="MICRO-COILS &amp; DRY CO2 A/S" data-kr="카메라 마이크로 코일 · 건식 CO2" data-vn="CUỘN DÂY CAMERA &amp; MÁY CO2">카메라 마이크로 코일 · 건식 CO2</span></span>
+                                <h4><span data-en="Camera OIS/AF Coils &amp; Dry CO2 Systems" data-kr="카메라 모듈 코일 권선 및 건식 CO2 장비·A/S" data-vn="Cuộn Dây Camera &amp; Thiết Bị Làm Sạch CO2">카메라 모듈 코일 권선 및 건식 CO2 장비·A/S</span></h4>
+                                <p><span data-en="Cleanroom supply to Jaeyoung &amp; Hae Hwa plus dry CO2 cleaning equipment support for SEMCO &amp; module plants." data-kr="재영솔루텍·해화 코일 공급 및 삼성전기·엠씨넥스·해성옵틱스 등 건식 CO2 세정장비 공급·A/S." data-vn="Quấn cuộn dây phòng sạch và bảo trì thiết bị làm sạch khô CO2 cho SEMCO, MCNEX.">재영솔루텍·해화 코일 공급 및 삼성전기·엠씨넥스·해성옵틱스 등 건식 CO2 세정장비 공급·A/S.</span></p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <article class="ed-bento-card">
+                            <a class="ed-bento-media ratio-std" href="img/oem-laptop.jpg" data-lightbox="ed-bento" data-title="Inline Spindle UV Coating & IT Enclosures">
+                                <span class="ed-bento-idx">BENTO 04 // INLINE UV COATING</span>
+                                <img src="img/oem-laptop.jpg" alt="Laptop and Printer Enclosures">
+                            </a>
+                            <div class="ed-bento-body">
+                                <span class="ed-bento-tag"><span data-en="SPINDLE UV &amp; ULTRASONIC" data-kr="사내 자동 UV 도장 · 초음파 커팅" data-vn="SƠN UV NỘI BỘ &amp; CẮT SIÊU ÂM">사내 자동 UV 도장 · 초음파 커팅</span></span>
+                                <h4><span data-en="Scratch-Free Coated IT &amp; Smart Housings" data-kr="외주 반출 없는 인라인 UV 도장 하우징" data-vn="Vỏ Laptop &amp; Thiết Bị Thông Minh Sơn UV">외주 반출 없는 인라인 UV 도장 하우징</span></h4>
+                                <p><span data-en="Press-to-coating conveyor finishes laptop, printer, and appliance shells without external transport damage." data-kr="사출 직후 사내 자동 도장·UV 경화 라인으로 직결해 이동 스크래치 없는 외장 품질을 보장합니다." data-vn="Sơn UV tự động khép kín ngay sau ép nhựa loại bỏ trầy xước vận chuyển.">사출 직후 사내 자동 도장·UV 경화 라인으로 직결해 이동 스크래치 없는 외장 품질을 보장합니다.</span></p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <article class="ed-bento-card">
+                            <a class="ed-bento-media ratio-std" href="img/parts-2color-molds.jpg" data-lightbox="ed-bento" data-title="12 Molds/Mo In-House CNC Tooling">
+                                <span class="ed-bento-idx">BENTO 05 // 12 MOLDS/MO</span>
+                                <img src="img/parts-2color-molds.jpg" alt="Precision Steel Mold Core and Parts">
+                            </a>
+                            <div class="ed-bento-body">
+                                <span class="ed-bento-tag"><span data-en="16D SMALL · 28D MED/LARGE" data-kr="소형 16일 · 중대형 28일 신작" data-vn="KHUÔN MỚI 16–28 NGÀY">소형 16일 · 중대형 28일 신작</span></span>
+                                <h4><span data-en="In-House Mold Shop &amp; 14d China+1 Transfer" data-kr="월 12벌 자체 금형 제작 및 2주 내 금형이전" data-vn="Xưởng Khuôn 12 Bộ/Tháng &amp; Chuyển Khuôn">월 12벌 자체 금형 제작 및 2주 내 금형이전</span></h4>
+                                <p><span data-en="High-speed CNC, EDM &amp; Wire-EDM build 12 new molds/mo and validate transferred overseas tooling in 14 days." data-kr="고속 CNC·방전·와이어커팅 설비로 월 12벌 신작 및 하이퐁항 통관 14일 내 시사출을 완결합니다." data-vn="Hoàn thiện 12 bộ khuôn/tháng và thử khuôn chuyển giao quốc tế trong 14 ngày.">고속 CNC·방전·와이어커팅 설비로 월 12벌 신작 및 하이퐁항 통관 14일 내 시사출을 완결합니다.</span></p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Bento Row 3: 12-Col Horizontal Split Feature Banner (Patented PB & 500+ Park Gifts) -->
+                <article class="ed-bento-card">
+                    <div class="row g-0 align-items-center">
+                        <div class="col-lg-5">
+                            <a class="ed-bento-media" style="height:290px;" href="img/gift-20p.jpg" data-lightbox="ed-bento" data-title="KR-Patented SK Ecozen 8+7 PB & 500+ Park Gifts">
+                                <span class="ed-bento-idx">BENTO 06 // PATENTED PB &amp; PARK GIFTS</span>
+                                <img src="img/gift-20p.jpg" alt="Patented SK Ecozen 20P Gift Set">
+                            </a>
+                        </div>
+                        <div class="col-lg-7">
+                            <div class="p-4 p-lg-5">
+                                <span class="ed-bento-tag"><span data-en="KR PATENTS 10-2878885 &amp; 10-2742718 · QUATEST 1 (5/5)" data-kr="대한민국 등록특허 2건 · 베트남 QUATEST 1 (5/5) 전 항목 적합" data-vn="2 BẰNG SÁNG CHẾ HÀN QUỐC · QUATEST 1 (5/5)">대한민국 등록특허 2건 · 베트남 QUATEST 1 (5/5) 전 항목 적합</span></span>
+                                <h3 class="fw-bold mb-2" style="font-size:23px;"><span data-en="Zero-Tooling SK Ecozen® 8+7 Export PB &amp; 500+ FDI Park Corporate Gifts" data-kr="신규 금형비 0원 SK Ecozen® 8단품·7세트 수출 PB 및 북부 공단 직납 특판" data-vn="8 Mã Đơn · 7 Bộ Quà SK Ecozen® Sẵn Khuôn &amp; Quà Công Đoàn 500+ KCN">신규 금형비 0원 SK Ecozen® 8단품·7세트 수출 PB 및 북부 공단 직납 특판</span></h3>
+                                <p class="mb-4" style="color:var(--ed-muted);font-size:14.8px;"><span data-en="7 SK Ecozen® T110G 1-second auto-lock containers + HJ300RS food-grade BPA-Free PP seasoning jar, ready for global white-label PB or 100–5,000 set Northern industrial park pallet delivery with official VAT." data-kr="SK케미칼 ECOZEN® T110G 1초 오토락 밀폐용기 7종과 식품용 BPA-Free PP 원터치 양념통(HJ300RS)을 금형 투자 없이 즉시 해외 PB 및 북부 공단 임직원 선물(100~5,000세트, 90분 파렛트 직납·정식 VAT)로 공급합니다." data-vn="Sẵn sàng cung ứng PB xuất khẩu không tốn phí khuôn và giao pallet 90 phút cho 100–5.000 bộ quà tặng doanh nghiệp FDI kèm Hóa đơn đỏ VAT.">SK케미칼 ECOZEN® T110G 1초 오토락 밀폐용기 7종과 식품용 BPA-Free PP 원터치 양념통(HJ300RS)을 금형 투자 없이 즉시 해외 PB 및 북부 공단 임직원 선물(100~5,000세트, 90분 파렛트 직납·정식 VAT)로 공급합니다.</span></p>
+                                <button type="button" class="btn-ed-hairline" onclick="openSpecModal('pb')"><span data-en="Open SK Ecozen® TDS &amp; 8+7 Dimension Table ↗" data-kr="SK Ecozen® 물성표 및 8단품·7세트 규격표 열기 ↗" data-vn="Xem TDS SK Ecozen® &amp; Kích Thước 8+7 Mã ↗">SK Ecozen® 물성표 및 8단품·7세트 규격표 열기 ↗</span></button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 5. SELECTIVE OBSIDIAN BLACK INTERACTIVE ROW-TO-PHOTO ENGINEERING INDEX (#engineering) -->
+        <section class="ed-obsidian-band" id="engineering">
+            <div class="container">
+                <div class="row align-items-end mb-5">
+                    <div class="col-lg-7">
+                        <span class="ed-kicker">ISSUE 02 · INTERACTIVE FLOOR ARCHITECTURE</span>
+                        <h2 class="ed-h2 mb-0"><span data-en="Select a Division to Inspect Floor Hardware" data-kr="4대 제조 인프라 인덱스를 클릭해 설비 제원을 확인하세요" data-vn="Chọn Từng Phân Khu Để Xem Hệ Thống Thiết Bị Thực Tế">4대 제조 인프라 인덱스를 클릭해 설비 제원을 확인하세요</span></h2>
+                    </div>
+                </div>
+
+                <div class="row g-4 align-items-stretch">
+                    <div class="col-lg-6">
+                        <div class="ed-eng-list">
+                            <button type="button" class="ed-eng-row active" data-eng-row onclick="switchEngRow(0)">
+                                <span class="ed-eng-num">01 /</span>
+                                <div class="ed-eng-text">
+                                    <h3><span data-en="53 All-Electric Injection Presses (7,000K/Mo)" data-kr="전동사출 53대 · 월 700만 개 양산 라인" data-vn="53 Máy Ép Điện · 7.000K SP/Tháng">전동사출 53대 · 월 700만 개 양산 라인</span></h3>
+                                    <p><span data-en="Sumitomo 41 · Fanuc 9 · Woojin Plaimm 3 (130T–350T, 2-Color ×4, 0.28t LGP ×18)" data-kr="스미토모 41 · 화낙 9 · 우진플라임 3 (중대형 20대 · 이색 4대 · 0.28t 도광판 18대)" data-vn="Sumitomo 41 · Fanuc 9 · Woojin 3 (130T–350T, ép 2 màu &amp; LGP 0.28t)">스미토모 41 · 화낙 9 · 우진플라임 3 (중대형 20대 · 이색 4대 · 0.28t 도광판 18대)</span></p>
+                                </div>
+                                <i class="fa fa-arrow-right pt-1"></i>
+                            </button>
+
+                            <button type="button" class="ed-eng-row" data-eng-row onclick="switchEngRow(1)">
+                                <span class="ed-eng-num">02 /</span>
+                                <div class="ed-eng-text">
+                                    <h3><span data-en="12 New Molds/Month CNC &amp; EDM Tool Shop" data-kr="월 12벌 자체 금형 제작실 &amp; 레이저/초음파" data-vn="Xưởng Khuôn 12 Bộ/Tháng &amp; Khắc Laser">월 12벌 자체 금형 제작실 &amp; 레이저/초음파</span></h3>
+                                    <p><span data-en="Small 8/mo (16d) · Med/Large 4/mo (28d) · 14d China+1 Transfer T0/T1" data-kr="소형 월 8벌(16일) · 중대형 월 4벌(28일) 신작 및 해외 이관 금형 14일 내 T1" data-vn="8 khuôn nhỏ (16d) · 4 khuôn lớn (28d) · Thử khuôn chuyển giao 14 ngày">소형 월 8벌(16일) · 중대형 월 4벌(28일) 신작 및 해외 이관 금형 14일 내 T1</span></p>
+                                </div>
+                                <i class="fa fa-arrow-right pt-1"></i>
+                            </button>
+
+                            <button type="button" class="ed-eng-row" data-eng-row onclick="switchEngRow(2)">
+                                <span class="ed-eng-num">03 /</span>
+                                <div class="ed-eng-text">
+                                    <h3><span data-en="543㎡ Cleanroom Coils, RO/DI &amp; Dry CO2" data-kr="543㎡ 클린룸 권선 · 초순수 세정 · 건식 CO2" data-vn="Phòng Sạch 543㎡ Cuộn Dây, RO/DI &amp; CO2">543㎡ 클린룸 권선 · 초순수 세정 · 건식 CO2</span></h3>
+                                    <p><span data-en="Automated coil winding, multi-stage ultrasonic tunnel &amp; SEMCO dry CO2 support" data-kr="카메라 모듈 코일 권선 · 다단 초음파 자동 세정 터널 · 삼성전기 등 건식 CO2 A/S" data-vn="Quấn cuộn dây camera, hầm rửa siêu âm RO/DI &amp; bảo trì thiết bị CO2">카메라 모듈 코일 권선 · 다단 초음파 자동 세정 터널 · 삼성전기 등 건식 CO2 A/S</span></p>
+                                </div>
+                                <i class="fa fa-arrow-right pt-1"></i>
+                            </button>
+
+                            <button type="button" class="ed-eng-row" data-eng-row onclick="switchEngRow(3)">
+                                <span class="ed-eng-num">04 /</span>
+                                <div class="ed-eng-text">
+                                    <h3><span data-en="6 Metrology Systems &amp; 4-Part Quality Gate" data-kr="6대 광학·3D 계측실 &amp; 4개 PART 품질 게이트" data-vn="6 Hệ Thống Đo 3D/Độ Chói &amp; 4 Bộ Phận QC">6대 광학·3D 계측실 &amp; 4개 PART 품질 게이트</span></h3>
+                                    <p><span data-en="Micro-Vu 3D (-0.073mm) · Topcon BM-7AC Luminance · EC Admin / IQC / PQC / OQC" data-kr="Micro-Vu 3D(-0.073mm) · Topcon BM-7AC 휘도계 · 관리/IQC/3D PQC/OQC" data-vn="Micro-Vu 3D (-0.073mm) · Topcon BM-7AC · EC Admin / IQC / PQC / OQC">Micro-Vu 3D(-0.073mm) · Topcon BM-7AC 휘도계 · 관리/IQC/3D PQC/OQC</span></p>
+                                </div>
+                                <i class="fa fa-arrow-right pt-1"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="ed-eng-preview">
+                            <div class="ed-eng-pane active" data-eng-pane>
+                                <img src="img/press-3brands.jpg" alt="Sumitomo Fanuc Woojin Fleet">
+                                <h4><span data-en="53 Zero-Oil All-Electric Presses (+10 Added Nov 2025)" data-kr="유압유 오염 제로 — 전동사출 53대 호기별 양산 체제" data-vn="53 Máy Ép Điện Không Dầu Thủy Lực (+10 Máy Mới 11/2025)">유압유 오염 제로 — 전동사출 53대 호기별 양산 체제</span></h4>
+                                <p><span data-en="130T to 350T clamping range covering ultra-thin optical plates, double-injection elastomer seals, and large structural housings." data-kr="130T 고속 소형부터 350T 대형, 고속 이색(2-Color) 4대, 0.28t 초박형 도광판 전용 18대까지 완비했습니다." data-vn="Dải lực kẹp 130T–350T đáp ứng trọn vẹn từ tấm LGP 0.28t đến vỏ thiết bị cỡ lớn.">130T 고속 소형부터 350T 대형, 고속 이색(2-Color) 4대, 0.28t 초박형 도광판 전용 18대까지 완비했습니다.</span></p>
+                                <button type="button" class="btn-ed-copper" onclick="openSpecModal('capa')"><span data-en="Open 53-Press Tonnage Table ↗" data-kr="53대 호기별 톤수표 열기 ↗" data-vn="Mở Bảng Tấn 53 Máy ↗">53대 호기별 톤수표 열기 ↗</span></button>
+                            </div>
+                            <div class="ed-eng-pane" data-eng-pane>
+                                <img src="img/mold-shop-wide.jpg" alt="In-House Mold Shop">
+                                <h4><span data-en="In-House CNC, EDM &amp; Wire-EDM Tool Fabrication" data-kr="외주 지연 없는 사내 정밀 금형 제작 · 수리 · 오버홀" data-vn="Chế Tạo &amp; Bảo Trì Khuôn Nội Bộ Không Thuê Ngoài">외주 지연 없는 사내 정밀 금형 제작 · 수리 · 오버홀</span></h4>
+                                <p><span data-en="High-speed CNC, EDM, Wire-EDM, form/surface grinders, super drill, Laser Auto-Marking &amp; ultrasonic cutting on campus." data-kr="고속가공기·방전·와이어커팅·연마기와 레이저 Auto 마킹·초음파 커팅·자동 UV 도장을 단일 캠퍼스에 통합했습니다." data-vn="Tích hợp CNC, EDM, cắt dây, khắc Laser ô tô và sơn UV ngay tại nhà máy.">고속가공기·방전·와이어커팅·연마기와 레이저 Auto 마킹·초음파 커팅·자동 UV 도장을 단일 캠퍼스에 통합했습니다.</span></p>
+                                <button type="button" class="btn-ed-copper" onclick="openSpecModal('capa')"><span data-en="Open Mold Lead-Time Spec ↗" data-kr="금형 제작 CAPA · 리드타임 열기 ↗" data-vn="Xem CAPA Xưởng Khuôn ↗">금형 제작 CAPA · 리드타임 열기 ↗</span></button>
+                            </div>
+                            <div class="ed-eng-pane" data-eng-pane>
+                                <img src="img/cleanroom-4process.jpg" alt="543m2 Cleanroom Tunnel">
+                                <h4><span data-en="543㎡ Cleanroom Winding &amp; Multi-Stage RO/DI Wash" data-kr="543㎡(164평) 클린룸 자동 세정 터널 &amp; 건식 CO2 기술" data-vn="Phòng Sạch 543㎡ Hầm Rửa RO/DI &amp; Công Nghệ CO2 Khô">543㎡(164평) 클린룸 자동 세정 터널 &amp; 건식 CO2 기술</span></h4>
+                                <p><span data-en="14+ fine copper actuator coil models wound in cleanroom plus dry CO2 cleaning equipment sales and field A/S in Vietnam." data-kr="14종 이상의 카메라 모듈 마이크로 코일 양산과 베트남 내 건식 CO2 세정장비 공급·기술 A/S를 병행합니다." data-vn="Sản xuất hơn 14 dòng cuộn dây camera và cung ứng máy làm sạch CO2 tại Việt Nam.">14종 이상의 카메라 모듈 마이크로 코일 양산과 베트남 내 건식 CO2 세정장비 공급·기술 A/S를 병행합니다.</span></p>
+                                <button type="button" class="btn-ed-copper" onclick="openSpecModal('qc')"><span data-en="Open Cleanroom &amp; QC Spec ↗" data-kr="클린룸 · 품질 공정표 열기 ↗" data-vn="Xem Quy Chuẩn Phòng Sạch ↗">클린룸 · 품질 공정표 열기 ↗</span></button>
+                            </div>
+                            <div class="ed-eng-pane" data-eng-pane>
+                                <img src="img/metro3d.jpg" alt="Micro-Vu 3D Lab">
+                                <h4><span data-en="Micro-Vu 3D, Topcon BM-7AC &amp; 5-Stage Quality Flow" data-kr="Micro-Vu 3D · Topcon 휘도계 등 6대 정밀 계측 보증" data-vn="6 Thiết Bị Đo Kiểm Micro-Vu 3D &amp; Độ Chói Topcon BM-7AC">Micro-Vu 3D · Topcon 휘도계 등 6대 정밀 계측 보증</span></h4>
+                                <p><span data-en="5-step gate (Molding → In-Process → 100% Check → High-Volume OQC → Packing) governed by EC Admin, IQC, 3D PQC &amp; OQC." data-kr="사출→공정검사→전수검사→대량 샘플링 OQC→출하포장 5단계를 4개 전담 PART가 독립 통제합니다." data-vn="Kiểm soát 5 bước nghiêm ngặt bởi 4 bộ phận: EC Admin, IQC, 3D PQC và OQC.">사출→공정검사→전수검사→대량 샘플링 OQC→출하포장 5단계를 4개 전담 PART가 독립 통제합니다.</span></p>
+                                <button type="button" class="btn-ed-copper" onclick="openSpecModal('qc')"><span data-en="Open 6-System QC Matrix ↗" data-kr="6대 계측기 · 4파트 QC 표 열기 ↗" data-vn="Xem Bảng Thiết Bị Đo &amp; QC ↗">6대 계측기 · 4파트 QC 표 열기 ↗</span></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. EDITORIAL ARCHIVE: UNCROPPED CERTIFICATES & 5 PRINTABLE A4 DOSSIERS (#specs) -->
+        <section class="ed-sec" id="specs">
+            <div class="container">
+                <div class="row g-5 align-items-start">
+                    <div class="col-lg-5">
+                        <span class="ed-kicker">ISSUE 03 · VERIFIED ARCHIVE &amp; SPEC VIEWER</span>
+                        <h2 class="ed-h2"><span data-en="Original ISO / Quatest Plates &amp; Technical Sheets" data-kr="원본 인증서 도판 및 클릭형 기술 제원 아카이브" data-vn="Chứng Nhận Bản Gốc &amp; Kho Dữ Liệu Kỹ Thuật">원본 인증서 도판 및 클릭형 기술 제원 아카이브</span></h2>
+                        <div class="ed-cert-pair">
+                            <a class="ed-cert-card" href="img/cert-iso.jpg" data-lightbox="ed-certs" data-title="ISO 9001 & 14001:2015">
+                                <img src="img/cert-iso.jpg" alt="ISO 9001 14001">
+                                <strong>ISO 9001 &amp; 14001:2015</strong>
+                                <span><span data-en="Certified 2016.10 · Full Zoom" data-kr="2016.10 인증 · 원본 확대" data-vn="Chứng nhận 10/2016">2016.10 인증 · 원본 확대</span></span>
+                            </a>
+                            <a class="ed-cert-card" href="img/cert-quatest.jpg" data-lightbox="ed-certs" data-title="Vietnam Quatest 1 (5/5)">
+                                <img src="img/cert-quatest.jpg" alt="Vietnam Quatest 1">
+                                <strong>Vietnam Quatest 1 (5/5)</strong>
+                                <span><span data-en="QCVN 12-1/12-2 · Full Zoom" data-kr="5건 전 항목 적합 · 원본 확대" data-vn="Đạt 5/5 QCVN">5건 전 항목 적합 · 원본 확대</span></span>
+                            </a>
+                        </div>
+                        <div class="ed-spec-triggers">
+                            <button type="button" class="ed-spec-trig" onclick="openSpecModal('corp')">
+                                <div><small>ARCHIVE 01</small><strong><span data-en="Corporate &amp; History" data-kr="법인 개요 · 10년 연혁" data-vn="Pháp nhân &amp; Lịch sử">법인 개요 · 10년 연혁</span></strong></div>
+                                <span>↗</span>
+                            </button>
+                            <button type="button" class="ed-spec-trig" onclick="openSpecModal('capa')">
+                                <div><small>ARCHIVE 02</small><strong><span data-en="53 Presses &amp; Molds" data-kr="53대 사출 · 금형 CAPA" data-vn="53 Máy ép &amp; Khuôn">53대 사출 · 금형 CAPA</span></strong></div>
+                                <span>↗</span>
+                            </button>
+                            <button type="button" class="ed-spec-trig" onclick="openSpecModal('qc')">
+                                <div><small>ARCHIVE 03</small><strong><span data-en="6 Metrology &amp; QC" data-kr="6대 계측기 · 4파트 QC" data-vn="6 Máy đo &amp; 4 Đội QC">6대 계측기 · 4파트 QC</span></strong></div>
+                                <span>↗</span>
+                            </button>
+                            <button type="button" class="ed-spec-trig" onclick="openSpecModal('pb')">
+                                <div><small>ARCHIVE 04</small><strong><span data-en="Ecozen TDS &amp; 8+7 PB" data-kr="에코젠 물성 · 8+7 규격" data-vn="TDS Ecozen &amp; 8+7 PB">에코젠 물성 · 8+7 규격</span></strong></div>
+                                <span>↗</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7 ps-lg-4">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="mono-spec fw-bold" style="font-size:12px;color:var(--ed-muted);"><span data-en="5 BUYER AUDIT DOSSIERS · INSTANT A4 PRINT" data-kr="바이어 품의 · 벤더 실사용 5대 오딧 자료집 (A4 즉시 인쇄)" data-vn="5 BỘ HỒ SƠ NĂNG LỰC CHO PHÒNG MUA HÀNG (IN A4)">바이어 품의 · 벤더 실사용 5대 오딧 자료집 (A4 즉시 인쇄)</span></span>
+                            <span class="mono-spec fw-bold" style="font-size:12px;color:var(--ed-copper);">EN · KR · VN</span>
+                        </div>
+                        <div class="ed-doc-table">
+                            
+                        <button type="button" class="ed-doc-row" onclick="openDf2Dossier('pdf1')">
+                            <span class="ed-doc-num">PDF-01</span>
+                            <span class="ed-doc-body">
+                                <strong><span data-en="Corporate Monograph ($8.65M · 250 Staff) &amp; 10-Yr History" data-kr="법인 개요(자본금 $865만 · 250명) · 10년 양산 연혁 · 인증 총람" data-vn="Hồ Sơ Pháp Nhân ($8,65M · 250 NS) &amp; Lịch Sử 10 Năm">법인 개요(자본금 $865만 · 250명) · 10년 양산 연혁 · 인증 총람</span></strong>
+                                <span><span data-en="MST 2500636319 · Lot CN-16 Van Trung IZ (Code 26169) · Samsung/LG Vendor" data-kr="박닌 번쭝 공단 Lot CN-16 (우편번호 26169) · 삼성/LG 2차 벤더 승인" data-vn="Lô CN-16 KCN Vân Trung, Bắc Ninh (Code 26169)">박닌 번쭝 공단 Lot CN-16 (우편번호 26169) · 삼성/LG 2차 벤더 승인</span></span>
+                            </span>
+                            <span class="ed-doc-btn"><span data-en="A4 PDF ↗" data-kr="열람 · 인쇄 ↗" data-vn="In A4 ↗">열람 · 인쇄 ↗</span></span>
+                        </button>
+                        <button type="button" class="ed-doc-row" onclick="openDf2Dossier('pdf2')">
+                            <span class="ed-doc-num">PDF-02</span>
+                            <span class="ed-doc-body">
+                                <strong><span data-en="53 All-Electric Presses (7,000K/Mo) Tonnage Matrix" data-kr="전동사출기 53대 호기별 톤수표(130T~350T) 및 월 7,000K CAPA" data-vn="Bảng Tấn 53 Máy Ép Điện (130T–350T) &amp; CAPA 7.000K/Tháng">전동사출기 53대 호기별 톤수표(130T~350T) 및 월 7,000K CAPA</span></strong>
+                                <span><span data-en="Sumitomo 41 · Fanuc 9 · Woojin Plaimm 3 · 2-Color ×4 · 0.28t LGP ×18" data-kr="스미토모 41대 · 화낙 9대 · 우진플라임 3대 (이색 4대 · 0.28t 도광판 18대)" data-vn="Sumitomo 41 · Fanuc 9 · Woojin 3">스미토모 41대 · 화낙 9대 · 우진플라임 3대 (이색 4대 · 0.28t 도광판 18대)</span></span>
+                            </span>
+                            <span class="ed-doc-btn"><span data-en="A4 PDF ↗" data-kr="열람 · 인쇄 ↗" data-vn="In A4 ↗">열람 · 인쇄 ↗</span></span>
+                        </button>
+                        <button type="button" class="ed-doc-row" onclick="openDf2Dossier('pdf3')">
+                            <span class="ed-doc-num">PDF-03</span>
+                            <span class="ed-doc-body">
+                                <strong><span data-en="12 Molds/Mo Tool Shop, SK Ecozen® TDS &amp; 8+7 PB SKUs" data-kr="사내 금형 제작(월 12벌) · SK Ecozen® 물성표 · 8단품/7세트 규격서" data-vn="Xưởng Khuôn 12 Bộ/Tháng, TDS SK Ecozen® &amp; 8+7 Mã PB">사내 금형 제작(월 12벌) · SK Ecozen® 물성표 · 8단품/7세트 규격서</span></strong>
+                                <span><span data-en="16d/28d New Tooling · 14d Transfer T1 · HJ300RS BPA-Free PP" data-kr="소형 16일/중대형 28일 신작 · 해외 금형이전 SOP · 단품 8종/세트 7종 치수" data-vn="Chế tạo khuôn 16–28 ngày · Chuyển khuôn 14 ngày">소형 16일/중대형 28일 신작 · 해외 금형이전 SOP · 단품 8종/세트 7종 치수</span></span>
+                            </span>
+                            <span class="ed-doc-btn"><span data-en="A4 PDF ↗" data-kr="열람 · 인쇄 ↗" data-vn="In A4 ↗">열람 · 인쇄 ↗</span></span>
+                        </button>
+                        <button type="button" class="ed-doc-row" onclick="openDf2Dossier('pdf4')">
+                            <span class="ed-doc-num">PDF-04</span>
+                            <span class="ed-doc-body">
+                                <strong><span data-en="6 Metrology Systems (Micro-Vu · Topcon BM-7AC) &amp; 4-Part QC" data-kr="6대 정밀 계측기(Micro-Vu 3D · 휘도계) 및 5단계/4파트 품질 보증서" data-vn="6 Hệ Thống Đo Kiểm 3D/Độ Chói &amp; Quy Trình QC 4 Bộ Phận">6대 정밀 계측기(Micro-Vu 3D · 휘도계) 및 5단계/4파트 품질 보증서</span></strong>
+                                <span><span data-en="-0.073mm 3D Tolerance · Optical Luminance · EC Admin / IQC / 3D PQC / OQC" data-kr="비접촉 3D · 도광판 휘도 측정 · 관리(EC위원회)·IQC·3D PQC·OQC 책임 검수" data-vn="Dung sai -0.073mm · Đo độ chói quang học LGP">비접촉 3D · 도광판 휘도 측정 · 관리(EC위원회)·IQC·3D PQC·OQC 책임 검수</span></span>
+                            </span>
+                            <span class="ed-doc-btn"><span data-en="A4 PDF ↗" data-kr="열람 · 인쇄 ↗" data-vn="In A4 ↗">열람 · 인쇄 ↗</span></span>
+                        </button>
+                        <button type="button" class="ed-doc-row" onclick="openDf2Dossier('pdf5')">
+                            <span class="ed-doc-num">PDF-05</span>
+                            <span class="ed-doc-body">
+                                <strong><span data-en="Northern Vietnam 500+ FDI Park Corporate Gift Program" data-kr="북부 500+ 공단 임직원 명절·복지 특판 3티어 카탈로그 (100~5,000세트)" data-vn="Chương Trình Quà Tặng 500+ KCN Miền Bắc (100–5.000 Bộ)">북부 500+ 공단 임직원 명절·복지 특판 3티어 카탈로그 (100~5,000세트)</span></strong>
+                                <span><span data-en="90-Min Bac Ninh Pallet Delivery · Custom Sleeve · Official VAT" data-kr="박닌 본공장 90분 파렛트 직납 · 기업 로고 슬리브 · 정식 VAT(Hóa đơn đỏ)" data-vn="Giao pallet 90 phút · Xuất Hóa đơn đỏ VAT">박닌 본공장 90분 파렛트 직납 · 기업 로고 슬리브 · 정식 VAT(Hóa đơn đỏ)</span></span>
+                            </span>
+                            <span class="ed-doc-btn"><span data-en="A4 PDF ↗" data-kr="열람 · 인쇄 ↗" data-vn="In A4 ↗">열람 · 인쇄 ↗</span></span>
+                        </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. SHARP ARCHITECTURAL GOOGLE MAPS (CODE 26169) & CONCIERGE RFQ (#rfq) -->
+        <section class="ed-sec pt-0" id="rfq">
+            <div class="container">
+                <div class="ed-rfq-grid">
+                    <div class="row g-0">
+                        <div class="col-lg-5">
+                            <div class="ed-map-col">
+                                <div>
+                                    <span class="mono-spec" style="font-size:11.5px;color:#FB923C;letter-spacing:0.14em;">VERIFIED GOOGLE MAPS PIN · CODE 26169</span>
+                                    <h3 class="text-white fw-bold mt-2 mb-2" style="font-size:22px;"><span data-en="IMT-VINA Bac Ninh Campus" data-kr="IMT-VINA 박닌 제조 본공장" data-vn="Nhà Máy IMT-VINA Bắc Ninh">IMT-VINA 박닌 제조 본공장</span></h3>
+                                    <p class="mb-2" style="color:rgba(255,255,255,0.84);font-size:14px;">
+                                        IMT-VINA Lot CN-16, Van Trung Industrial Zone, Nenh Ward, Bac Ninh City, Viet Nam &nbsp;·&nbsp; <strong class="text-white mono-spec">Code: 26169</strong>
+                                    </p>
+                                    <div class="ed-map-frame my-3">
+                                        <iframe src="https://maps.google.com/maps?q=IMT-VINA+Lot+CN-16,+Van+Trung+Industrial+Zone,+Nenh+Ward,+Bac+Ninh+City,+Viet+Nam&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="IMT-VINA Bac Ninh Map"></iframe>
+                                    </div>
+                                    <div class="d-flex flex-wrap gap-2">
+                                        <a href="https://www.google.com/maps/search/?api=1&query=IMT-VINA+Lot+CN-16,+Van+Trung+Industrial+Zone,+Nenh+Ward,+Bac+Ninh+City,+Viet+Nam" target="_blank" rel="noopener" class="btn-ed-copper" style="padding:9px 16px;font-size:13px;"><span data-en="Open Google Maps" data-kr="구글 지도 열기" data-vn="Mở Google Maps">구글 지도 열기</span></a>
+                                        <button type="button" onclick="copyDf2Address()" class="btn-ed-hairline" style="padding:9px 16px;font-size:13px;"><span data-en="Copy Address (26169)" data-kr="공식 주소+우편번호 복사" data-vn="Sao chép địa chỉ">공식 주소+우편번호 복사</span></button>
+                                    </div>
+                                </div>
+
+                                <div class="d-flex align-items-center gap-3 pt-3" style="border-top:1px solid var(--ed-dark-rule);">
+                                    <div class="bg-white p-2">
+                                        <svg viewBox="0 0 84 84" width="64" height="64" xmlns="http://www.w3.org/2000/svg"><rect width="84" height="84" fill="#ffffff"/><path fill="#111214" d="M6 6h22v22H6zm4 4v14h14V10zm4 4h6v6h-6zM56 6h22v22H56zm4 4v14h14V10zm4 4h6v6h-6zM6 56h22v22H6zm4 4v14h14V60zm4 4h6v6h-6zM34 6h6v6h-6zm10 0h6v10h-6zM34 16h10v6H34zm6 10h12v6H40zM6 34h10v6H6zm14 0h8v10h-8zm12 0h10v6H32zm14 4h8v8h-8zm12-4h10v6H58zm14 0h6v14h-6zM6 44h12v6H6zm18 4h10v6H24zm14-2h10v10H38zm16 2h10v6H54zm-20 12h6v12h-6zm10 4h10v6H44zm16-4h8v10h-8zm12 4h6v14h-6zM44 74h14v4H44z"/></svg>
+                                    </div>
+                                    <div>
+                                        <div class="mono-spec text-white fw-bold" style="font-size:13.5px;">https://imt-vina.com</div>
+                                        <div class="mono-spec" style="font-size:12.5px;color:#FB923C;">rfq@imt-vina.com</div>
+                                        <button type="button" onclick="copyDf2PassUrl()" class="btn btn-link p-0 text-white-50 text-decoration-none" style="font-size:12px;"><span data-en="Copy Digital Pass URL" data-kr="모바일 패스 주소 복사" data-vn="Sao chép link">모바일 패스 주소 복사</span></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-7">
+                            <div class="ed-form-col">
+                                <span class="ed-kicker">ISSUE 04 · 24H NDA &amp; 48H ENGINEERING DFM</span>
+                                <h2 class="ed-h2"><span data-en="Commission a Tooling, OEM or Corporate Gift Brief" data-kr="신작 금형(16~28일) · 금형이전 · OEM · 공단 특판 의뢰" data-vn="Gửi Hồ Sơ Bản Vẽ STEP/PDF Hoặc Đặt Hàng Doanh Nghiệp">신작 금형(16~28일) · 금형이전 · OEM · 공단 특판 의뢰</span></h2>
+                                <p class="mb-4" style="color:var(--ed-muted);font-size:14.8px;"><span data-en="Automated MOQ &amp; corporate-domain screening protects 48-hour DFM turnaround for qualified B2B programs." data-kr="적격 법인 이메일 및 양산 물량(공단 특판 100세트+) 기준으로 자동 검증되어 24시간 상호 NDA와 48시간 DFM 회신을 보장합니다." data-vn="Sàng lọc tự động email công ty và MOQ để cam kết ký NDA 24h &amp; phản hồi DFM 48h.">적격 법인 이메일 및 양산 물량(공단 특판 100세트+) 기준으로 자동 검증되어 24시간 상호 NDA와 48시간 DFM 회신을 보장합니다.</span></p>
+
+                                <form id="rfq-form">
+                                    <div class="row g-3">
+                                        <div class="col-sm-6">
+                                            <input type="text" id="rfq-company" class="form-control ed-input" placeholder="법인명 / 담당 부서 *" data-ph-en="Company Name / Division *" data-ph-kr="법인명 / 담당 부서 *" data-ph-vn="Tên công ty / Bộ phận *">
+                                        </div>
+                                        <div class="col-sm-6">
+                                            <input type="email" id="rfq-email" class="form-control ed-input" placeholder="회사 공식 이메일 (name@company.com) *" data-ph-en="Corporate Email (name@company.com) *" data-ph-kr="회사 공식 이메일 (name@company.com) *" data-ph-vn="Email doanh nghiệp (name@company.com) *">
+                                        </div>
+                                        <div class="col-sm-6">
+                                            <select id="rfq-track" class="form-select ed-input">
+                                                <option value="1B" data-en="Mobile / Auto LGP·BSD / E-Cig / Coils OEM" data-kr="스마트폰 · 자동차(LGP/BSD) · 전자담배 · 코일 OEM" data-vn="OEM Điện thoại / Ô tô LGP·BSD / Cuộn dây">스마트폰 · 자동차(LGP/BSD) · 전자담배 · 코일 OEM</option>
+                                                <option value="1A" data-en="New Mold (16–28d) / Tool Transfer / 8+7 PB" data-kr="신작 금형(16~28일) · 해외 금형이전 · 8+7 특허 PB" data-vn="Chế tạo khuôn (16–28d) / Chuyển khuôn / 8+7 PB">신작 금형(16~28일) · 해외 금형이전 · 8+7 특허 PB</option>
+                                                <option value="2" data-en="500+ FDI Park Gift Sets (100–5,000 sets)" data-kr="북부 500+ 공단 임직원 특판 (100~5,000세트)" data-vn="Quà tặng KCN (100–5.000 bộ)">북부 500+ 공단 임직원 특판 (100~5,000세트)</option>
+                                                <option value="CO2" data-en="Dry CO2 Cleaning Equipment Supply &amp; A/S" data-kr="베트남 CO2 건식 세정장비 도입 및 기술 A/S" data-vn="Thiết bị làm sạch khô CO2 &amp; Bảo trì A/S">베트남 CO2 건식 세정장비 도입 및 기술 A/S</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-sm-6">
+                                            <select id="rfq-moq" class="form-select ed-input">
+                                                <option value="10k+" data-en="Mass Production (10,000+ pcs / yr)" data-kr="정규 양산 · 신작/이관 금형 (연 10,000개+)" data-vn="Sản xuất hàng loạt (10.000+ sp/năm)">정규 양산 · 신작/이관 금형 (연 10,000개+)</option>
+                                                <option value="1k_10k" data-en="Pilot / Medium Lot &amp; CO2 Equip (1,000–10,000)" data-kr="중소형 양산 · CO2 장비 도입 (1,000~10,000개)" data-vn="Lô vừa &amp; Thiết bị CO2 (1.000–10.000)">중소형 양산 · CO2 장비 도입 (1,000~10,000개)</option>
+                                                <option value="gift_100_5000" data-en="Corporate Park Gifts (100–5,000 sets)" data-kr="공단 임직원 특판 (100~5,000세트)" data-vn="Quà tặng KCN (100–5.000 bộ)">공단 임직원 특판 (100~5,000세트)</option>
+                                                <option value="under" data-en="Under 500 pcs (Retail — Auto-Filter)" data-kr="500개 미만 일반 소량 (자동 필터)" data-vn="Dưới 500 cái (Tự động lọc)">500개 미만 일반 소량 (자동 필터)</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-12">
+                                            <textarea id="rfq-note" class="form-control ed-input" rows="3" placeholder="사출 톤수(130T~350T / 이색 / 0.28t LGP), 원료 등급, STEP/PDF 도면 여부 및 박닌 공장 방문 일정..." data-ph-en="Target tonnage (130T–350T / 2-Color / 0.28t LGP), resin grade, STEP/PDF status &amp; audit schedule..." data-ph-kr="사출 톤수(130T~350T / 이색 / 0.28t LGP), 원료 등급, STEP/PDF 도면 여부 및 박닌 공장 방문 일정..." data-ph-vn="Lực ép (130T–350T / Ép 2 màu / LGP 0.28t), loại nhựa &amp; lịch thăm nhà máy..."></textarea>
+                                        </div>
+                                        <div class="col-12">
+                                            <label class="d-flex align-items-center gap-2 fw-semibold" style="font-size:14px;cursor:pointer;">
+                                                <input type="checkbox" id="rfq-nda" checked style="width:18px;height:18px;accent-color:#9A3412;">
+                                                <span data-en="Execute 24h Mutual NDA prior to uploading confidential 3D drawings" data-kr="기밀 3D 도면 전달 전 24시간 내 상호 비밀유지계약(NDA) 선체결 요청" data-vn="Ký NDA bảo mật 2 chiều trong 24h trước khi gửi bản vẽ 3D">기밀 3D 도면 전달 전 24시간 내 상호 비밀유지계약(NDA) 선체결 요청</span>
+                                            </label>
+                                        </div>
+                                        <div class="col-12 pt-1">
+                                            <button type="submit" class="btn-ed-black w-100 py-3"><span data-en="Verify Qualification &amp; Generate 48h Engineering Brief →" data-kr="사전 자격 검증 및 48시간 DFM 브리프 생성 →" data-vn="Xác Thực &amp; Tạo Hồ Sơ Kỹ Thuật DFM 48h →">사전 자격 검증 및 48시간 DFM 브리프 생성 →</span></button>
+                                        </div>
+                                    </div>
+                                </form>
+                                <div class="rfq-alert-box" id="rfq-feedback"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 8. OBSIDIAN MONOGRAPH FOOTER -->
+    <footer class="ed-footer py-5">
+        <div class="container">
+            <div class="row g-4 align-items-center pb-4" style="border-bottom:1px solid var(--ed-dark-rule);">
+                <div class="col-lg-7">
+                    <div class="mb-3"><svg viewBox="0 0 242 50" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IMT-VINA" style="height:40px;width:auto;display:block;">
+  <polygon points="7.5,6 19.5,6 18.0,14.2 6.0,14.2" fill="#FB923C"/>
+  <polygon points="5.2,18.2 17.2,18.2 13.6,39 1.6,39" fill="#FFFFFF"/>
+  <polygon points="25.5,6 38.2,6 41.8,14.2 24.0,14.2" fill="#FB923C"/>
+  <polygon points="23.2,18.2 43.4,18.2 53.5,6 67.2,6 61.5,39 50.4,39 53.2,22.5 44.6,39 37.8,39 34.4,22.8 31.6,39 19.6,39" fill="#FFFFFF"/>
+  <polygon points="72.5,6 104.5,6 103.0,14.2 71.0,14.2" fill="#FFFFFF"/>
+  <polygon points="82.2,18.2 94.2,18.2 90.6,39 78.6,39" fill="#FFFFFF"/>
+  <text x="106" y="38.5" font-family="'Plus Jakarta Sans','Segoe UI',sans-serif" font-size="25.5" font-weight="800" font-style="italic" fill="#FB923C" letter-spacing="-0.4">-VINA</text>
+  <text x="3" y="48.2" font-family="'JetBrains Mono',monospace" font-size="6.9" font-weight="700" fill="#A8A29E" letter-spacing="0.95">INNOVATIVE MANUFACTURING TECH</text>
+</svg></div>
+                    <div class="text-white fw-semibold mb-1">Công ty TNHH IMT-VINA &nbsp;·&nbsp; Est. 2016.01.01 &nbsp;·&nbsp; Capital $8,650,000 &nbsp;·&nbsp; 250 Specialists</div>
+                    <div>IMT-VINA Lot CN-16, Van Trung Industrial Zone, Nenh Ward, Bac Ninh City, Viet Nam &nbsp;·&nbsp; <strong class="text-white mono-spec">Postal Code: 26169</strong> &nbsp;·&nbsp; <span class="mono-spec">MST: 2500636319</span></div>
+                </div>
+                <div class="col-lg-5 text-lg-end mono-spec">
+                    <div class="text-white fw-bold">https://imt-vina.com</div>
+                    <div style="color:#FB923C;">rfq@imt-vina.com</div>
+                    <div class="small text-white-50 mt-1">Land 15,600㎡ · Bldg 5,600㎡ · Cleanroom 543㎡</div>
+                </div>
+            </div>
+            <div class="d-flex flex-column flex-md-row justify-content-between pt-3 small text-white-50 gap-2">
+                <span>&copy; 2026 Công ty TNHH IMT-VINA (imt-vina.com). All Rights Reserved.</span>
+                <span><span data-en="B2B Manufacturing Entity · Strictly Separated from B2C Retail" data-kr="B2B 제조 전담 법인 · 내수 B2C 유통 채널 완전 분리" data-vn="Pháp Nhân Sản Xuất B2B Độc Lập">B2B 제조 전담 법인 · 내수 B2C 유통 채널 완전 분리</span></span>
+            </div>
+        </div>
+    </footer>
+
+    
+    <!-- ON-DEMAND TABBED ENGINEERING SPECIFICATION & A4 DOSSIER MODAL -->
+    <div class="imtv-modal-bg" id="dos-modal" onclick="if(event.target===this) closeDf2Dossier()">
+        <div class="imtv-modal-box">
+            <div class="imtv-modal-head">
+                <strong id="dos-title" style="font-size:16.5px;color:#FFFFFF;">Engineering Specification</strong>
+                <div class="d-flex gap-2">
+                    <button type="button" class="imtv-modal-print" onclick="window.print()" data-en="Print / Save A4 PDF" data-kr="인쇄 · A4 PDF 저장" data-vn="In / Lưu PDF A4">인쇄 · A4 PDF 저장</button>
+                    <button type="button" class="imtv-modal-close" onclick="closeDf2Dossier()">✕</button>
+                </div>
+            </div>
+            <div class="imtv-modal-tabs" id="spec-modal-tabs" style="display:none;">
+                <button type="button" class="imtv-tab-btn" data-spec-key="corp" onclick="openSpecModal('corp')"></button>
+                <button type="button" class="imtv-tab-btn" data-spec-key="capa" onclick="openSpecModal('capa')"></button>
+                <button type="button" class="imtv-tab-btn" data-spec-key="qc" onclick="openSpecModal('qc')"></button>
+                <button type="button" class="imtv-tab-btn" data-spec-key="pb" onclick="openSpecModal('pb')"></button>
+            </div>
+            <div class="imtv-modal-body" id="dos-body"></div>
+        </div>
+    </div>
+
+    <div class="imtv-toast" id="df2-toast"></div>
+
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+
+    <script>
+    window.DF2_DOSSIERS = {"pdf1": {"title": {"en": "PDF-01 · IMT-VINA Corporate Profile ($8.65M Capital · 250 Staff), ISO/Quatest & 10-Yr Milestones", "kr": "PDF-01 · IMT-VINA 법인 개요(자본금 $865만 · 250명) · 연혁 · ISO/Quatest · 등록특허 자료집", "vn": "PDF-01 · Hồ Sơ Pháp Nhân IMT-VINA (Vốn $8,65M · 250 Nhân Sự), ISO/Quatest & Bằng Sáng Chế"}, "body": {"en": "<h3>1. Verified Corporate Profile (Bac Ninh Main Manufacturing Plant)</h3><table><tr><th>Field</th><th>Official Verified Specification</th></tr><tr><td>Legal Entity / MST</td><td><strong>Công ty TNHH IMT-VINA (IMT-VINA CO., LTD.)</strong> · MST 2500636319</td></tr><tr><td>Founded / Paid-in Capital</td><td>2016-01-01 · Paid-in Capital <strong>USD $8,650,000</strong> · Workforce <strong>250 Specialists</strong></td></tr><tr><td>Campus Area</td><td>Land <strong>15,600 ㎡</strong> · Building <strong>5,600 ㎡</strong> (Cleanroom <strong>543 ㎡</strong> · General Production 396 ㎡)</td></tr><tr><td>Google-Verified Address</td><td><strong>IMT-VINA, Lot CN-16, Van Trung Industrial Zone, Nenh Ward, Bac Ninh City, Viet Nam</strong> (Postal Code: <strong>26169</strong>)</td></tr><tr><td>Official Domain &amp; Desk</td><td>https://imt-vina.com · rfq@imt-vina.com · 45 min from Noi Bai Airport / 2 hr from Hai Phong Port</td></tr></table><h3>2. 2016–2026 Precision Manufacturing Milestones</h3><table><tr><th>Period</th><th>Verified Milestone &amp; Tier-1 Supply History</th></tr><tr><td>2016.01 – 2016.10</td><td>Entity established ($8.65M paid-in capital), campus built, <strong>Samsung Electronics (Jun) &amp; LG Electronics (Sep) 2nd-tier vendor approvals</strong>, ISO 9001/14001 certified</td></tr><tr><td>2017.01 – 2017.10</td><td>Fingerprint sensor laser-cutting &amp; Samsung smartphone component mass supply to <strong>INTOPS &amp; Elentec</strong></td></tr><tr><td>2019.06 – 2019.12</td><td><strong>Apple iPhone 7</strong> ultra-thin LGP mass supply &amp; <strong>LG CodeZero A9</strong> vacuum nozzle assembly supply</td></tr><tr><td>2020.01 – 2021.06</td><td><strong>Volkswagen (VW) EV</strong> instrument cluster components &amp; <strong>KT&amp;G</strong> e-cigarette precision housings</td></tr><tr><td>2024.03</td><td><strong>Hyundai &amp; Kia Motors</strong> automotive optical LGP &amp; BSD blind-spot detection interior components</td></tr><tr><td>2025.11</td><td>Expanded <strong>+10 medium/large all-electric presses (250T·300T)</strong> — completing 53-press, 7,000K PCS/mo fleet</td></tr><tr><td>2026.01 – Present</td><td><strong>ALMUS</strong> precision parts/mock-ups &amp; KR-patented (10-2878885 / 10-2742718) SK Ecozen® 1-sec auto-lock line</td></tr></table>", "kr": "<h3>1. 박닌 제조 본공장 공식 법인 제원</h3><table><tr><th>구분</th><th>공식 검증 제원</th></tr><tr><td>법인명 / 사업자번호</td><td><strong>Công ty TNHH IMT-VINA (IMT-VINA CO., LTD.)</strong> · MST 2500636319</td></tr><tr><td>설립일 / 자본금 / 인력</td><td>2016년 1월 1일 설립 · 납입자본금 <strong>USD $8,650,000</strong> · 임직원 <strong>250명</strong></td></tr><tr><td>공장 부지 및 건축 면적</td><td>토지 <strong>15,600 ㎡</strong> · 건물 <strong>5,600 ㎡</strong> (전용 클린룸 <strong>543 ㎡[164평]</strong> · 일반 현장 396 ㎡[120평])</td></tr><tr><td>구글 공식 주소 · 우편번호</td><td><strong>IMT-VINA, Lot CN-16, Van Trung Industrial Zone, Nenh Ward, Bac Ninh City, Viet Nam (Code: 26169)</strong></td></tr><tr><td>공식 도메인 · 물류 입지</td><td>https://imt-vina.com · rfq@imt-vina.com · 노이바이 국제공항 45분 · 하이퐁항 2시간</td></tr></table><h3>2. 2016–2026 주요 연혁 및 글로벌 공급 이력</h3><table><tr><th>연도</th><th>주요 인증 · 증설 · 양산 공급 이력</th></tr><tr><td>2016.01 – 2016.10</td><td>베트남 법인 설립(자본금 $865만) · 자가 공장 준공 · <strong>삼성전자(06월)·LG전자(09월) 2차 벤더 승인</strong> · ISO 9001/14001 인증</td></tr><tr><td>2017.01 – 2017.10</td><td>지문인식 부품 레이저 커팅 · <strong>인탑스(INTOPS) 및 이랜텍(Elentec)</strong> 삼성 스마트폰 정밀 사출부품 양산 공급</td></tr><tr><td>2019.06 – 2019.12</td><td><strong>Apple iPhone 7</strong> 초박형 도광판(LGP) 양산 공급 · <strong>LG 코드제로 A9</strong> 흡입기 부품 양산 공급</td></tr><tr><td>2020.01 – 2021.06</td><td><strong>폭스바겐(VW) 전기차</strong> 계기판 부품(2020.01) 및 <strong>KT&amp;G 전자담배</strong> 정밀 외장 부품(2021.06) 양산</td></tr><tr><td>2024.03</td><td><strong>현대 · 기아 자동차</strong> 차량용 광학 도광판(LGP) 및 후측방 경고등(BSD) 내장 부품 양산 공급</td></tr><tr><td>2025.11</td><td><strong>중·대형 전동사출기 10대(250T·300T) 추가 증설</strong> — 총 53대 · 월 7,000,000개 양산 체제 구축</td></tr><tr><td>2026.01 – 현재</td><td><strong>알머스(ALMUS)</strong> 부품·목업 공급 및 대한민국 등록특허 2건 완료 SK Ecozen® 오토락 밀폐용기 자체 양산·수출</td></tr></table>", "vn": "<h3>1. Thông Tin Pháp Nhân Nhà Máy Bắc Ninh</h3><table><tr><th>Hạng mục</th><th>Thông số xác thực</th></tr><tr><td>Pháp nhân / MST</td><td><strong>Công ty TNHH IMT-VINA</strong> · MST 2500636319</td></tr><tr><td>Thành lập / Vốn / Nhân sự</td><td>01/01/2016 · Vốn điều lệ <strong>USD $8,650,000</strong> · <strong>250 nhân sự</strong></td></tr><tr><td>Quy mô nhà máy</td><td>Đất <strong>15.600 ㎡</strong> · Xưởng <strong>5.600 ㎡</strong> (Phòng sạch <strong>543 ㎡</strong>)</td></tr><tr><td>Địa chỉ Google Maps</td><td><strong>IMT-VINA, Lot CN-16, Van Trung Industrial Zone, Nenh Ward, Bac Ninh City, Viet Nam (Code: 26169)</strong></td></tr></table><h3>2. Cột Mốc Sản Xuất 2016–2026</h3><p>2016: Đạt Vendor cấp 2 Samsung &amp; LG, ISO 9001/14001 · 2017: Cung ứng linh kiện Samsung cho INTOPS &amp; Elentec · 2019: LGP Apple iPhone 7 &amp; LG CodeZero A9 · 2020–2021: Cụm đồng hồ xe điện VW &amp; KT&amp;G · 2024: LGP/BSD ô tô Hyundai &amp; Kia · 2025.11: Mở rộng thêm 10 máy ép 250T–300T (tổng 53 máy, 7.000K SP/tháng) · 2026: Cung ứng ALMUS &amp; hộp SK Ecozen® bằng sáng chế.</p>"}}, "pdf2": {"title": {"en": "PDF-02 · 53 All-Electric Presses (7,000K PCS/Mo), 12 Molds/Mo CAPA & 13 Tier-1 Customers", "kr": "PDF-02 · 전동사출 53대(월 7,000K CAPA) · 금형 월 12벌 · 13대 주요 고객사 양산 실적서", "vn": "PDF-02 · 53 Máy Ép Điện (7.000K SP/Tháng), 12 Bộ Khuôn/Tháng & 13 Khách Hàng Lớn"}, "body": {"en": "<h3>1. All-Electric Injection Fleet Breakdown (53 Units · 7,000,000 PCS/Month)</h3><table><tr><th>Maker</th><th>Origin</th><th>Clamping Force</th><th>Machine Type</th><th>Units</th><th>Class / Monthly CAPA</th></tr><tr><td>SUMITOMO</td><td>JAPAN</td><td>130T</td><td>All-Electric High-Speed</td><td><strong>9</strong></td><td>Small / 1,900,000 PCS</td></tr><tr><td>SUMITOMO</td><td>JAPAN</td><td>180T</td><td>All-Electric High-Speed</td><td><strong>20</strong></td><td>Small / 2,400,000 PCS</td></tr><tr><td>SUMITOMO</td><td>JAPAN</td><td>220T</td><td>All-Electric Standard</td><td><strong>4</strong></td><td>Medium / 500,000 PCS</td></tr><tr><td>SUMITOMO</td><td>JAPAN</td><td>280T</td><td>All-Electric High-Speed</td><td><strong>4</strong></td><td>Medium / 500,000 PCS</td></tr><tr><td>FANUC</td><td>JAPAN</td><td>250T</td><td>All-Electric High-Speed</td><td><strong>5</strong></td><td>Medium / 500,000 PCS</td></tr><tr><td>FANUC</td><td>JAPAN</td><td>300T</td><td>All-Electric Standard</td><td><strong>4</strong></td><td>Large / 250,000 PCS</td></tr><tr><td>WOOJIN PLAIMM</td><td>KOREA</td><td>300T</td><td>All-Electric High-Speed</td><td><strong>2</strong></td><td>Med-Large / 200,000 PCS</td></tr><tr><td>WOOJIN PLAIMM</td><td>KOREA</td><td>350T</td><td>All-Electric High-Speed</td><td><strong>1</strong></td><td>Large / 100,000 PCS</td></tr><tr><td>SUMITOMO (2-Color)</td><td>JAPAN</td><td>130T</td><td>High-Speed Double-Injection</td><td><strong>2</strong></td><td>Small 2-Color / 400,000 PCS</td></tr><tr><td>SUMITOMO (2-Color)</td><td>JAPAN</td><td>230/280T</td><td>High-Speed Double-Injection</td><td><strong>2</strong></td><td>Med-Large 2-Color / 250,000 PCS</td></tr><tr><td colspan='4'><strong>TOTAL FLEET (incl. 18 Ultra-Thin 0.28t LGP Presses &amp; 20 Med/Large 220T+)</strong></td><td><strong>53 Units</strong></td><td><strong>7,000,000 PCS / Month</strong></td></tr></table><h3>2. In-House Mold Shop CAPA &amp; Secondary Processing</h3><table><tr><th>Program</th><th>Monthly CAPA</th><th>Standard Lead Time &amp; In-House Equipment</th></tr><tr><td>Small Precision Molds</td><td><strong>8 Molds / Month</strong></td><td><strong>16 Days</strong> · High-Speed CNC, CNC EDM, Wire-EDM, Super Drill</td></tr><tr><td>Medium / Large Molds</td><td><strong>4 Molds / Month</strong></td><td><strong>28 Days</strong> · Form/Surface Grinders, Laser Auto-Marking, Ultrasonic Cutter</td></tr><tr><td>China+1 Mold Transfer</td><td>Continuous Intake</td><td><strong>Within 14 Days</strong> of Hai Phong Port clearance to full overhaul &amp; T0/T1 trial</td></tr></table>", "kr": "<h3>1. 제조사 · 형체력별 전동사출기 보유 현황 (총 53대 · 월 CAPA 7,000K PCS)</h3><table><tr><th>제조사</th><th>제조국</th><th>형체력</th><th>사출기 타입</th><th>보유대수</th><th>제품유형 / 월 CAPA</th></tr><tr><td>SUMITOMO (스미토모)</td><td>JAPAN</td><td>130T</td><td>전동식 고속</td><td><strong>9대</strong></td><td>소형 / 1,900,000 PCS</td></tr><tr><td>SUMITOMO (스미토모)</td><td>JAPAN</td><td>180T</td><td>전동식 고속</td><td><strong>20대</strong></td><td>소형 / 2,400,000 PCS</td></tr><tr><td>SUMITOMO (스미토모)</td><td>JAPAN</td><td>220T</td><td>전동식 일반</td><td><strong>4대</strong></td><td>중형 / 500,000 PCS</td></tr><tr><td>SUMITOMO (스미토모)</td><td>JAPAN</td><td>280T</td><td>전동식 고속</td><td><strong>4대</strong></td><td>중형 / 500,000 PCS</td></tr><tr><td>FANUC (화낙)</td><td>JAPAN</td><td>250T</td><td>전동식 고속</td><td><strong>5대</strong></td><td>중형 / 500,000 PCS</td></tr><tr><td>FANUC (화낙)</td><td>JAPAN</td><td>300T</td><td>전동식 일반</td><td><strong>4대</strong></td><td>대형 / 250,000 PCS</td></tr><tr><td>WOOJIN PLAIMM (우진플라임)</td><td>KOREA</td><td>300T</td><td>전동식 고속</td><td><strong>2대</strong></td><td>중·대형 / 200,000 PCS</td></tr><tr><td>WOOJIN PLAIMM (우진플라임)</td><td>KOREA</td><td>350T</td><td>전동식 고속</td><td><strong>1대</strong></td><td>대형 / 100,000 PCS</td></tr><tr><td>SUMITOMO (이색사출)</td><td>JAPAN</td><td>130T</td><td>전동식 고속이색 (2-Color)</td><td><strong>2대</strong></td><td>소형 이색 / 400,000 PCS</td></tr><tr><td>SUMITOMO (이색사출)</td><td>JAPAN</td><td>230/280T</td><td>전동식 고속이색 (2-Color)</td><td><strong>2대</strong></td><td>중·대형 이색 / 250,000 PCS</td></tr><tr><td colspan='4'><strong>합계 (0.28t 초박형 도광판 전용 18대 · 220T+ 중대형 20대 · 고속이색 4대 포함)</strong></td><td><strong>총 53대</strong></td><td><strong>월 7,000,000 PCS (7,000K)</strong></td></tr></table><h3>2. 자체 금형 제작실 (월 12벌) 및 사내 후가공 설비</h3><table><tr><th>금형 구분</th><th>월 제작 CAPA</th><th>리드타임 및 보유 가공·후가공 설비</th></tr><tr><td>소형 정밀 금형</td><td><strong>월 8벌</strong></td><td><strong>16일</strong> · 고속가공기, CNC 방전기, 와이어 커팅기, 슈퍼드릴</td></tr><tr><td>중 · 대형 금형</td><td><strong>월 4벌</strong></td><td><strong>28일</strong> · 성형/평면 연마기, 자동차 레이저 Auto 마킹기, 초음파 커팅기, 인라인 UV 도장</td></tr><tr><td>해외 이관 금형 (China+1)</td><td>상시 수용</td><td>하이퐁항 통관 입고 후 <strong>14일 이내</strong> 오버홀 점검 및 T0/T1 시사출 검증</td></tr></table>", "vn": "<h3>1. Bảng Chi Tiết 53 Máy Ép Điện (Công Suất 7.000.000 SP/Tháng)</h3><table><tr><th>Hãng sản xuất</th><th>Lực kẹp</th><th>Số lượng</th><th>Công suất / Tháng</th></tr><tr><td>SUMITOMO (Nhật Bản)</td><td>130T (9) · 180T (20) · 220T (4) · 280T (4) · Ép 2 màu (4)</td><td><strong>41 máy</strong></td><td>5.950.000 PCS</td></tr><tr><td>FANUC (Nhật Bản)</td><td>250T cao tốc (5) · 300T (4)</td><td><strong>9 máy</strong></td><td>750.000 PCS</td></tr><tr><td>WOOJIN PLAIMM (Hàn Quốc)</td><td>300T cao tốc (2) · 350T cao tốc (1)</td><td><strong>3 máy</strong></td><td>300.000 PCS</td></tr><tr><td><strong>TỔNG CỘNG</strong></td><td>Gồm 18 máy ép nén LGP 0.28t, 20 máy 220T+ &amp; 4 máy ép 2 màu</td><td><strong>53 máy</strong></td><td><strong>7.000.000 PCS/Tháng</strong></td></tr></table><h3>2. Xưởng Khuôn Nội Bộ: 12 Bộ Khuôn Mới / Tháng</h3><p>Khuôn nhỏ: <strong>8 bộ/tháng (16 ngày)</strong> · Khuôn vừa &amp; lớn: <strong>4 bộ/tháng (28 ngày)</strong> · Khuôn chuyển giao quốc tế: ép thử T0/T1 trong 14 ngày.</p>"}}, "pdf3": {"title": {"en": "PDF-03 · In-House Mold Fabrication (12 Molds/Mo · 16–28d) & China+1 Tool Transfer SOP", "kr": "PDF-03 · 사내 금형 제작(월 12벌 · 16~28일) · 해외 금형 이전 SOP & 8+7 PB 카탈로그", "vn": "PDF-03 · Chế Tạo Khuôn Nội Bộ (12 Bộ/Tháng), Chuyển Khuôn & 8+7 SKU PB Sẵn Khuôn"}, "body": {"en": "<h3>1. SK Chemicals ECOZEN® T110G Verified Physical Properties</h3><table><tr><th>Property</th><th>Verified Value</th><th>Engineering Benefit</th></tr><tr><td>Bio-Copolyester Content</td><td><strong>10% Plant Biomass</strong></td><td>BPA / Phthalate / Bisphenol-S Free · Quatest 1 (5/5) food-contact pass</td></tr><tr><td>Light Transmittance / Haze</td><td><strong>86% / &lt; 1.0%</strong></td><td>Glass-like clarity without shattering risk</td></tr><tr><td>Heat Deflection (HDT @0.455MPa)</td><td><strong>99 ℃</strong> (-20℃~100℃ use)</td><td>Dishwasher, freezer &amp; microwave reheating durability + stain resistance</td></tr></table><h3>2. 8 Single SKUs &amp; 7 Export / Corporate Gift Sets (KR Patents 10-2878885 &amp; 10-2742718)</h3><table><tr><th>Single SKU</th><th>Capacity / Size (mm) · Resin</th><th>Set Code</th><th>Composition / Gift Box (mm)</th></tr><tr><td>AL350R</td><td>350ml · 150×111×56 · SK Ecozen®</td><td>AL-4C-1</td><td>AL360C×2 + AL490C×2 · 285×140×135</td></tr><tr><td>AL770R</td><td>770ml · 182×136×69 · SK Ecozen®</td><td>HJ-4-1</td><td>HJ300RS×4 + Tray (PP) · 235×135×102</td></tr><tr><td>AL1400R</td><td>1,400ml · 217×162×83 · SK Ecozen®</td><td>AL-4R-N1</td><td>AL350R×2 + AL770R×2 · 312×188×122</td></tr><tr><td>AL1750R</td><td>1,750ml · 217×162×100 · SK Ecozen®</td><td>AL-4R-N2</td><td>350·770·1400·2600R · 258×196×120</td></tr><tr><td>AL2600R</td><td>2,600ml · 250×187×111 · SK Ecozen®</td><td>AL-6R-1</td><td>AL350R×4 + AL1400R×2 · 335×224×175</td></tr><tr><td>AL360C / 490C</td><td>360 / 490ml · Ø130.5 / Ø146×61.5 · Ecozen®</td><td>AL-10R-N1</td><td>350×4 + 770×4 + 1750×2 · 446×225×288</td></tr><tr><td>HJ300RS</td><td>300ml · 106×58×101 · <strong>BPA-Free PP</strong></td><td>AL-20SET-1</td><td>Ecozen 16P + HJ300RS 4P · 486×382×286</td></tr></table>", "kr": "<h3>1. SK케미칼 ECOZEN® T110G 공식 물성 (TDS)</h3><table><tr><th>물성 항목</th><th>공식 검증 수치</th><th>바이어 · 사용자 이점</th></tr><tr><td>식물 유래 바이오매스</td><td><strong>10% 함유</strong> (Bio-Copolyester)</td><td>BPA·프탈레이트 불검출 · 베트남 Quatest 1 (5/5) 전 항목 적합</td></tr><tr><td>광투과율 / 헤이즈(Haze)</td><td><strong>86% / 1.0% 미만</strong></td><td>유리처럼 맑은 투명도 및 낙하 파손 위험 제로</td></tr><tr><td>열변형 온도 (HDT @0.455MPa)</td><td><strong>99 ℃</strong> (실사용 -20℃~100℃)</td><td>식기세척기·냉동실·전자레인지 데우기 및 김치·강황 변색 저항</td></tr></table><h3>2. 공식 단품 8종 &amp; 수출·특판 세트 7종 (등록특허 제10-2878885호 · 제10-2742718호)</h3><table><tr><th>단품 코드</th><th>용량 · 치수(mm) · 소재</th><th>세트 코드</th><th>구성 내역 · 기프트박스(mm)</th></tr><tr><td>AL350R</td><td>350ml · 150×111×56 · SK Ecozen®</td><td>AL-4C-1</td><td>AL360C×2 + AL490C×2 (4P) · 285×140×135</td></tr><tr><td>AL770R</td><td>770ml · 182×136×69 · SK Ecozen®</td><td>HJ-4-1</td><td>HJ300RS×4 + 트레이 (BPA-Free PP) · 235×135×102</td></tr><tr><td>AL1400R</td><td>1,400ml · 217×162×83 · SK Ecozen®</td><td>AL-4R-N1</td><td>AL350R×2 + AL770R×2 (4P) · 312×188×122</td></tr><tr><td>AL1750R</td><td>1,750ml · 217×162×100 · SK Ecozen®</td><td>AL-4R-N2</td><td>350·770·1400·2600R (4P) · 258×196×120</td></tr><tr><td>AL2600R</td><td>2,600ml · 250×187×111 · SK Ecozen®</td><td>AL-6R-1</td><td>AL350R×4 + AL1400R×2 (6P) · 335×224×175</td></tr><tr><td>AL360C / 490C</td><td>360/490ml · Ø130.5/Ø146×61.5 · Ecozen®</td><td>AL-10R-N1</td><td>350×4 + 770×4 + 1750×2 (10P) · 446×225×288</td></tr><tr><td>HJ300RS</td><td>300ml · 106×58×101 · <strong>식품용 BPA-Free PP</strong></td><td>AL-20SET-1</td><td>에코젠 16P + 양념통 4P (20P) · 486×382×286</td></tr></table>", "vn": "<h3>TDS Nhựa Sinh Học SK Ecozen® T110G &amp; 8 Mã Đơn / 7 Bộ Quà Sẵn Khuôn</h3><p>Hàm lượng sinh khối thực vật 10%, độ truyền sáng 86%, Haze &lt; 1.0%, chịu nhiệt HDT 99℃, không BPA/Phthalate, đạt 5/5 phiếu Quatest 1. Gồm 7 mã hộp kín khí SK Ecozen® (AL350R–AL2600R, AL360C/490C), 1 mã hũ gia vị 1 chạm <strong>HJ300RS bằng nhựa PP nguyên sinh không BPA</strong>, và 7 bộ hộp quà xuất khẩu/công đoàn (AL-4C-1 đến AL-20SET-1).</p>"}}, "pdf4": {"title": {"en": "PDF-04 · 6 Metrology Instruments (Micro-Vu 3D · Topcon BM-7AC) & 4-Part QC Governance", "kr": "PDF-04 · 6대 정밀 계측기(Micro-Vu 3D · 휘도계) 및 5단계/4파트 공정 품질 보증서", "vn": "PDF-04 · 6 Thiết Bị Đo Lường, Quy Trình QC 5 Bước / 4 Bộ Phận & TDS SK Ecozen®"}, "body": {"en": "<h3>1. 6 Optical &amp; Dimensional Metrology Instruments</h3><table><tr><th>System</th><th>Verification Role</th></tr><tr><td>Non-Contact 3D (Micro-Vu)</td><td>3D cavity repeatability &amp; -0.073mm tight assembly tolerance verification</td></tr><tr><td>2D Optical Projector</td><td>First-article inspection (FAI) &amp; periodic XY profile geometry control</td></tr><tr><td><strong>Topcon BM-7AC Luminance Meter</strong></td><td>Optical brightness &amp; uniformity certification for 0.28t automotive/IT LGP light guides</td></tr><tr><td>Vision Imager / Tension / Height Gauge</td><td>Micro-coil winding tension verification, fine gate burr check &amp; flatness gauging</td></tr></table><h3>2. 4 Specialized QC Governance Teams &amp; 5-Stage Gate</h3><table><tr><th>QC Team (PART)</th><th>Core Mandate</th></tr><tr><td>Admin PART (EC Committee)</td><td>Engineering Change (EC) approval, calibration &amp; customer audit governance</td></tr><tr><td>IQC PART</td><td>Pre-production risk review, resin lot verification &amp; drawing revision control</td></tr><tr><td>3D PQC PART</td><td>In-process limit-sample comparison, CTQ/CTP 3D monitoring &amp; 100% screening</td></tr><tr><td>OQC PART</td><td>High-volume outgoing sampling audit, RoHS/Quatest lot traceability &amp; packing release</td></tr></table>", "kr": "<h3>1. 6대 광학 · 3차원 정밀 계측 설비</h3><table><tr><th>보유 측정 설비</th><th>주요 검증 항목 및 정밀도</th></tr><tr><td>비접촉식 3D 측정기 (Micro-Vu)</td><td>다캐비티 3차원 치수 반복성 및 -0.073mm 조립·밀폐 정밀 공차 검증</td></tr><tr><td>2D 광학 측정기</td><td>초도품(FAI) 승인 및 양산 중 주기적 XY 윤곽 치수 관리</td></tr><tr><td><strong>휘도 광학 측정기 (Topcon BM-7AC)</strong></td><td>0.28t 초박형 도광판(LGP) 및 후측방 경고등(BSD) 휘도·광학 균일도 인증</td></tr><tr><td>화상 측정기 · 장력 측정기 · 하이트 게이지</td><td>543㎡ 클린룸 카메라 마이크로 코일 권선 장력, 미세 버(Burr) 및 평탄도 계측</td></tr></table><h3>2. 4개 품질 전담 조직(PART) 및 5단계 출하 게이트</h3><table><tr><th>전담 PART</th><th>핵심 책임 및 5단계 흐름 (사출 → 공정검사 → 전수검사 → 출하샘플링 → 포장)</th></tr><tr><td>관리 PART (EC 위원회)</td><td>설계·공정 변경점(EC) 승인 통제, 계측기 교정 및 글로벌 바이어 오딧 대응</td></tr><tr><td>IQC PART (수입·사전검증)</td><td>양산 전 도면 Rev. 무결성 점검, 사전 Risk 분석 및 원소재 Lot 성적서 대조</td></tr><tr><td>3D PQC PART (공정품질)</td><td>한도 견본 비교 공정검사, CTQ/CTP 3차원 치수 추이 모니터링 및 전수 선별 관리</td></tr><tr><td>OQC PART (출하품질)</td><td>대량 샘플링 출하 검증, 출하검사성적서 발행 및 EC/Lot 이력 추적 봉인</td></tr></table>", "vn": "<h3>6 Thiết Bị Đo Lường &amp; 4 Bộ Phận Kiểm Soát Chất Lượng</h3><p>Trang bị máy đo 3D Micro-Vu (-0.073mm), máy đo 2D, <strong>máy đo độ chói quang học Topcon BM-7AC</strong> cho LGP 0.28t, máy đo ảnh, máy đo lực căng dây cuộn camera và thước đo cao điện tử. Vận hành 5 bước kiểm tra khép kín qua 4 bộ phận: EC Admin · IQC · 3D PQC · OQC.</p>"}}, "pdf5": {"title": {"en": "PDF-05 · Northern Vietnam 500+ FDI Park Corporate Gift Program (100–5,000 Sets · Official VAT)", "kr": "PDF-05 · 북부 500+ 공단 임직원 복지·명절 특판 프로그램 (100~5,000세트 · 정식 VAT)", "vn": "PDF-05 · Chương Trình Quà Tặng 500+ KCN Miền Bắc (100–5.000 Bộ · Hóa Đơn Đỏ VAT)"}, "body": {"en": "<h3>3-Tier Corporate Gift Matrix (100–5,000 Sets · 200k–500k VND)</h3><table><tr><th>Tier</th><th>Volume</th><th>Official Package</th></tr><tr><td>Tier 1 · Welcome</td><td>100–1,000 sets</td><td>AL-4R-N1 / AL-4C-1 / HJ-4-1 (BPA-Free PP) + Custom Corporate Logo Sleeve</td></tr><tr><td>Tier 2 · Family</td><td>300–3,000 sets</td><td>AL-6R-1 (6P) or AL-10R-N1 (10P) Handle Gift Box + Quatest 1 Safety Card</td></tr><tr><td>Tier 3 · VIP Tết</td><td>500–5,000 sets</td><td>AL-20SET-1 (20P Full Flagship) + Not-for-Resale Seal + 90-Min Bac Ninh Direct Pallet Delivery + Official VAT</td></tr></table>", "kr": "<h3>북부 공단 3티어 특판 구성 (100~5,000세트 · 1인당 20만~50만 VND 예산 맞춤)</h3><table><tr><th>등급</th><th>권장 수량</th><th>공식 세트 구성 및 공장 직납 혜택</th></tr><tr><td>1단계 · 실속 웰컴팩</td><td>100~1,000세트</td><td>AL-4R-N1(직사각 4P) · AL-4C-1(원형 4P) · HJ-4-1(양념통 4P · BPA-Free PP) + 기업 로고 슬리브</td></tr><tr><td>2단계 · 명절 패밀리팩</td><td>300~3,000세트</td><td>AL-6R-1(6P) 또는 AL-10R-N1(10P) 손잡이 기프트 박스 + Quatest 1 인증 카드</td></tr><tr><td>3단계 · 프리미엄 Tết팩</td><td>500~5,000세트</td><td>AL-20SET-1(20P 풀세트) + 비매품 전용 각인 + 박닌 본공장 90분 파렛트 직납 + 정식 VAT(Hóa đơn đỏ)</td></tr></table>", "vn": "<h3>3 Gói Quà Tặng Công Đoàn &amp; Doanh Nghiệp FDI (100–5.000 Bộ)</h3><p>Giao thẳng từ nhà máy Bắc Ninh trong 90 phút, in sleeve logo doanh nghiệp, xuất Hóa đơn đỏ VAT &amp; cam kết 4 lớp bảo vệ giá bán lẻ.</p>"}}};
+    window.DF2_SPECS = {"corp": {"tab": {"en": "01 · Corporate & 10-Yr History", "kr": "01 · 법인 제원 · 10년 연혁", "vn": "01 · Pháp Nhân & Lịch Sử"}, "title": {"en": "IMT-VINA Official Corporate Specification & 2016–2026 Track Record", "kr": "IMT-VINA 공식 법인 제원 ($8,650,000) 및 2016–2026 주요 양산 연혁", "vn": "Hồ Sơ Pháp Nhân IMT-VINA ($8.650.000) & Lịch Sử Sản Xuất 2016–2026"}, "body": {"en": "<h3>1. Verified Corporate Profile (Bac Ninh Main Manufacturing Plant)</h3><table><tr><th>Field</th><th>Official Verified Specification</th></tr><tr><td>Legal Entity / MST</td><td><strong>Công ty TNHH IMT-VINA (IMT-VINA CO., LTD.)</strong> · MST 2500636319</td></tr><tr><td>Founded / Paid-in Capital</td><td>2016-01-01 · Paid-in Capital <strong>USD $8,650,000</strong> · Workforce <strong>250 Specialists</strong></td></tr><tr><td>Campus Area</td><td>Land <strong>15,600 ㎡</strong> · Building <strong>5,600 ㎡</strong> (Cleanroom <strong>543 ㎡</strong> · General Production 396 ㎡)</td></tr><tr><td>Google-Verified Address</td><td><strong>IMT-VINA, Lot CN-16, Van Trung Industrial Zone, Nenh Ward, Bac Ninh City, Viet Nam</strong> (Postal Code: <strong>26169</strong>)</td></tr><tr><td>Official Domain &amp; Desk</td><td>https://imt-vina.com · rfq@imt-vina.com · 45 min from Noi Bai Airport / 2 hr from Hai Phong Port</td></tr></table><h3>2. 2016–2026 Precision Manufacturing Milestones</h3><table><tr><th>Period</th><th>Verified Milestone &amp; Tier-1 Supply History</th></tr><tr><td>2016.01 – 2016.10</td><td>Entity established ($8.65M paid-in capital), campus built, <strong>Samsung Electronics (Jun) &amp; LG Electronics (Sep) 2nd-tier vendor approvals</strong>, ISO 9001/14001 certified</td></tr><tr><td>2017.01 – 2017.10</td><td>Fingerprint sensor laser-cutting &amp; Samsung smartphone component mass supply to <strong>INTOPS &amp; Elentec</strong></td></tr><tr><td>2019.06 – 2019.12</td><td><strong>Apple iPhone 7</strong> ultra-thin LGP mass supply &amp; <strong>LG CodeZero A9</strong> vacuum nozzle assembly supply</td></tr><tr><td>2020.01 – 2021.06</td><td><strong>Volkswagen (VW) EV</strong> instrument cluster components &amp; <strong>KT&amp;G</strong> e-cigarette precision housings</td></tr><tr><td>2024.03</td><td><strong>Hyundai &amp; Kia Motors</strong> automotive optical LGP &amp; BSD blind-spot detection interior components</td></tr><tr><td>2025.11</td><td>Expanded <strong>+10 medium/large all-electric presses (250T·300T)</strong> — completing 53-press, 7,000K PCS/mo fleet</td></tr><tr><td>2026.01 – Present</td><td><strong>ALMUS</strong> precision parts/mock-ups &amp; KR-patented (10-2878885 / 10-2742718) SK Ecozen® 1-sec auto-lock line</td></tr></table>", "kr": "<h3>1. 박닌 제조 본공장 공식 법인 제원</h3><table><tr><th>구분</th><th>공식 검증 제원</th></tr><tr><td>법인명 / 사업자번호</td><td><strong>Công ty TNHH IMT-VINA (IMT-VINA CO., LTD.)</strong> · MST 2500636319</td></tr><tr><td>설립일 / 자본금 / 인력</td><td>2016년 1월 1일 설립 · 납입자본금 <strong>USD $8,650,000</strong> · 임직원 <strong>250명</strong></td></tr><tr><td>공장 부지 및 건축 면적</td><td>토지 <strong>15,600 ㎡</strong> · 건물 <strong>5,600 ㎡</strong> (전용 클린룸 <strong>543 ㎡[164평]</strong> · 일반 현장 396 ㎡[120평])</td></tr><tr><td>구글 공식 주소 · 우편번호</td><td><strong>IMT-VINA, Lot CN-16, Van Trung Industrial Zone, Nenh Ward, Bac Ninh City, Viet Nam (Code: 26169)</strong></td></tr><tr><td>공식 도메인 · 물류 입지</td><td>https://imt-vina.com · rfq@imt-vina.com · 노이바이 국제공항 45분 · 하이퐁항 2시간</td></tr></table><h3>2. 2016–2026 주요 연혁 및 글로벌 공급 이력</h3><table><tr><th>연도</th><th>주요 인증 · 증설 · 양산 공급 이력</th></tr><tr><td>2016.01 – 2016.10</td><td>베트남 법인 설립(자본금 $865만) · 자가 공장 준공 · <strong>삼성전자(06월)·LG전자(09월) 2차 벤더 승인</strong> · ISO 9001/14001 인증</td></tr><tr><td>2017.01 – 2017.10</td><td>지문인식 부품 레이저 커팅 · <strong>인탑스(INTOPS) 및 이랜텍(Elentec)</strong> 삼성 스마트폰 정밀 사출부품 양산 공급</td></tr><tr><td>2019.06 – 2019.12</td><td><strong>Apple iPhone 7</strong> 초박형 도광판(LGP) 양산 공급 · <strong>LG 코드제로 A9</strong> 흡입기 부품 양산 공급</td></tr><tr><td>2020.01 – 2021.06</td><td><strong>폭스바겐(VW) 전기차</strong> 계기판 부품(2020.01) 및 <strong>KT&amp;G 전자담배</strong> 정밀 외장 부품(2021.06) 양산</td></tr><tr><td>2024.03</td><td><strong>현대 · 기아 자동차</strong> 차량용 광학 도광판(LGP) 및 후측방 경고등(BSD) 내장 부품 양산 공급</td></tr><tr><td>2025.11</td><td><strong>중·대형 전동사출기 10대(250T·300T) 추가 증설</strong> — 총 53대 · 월 7,000,000개 양산 체제 구축</td></tr><tr><td>2026.01 – 현재</td><td><strong>알머스(ALMUS)</strong> 부품·목업 공급 및 대한민국 등록특허 2건 완료 SK Ecozen® 오토락 밀폐용기 자체 양산·수출</td></tr></table>", "vn": "<h3>1. Thông Tin Pháp Nhân Nhà Máy Bắc Ninh</h3><table><tr><th>Hạng mục</th><th>Thông số xác thực</th></tr><tr><td>Pháp nhân / MST</td><td><strong>Công ty TNHH IMT-VINA</strong> · MST 2500636319</td></tr><tr><td>Thành lập / Vốn / Nhân sự</td><td>01/01/2016 · Vốn điều lệ <strong>USD $8,650,000</strong> · <strong>250 nhân sự</strong></td></tr><tr><td>Quy mô nhà máy</td><td>Đất <strong>15.600 ㎡</strong> · Xưởng <strong>5.600 ㎡</strong> (Phòng sạch <strong>543 ㎡</strong>)</td></tr><tr><td>Địa chỉ Google Maps</td><td><strong>IMT-VINA, Lot CN-16, Van Trung Industrial Zone, Nenh Ward, Bac Ninh City, Viet Nam (Code: 26169)</strong></td></tr></table><h3>2. Cột Mốc Sản Xuất 2016–2026</h3><p>2016: Đạt Vendor cấp 2 Samsung &amp; LG, ISO 9001/14001 · 2017: Cung ứng linh kiện Samsung cho INTOPS &amp; Elentec · 2019: LGP Apple iPhone 7 &amp; LG CodeZero A9 · 2020–2021: Cụm đồng hồ xe điện VW &amp; KT&amp;G · 2024: LGP/BSD ô tô Hyundai &amp; Kia · 2025.11: Mở rộng thêm 10 máy ép 250T–300T (tổng 53 máy, 7.000K SP/tháng) · 2026: Cung ứng ALMUS &amp; hộp SK Ecozen® bằng sáng chế.</p>"}}, "capa": {"tab": {"en": "02 · 53 Presses & 12 Molds/Mo", "kr": "02 · 53대 사출기 · 금형 CAPA", "vn": "02 · 53 Máy Ép & 12 Khuôn/Tháng"}, "title": {"en": "53 All-Electric Injection Presses (7,000K PCS/Mo) & In-House Tooling CAPA (12 Molds/Mo)", "kr": "전동사출기 53대 호기별 톤수 · 월 7,000K 생산 CAPA 및 사내 금형 제작 제원", "vn": "Bảng Công Suất 53 Máy Ép Điện (7.000K SP/Tháng) & Xưởng Khuôn Nội Bộ (12 Bộ/Tháng)"}, "body": {"en": "<h3>1. All-Electric Injection Fleet Breakdown (53 Units · 7,000,000 PCS/Month)</h3><table><tr><th>Maker</th><th>Origin</th><th>Clamping Force</th><th>Machine Type</th><th>Units</th><th>Class / Monthly CAPA</th></tr><tr><td>SUMITOMO</td><td>JAPAN</td><td>130T</td><td>All-Electric High-Speed</td><td><strong>9</strong></td><td>Small / 1,900,000 PCS</td></tr><tr><td>SUMITOMO</td><td>JAPAN</td><td>180T</td><td>All-Electric High-Speed</td><td><strong>20</strong></td><td>Small / 2,400,000 PCS</td></tr><tr><td>SUMITOMO</td><td>JAPAN</td><td>220T</td><td>All-Electric Standard</td><td><strong>4</strong></td><td>Medium / 500,000 PCS</td></tr><tr><td>SUMITOMO</td><td>JAPAN</td><td>280T</td><td>All-Electric High-Speed</td><td><strong>4</strong></td><td>Medium / 500,000 PCS</td></tr><tr><td>FANUC</td><td>JAPAN</td><td>250T</td><td>All-Electric High-Speed</td><td><strong>5</strong></td><td>Medium / 500,000 PCS</td></tr><tr><td>FANUC</td><td>JAPAN</td><td>300T</td><td>All-Electric Standard</td><td><strong>4</strong></td><td>Large / 250,000 PCS</td></tr><tr><td>WOOJIN PLAIMM</td><td>KOREA</td><td>300T</td><td>All-Electric High-Speed</td><td><strong>2</strong></td><td>Med-Large / 200,000 PCS</td></tr><tr><td>WOOJIN PLAIMM</td><td>KOREA</td><td>350T</td><td>All-Electric High-Speed</td><td><strong>1</strong></td><td>Large / 100,000 PCS</td></tr><tr><td>SUMITOMO (2-Color)</td><td>JAPAN</td><td>130T</td><td>High-Speed Double-Injection</td><td><strong>2</strong></td><td>Small 2-Color / 400,000 PCS</td></tr><tr><td>SUMITOMO (2-Color)</td><td>JAPAN</td><td>230/280T</td><td>High-Speed Double-Injection</td><td><strong>2</strong></td><td>Med-Large 2-Color / 250,000 PCS</td></tr><tr><td colspan='4'><strong>TOTAL FLEET (incl. 18 Ultra-Thin 0.28t LGP Presses &amp; 20 Med/Large 220T+)</strong></td><td><strong>53 Units</strong></td><td><strong>7,000,000 PCS / Month</strong></td></tr></table><h3>2. In-House Mold Shop CAPA &amp; Secondary Processing</h3><table><tr><th>Program</th><th>Monthly CAPA</th><th>Standard Lead Time &amp; In-House Equipment</th></tr><tr><td>Small Precision Molds</td><td><strong>8 Molds / Month</strong></td><td><strong>16 Days</strong> · High-Speed CNC, CNC EDM, Wire-EDM, Super Drill</td></tr><tr><td>Medium / Large Molds</td><td><strong>4 Molds / Month</strong></td><td><strong>28 Days</strong> · Form/Surface Grinders, Laser Auto-Marking, Ultrasonic Cutter</td></tr><tr><td>China+1 Mold Transfer</td><td>Continuous Intake</td><td><strong>Within 14 Days</strong> of Hai Phong Port clearance to full overhaul &amp; T0/T1 trial</td></tr></table>", "kr": "<h3>1. 제조사 · 형체력별 전동사출기 보유 현황 (총 53대 · 월 CAPA 7,000K PCS)</h3><table><tr><th>제조사</th><th>제조국</th><th>형체력</th><th>사출기 타입</th><th>보유대수</th><th>제품유형 / 월 CAPA</th></tr><tr><td>SUMITOMO (스미토모)</td><td>JAPAN</td><td>130T</td><td>전동식 고속</td><td><strong>9대</strong></td><td>소형 / 1,900,000 PCS</td></tr><tr><td>SUMITOMO (스미토모)</td><td>JAPAN</td><td>180T</td><td>전동식 고속</td><td><strong>20대</strong></td><td>소형 / 2,400,000 PCS</td></tr><tr><td>SUMITOMO (스미토모)</td><td>JAPAN</td><td>220T</td><td>전동식 일반</td><td><strong>4대</strong></td><td>중형 / 500,000 PCS</td></tr><tr><td>SUMITOMO (스미토모)</td><td>JAPAN</td><td>280T</td><td>전동식 고속</td><td><strong>4대</strong></td><td>중형 / 500,000 PCS</td></tr><tr><td>FANUC (화낙)</td><td>JAPAN</td><td>250T</td><td>전동식 고속</td><td><strong>5대</strong></td><td>중형 / 500,000 PCS</td></tr><tr><td>FANUC (화낙)</td><td>JAPAN</td><td>300T</td><td>전동식 일반</td><td><strong>4대</strong></td><td>대형 / 250,000 PCS</td></tr><tr><td>WOOJIN PLAIMM (우진플라임)</td><td>KOREA</td><td>300T</td><td>전동식 고속</td><td><strong>2대</strong></td><td>중·대형 / 200,000 PCS</td></tr><tr><td>WOOJIN PLAIMM (우진플라임)</td><td>KOREA</td><td>350T</td><td>전동식 고속</td><td><strong>1대</strong></td><td>대형 / 100,000 PCS</td></tr><tr><td>SUMITOMO (이색사출)</td><td>JAPAN</td><td>130T</td><td>전동식 고속이색 (2-Color)</td><td><strong>2대</strong></td><td>소형 이색 / 400,000 PCS</td></tr><tr><td>SUMITOMO (이색사출)</td><td>JAPAN</td><td>230/280T</td><td>전동식 고속이색 (2-Color)</td><td><strong>2대</strong></td><td>중·대형 이색 / 250,000 PCS</td></tr><tr><td colspan='4'><strong>합계 (0.28t 초박형 도광판 전용 18대 · 220T+ 중대형 20대 · 고속이색 4대 포함)</strong></td><td><strong>총 53대</strong></td><td><strong>월 7,000,000 PCS (7,000K)</strong></td></tr></table><h3>2. 자체 금형 제작실 (월 12벌) 및 사내 후가공 설비</h3><table><tr><th>금형 구분</th><th>월 제작 CAPA</th><th>리드타임 및 보유 가공·후가공 설비</th></tr><tr><td>소형 정밀 금형</td><td><strong>월 8벌</strong></td><td><strong>16일</strong> · 고속가공기, CNC 방전기, 와이어 커팅기, 슈퍼드릴</td></tr><tr><td>중 · 대형 금형</td><td><strong>월 4벌</strong></td><td><strong>28일</strong> · 성형/평면 연마기, 자동차 레이저 Auto 마킹기, 초음파 커팅기, 인라인 UV 도장</td></tr><tr><td>해외 이관 금형 (China+1)</td><td>상시 수용</td><td>하이퐁항 통관 입고 후 <strong>14일 이내</strong> 오버홀 점검 및 T0/T1 시사출 검증</td></tr></table>", "vn": "<h3>1. Bảng Chi Tiết 53 Máy Ép Điện (Công Suất 7.000.000 SP/Tháng)</h3><table><tr><th>Hãng sản xuất</th><th>Lực kẹp</th><th>Số lượng</th><th>Công suất / Tháng</th></tr><tr><td>SUMITOMO (Nhật Bản)</td><td>130T (9) · 180T (20) · 220T (4) · 280T (4) · Ép 2 màu (4)</td><td><strong>41 máy</strong></td><td>5.950.000 PCS</td></tr><tr><td>FANUC (Nhật Bản)</td><td>250T cao tốc (5) · 300T (4)</td><td><strong>9 máy</strong></td><td>750.000 PCS</td></tr><tr><td>WOOJIN PLAIMM (Hàn Quốc)</td><td>300T cao tốc (2) · 350T cao tốc (1)</td><td><strong>3 máy</strong></td><td>300.000 PCS</td></tr><tr><td><strong>TỔNG CỘNG</strong></td><td>Gồm 18 máy ép nén LGP 0.28t, 20 máy 220T+ &amp; 4 máy ép 2 màu</td><td><strong>53 máy</strong></td><td><strong>7.000.000 PCS/Tháng</strong></td></tr></table><h3>2. Xưởng Khuôn Nội Bộ: 12 Bộ Khuôn Mới / Tháng</h3><p>Khuôn nhỏ: <strong>8 bộ/tháng (16 ngày)</strong> · Khuôn vừa &amp; lớn: <strong>4 bộ/tháng (28 ngày)</strong> · Khuôn chuyển giao quốc tế: ép thử T0/T1 trong 14 ngày.</p>"}}, "qc": {"tab": {"en": "03 · 6 Metrology & 4-Part QC", "kr": "03 · 6대 계측기 · 4파트 QC", "vn": "03 · 6 Máy Đo & 4 Bộ Phận QC"}, "title": {"en": "6 Precision Metrology Systems, 5-Stage Line Flow & 4-Part Quality Governance", "kr": "6대 광학·3차원 정밀 계측 설비 및 5단계 공정 · 4개 PART 품질 보증 체계", "vn": "6 Hệ Thống Đo Lường Quang Học/3D, Quy Trình 5 Bước & 4 Bộ Phận QC"}, "body": {"en": "<h3>1. 6 Optical &amp; Dimensional Metrology Instruments</h3><table><tr><th>System</th><th>Verification Role</th></tr><tr><td>Non-Contact 3D (Micro-Vu)</td><td>3D cavity repeatability &amp; -0.073mm tight assembly tolerance verification</td></tr><tr><td>2D Optical Projector</td><td>First-article inspection (FAI) &amp; periodic XY profile geometry control</td></tr><tr><td><strong>Topcon BM-7AC Luminance Meter</strong></td><td>Optical brightness &amp; uniformity certification for 0.28t automotive/IT LGP light guides</td></tr><tr><td>Vision Imager / Tension / Height Gauge</td><td>Micro-coil winding tension verification, fine gate burr check &amp; flatness gauging</td></tr></table><h3>2. 4 Specialized QC Governance Teams &amp; 5-Stage Gate</h3><table><tr><th>QC Team (PART)</th><th>Core Mandate</th></tr><tr><td>Admin PART (EC Committee)</td><td>Engineering Change (EC) approval, calibration &amp; customer audit governance</td></tr><tr><td>IQC PART</td><td>Pre-production risk review, resin lot verification &amp; drawing revision control</td></tr><tr><td>3D PQC PART</td><td>In-process limit-sample comparison, CTQ/CTP 3D monitoring &amp; 100% screening</td></tr><tr><td>OQC PART</td><td>High-volume outgoing sampling audit, RoHS/Quatest lot traceability &amp; packing release</td></tr></table>", "kr": "<h3>1. 6대 광학 · 3차원 정밀 계측 설비</h3><table><tr><th>보유 측정 설비</th><th>주요 검증 항목 및 정밀도</th></tr><tr><td>비접촉식 3D 측정기 (Micro-Vu)</td><td>다캐비티 3차원 치수 반복성 및 -0.073mm 조립·밀폐 정밀 공차 검증</td></tr><tr><td>2D 광학 측정기</td><td>초도품(FAI) 승인 및 양산 중 주기적 XY 윤곽 치수 관리</td></tr><tr><td><strong>휘도 광학 측정기 (Topcon BM-7AC)</strong></td><td>0.28t 초박형 도광판(LGP) 및 후측방 경고등(BSD) 휘도·광학 균일도 인증</td></tr><tr><td>화상 측정기 · 장력 측정기 · 하이트 게이지</td><td>543㎡ 클린룸 카메라 마이크로 코일 권선 장력, 미세 버(Burr) 및 평탄도 계측</td></tr></table><h3>2. 4개 품질 전담 조직(PART) 및 5단계 출하 게이트</h3><table><tr><th>전담 PART</th><th>핵심 책임 및 5단계 흐름 (사출 → 공정검사 → 전수검사 → 출하샘플링 → 포장)</th></tr><tr><td>관리 PART (EC 위원회)</td><td>설계·공정 변경점(EC) 승인 통제, 계측기 교정 및 글로벌 바이어 오딧 대응</td></tr><tr><td>IQC PART (수입·사전검증)</td><td>양산 전 도면 Rev. 무결성 점검, 사전 Risk 분석 및 원소재 Lot 성적서 대조</td></tr><tr><td>3D PQC PART (공정품질)</td><td>한도 견본 비교 공정검사, CTQ/CTP 3차원 치수 추이 모니터링 및 전수 선별 관리</td></tr><tr><td>OQC PART (출하품질)</td><td>대량 샘플링 출하 검증, 출하검사성적서 발행 및 EC/Lot 이력 추적 봉인</td></tr></table>", "vn": "<h3>6 Thiết Bị Đo Lường &amp; 4 Bộ Phận Kiểm Soát Chất Lượng</h3><p>Trang bị máy đo 3D Micro-Vu (-0.073mm), máy đo 2D, <strong>máy đo độ chói quang học Topcon BM-7AC</strong> cho LGP 0.28t, máy đo ảnh, máy đo lực căng dây cuộn camera và thước đo cao điện tử. Vận hành 5 bước kiểm tra khép kín qua 4 bộ phận: EC Admin · IQC · 3D PQC · OQC.</p>"}}, "pb": {"tab": {"en": "04 · SK Ecozen TDS & 8+7 SKUs", "kr": "04 · 에코젠 물성 · 8단품/7세트", "vn": "04 · TDS Ecozen & 8+7 Mã PB"}, "title": {"en": "SK Chemicals ECOZEN® T110G Official TDS & Zero-Tooling 8 Single / 7 Gift Set Specifications", "kr": "SK케미칼 ECOZEN® T110G 공식 물성표(TDS) 및 금형비 0원 8단품 · 7세트 정밀 규격표", "vn": "Thông Số SK Chemicals ECOZEN® T110G & Quy Cách 8 Mã Đơn / 7 Bộ Quà Sẵn Khuôn"}, "body": {"en": "<h3>1. SK Chemicals ECOZEN® T110G Verified Physical Properties</h3><table><tr><th>Property</th><th>Verified Value</th><th>Engineering Benefit</th></tr><tr><td>Bio-Copolyester Content</td><td><strong>10% Plant Biomass</strong></td><td>BPA / Phthalate / Bisphenol-S Free · Quatest 1 (5/5) food-contact pass</td></tr><tr><td>Light Transmittance / Haze</td><td><strong>86% / &lt; 1.0%</strong></td><td>Glass-like clarity without shattering risk</td></tr><tr><td>Heat Deflection (HDT @0.455MPa)</td><td><strong>99 ℃</strong> (-20℃~100℃ use)</td><td>Dishwasher, freezer &amp; microwave reheating durability + stain resistance</td></tr></table><h3>2. 8 Single SKUs &amp; 7 Export / Corporate Gift Sets (KR Patents 10-2878885 &amp; 10-2742718)</h3><table><tr><th>Single SKU</th><th>Capacity / Size (mm) · Resin</th><th>Set Code</th><th>Composition / Gift Box (mm)</th></tr><tr><td>AL350R</td><td>350ml · 150×111×56 · SK Ecozen®</td><td>AL-4C-1</td><td>AL360C×2 + AL490C×2 · 285×140×135</td></tr><tr><td>AL770R</td><td>770ml · 182×136×69 · SK Ecozen®</td><td>HJ-4-1</td><td>HJ300RS×4 + Tray (PP) · 235×135×102</td></tr><tr><td>AL1400R</td><td>1,400ml · 217×162×83 · SK Ecozen®</td><td>AL-4R-N1</td><td>AL350R×2 + AL770R×2 · 312×188×122</td></tr><tr><td>AL1750R</td><td>1,750ml · 217×162×100 · SK Ecozen®</td><td>AL-4R-N2</td><td>350·770·1400·2600R · 258×196×120</td></tr><tr><td>AL2600R</td><td>2,600ml · 250×187×111 · SK Ecozen®</td><td>AL-6R-1</td><td>AL350R×4 + AL1400R×2 · 335×224×175</td></tr><tr><td>AL360C / 490C</td><td>360 / 490ml · Ø130.5 / Ø146×61.5 · Ecozen®</td><td>AL-10R-N1</td><td>350×4 + 770×4 + 1750×2 · 446×225×288</td></tr><tr><td>HJ300RS</td><td>300ml · 106×58×101 · <strong>BPA-Free PP</strong></td><td>AL-20SET-1</td><td>Ecozen 16P + HJ300RS 4P · 486×382×286</td></tr></table>", "kr": "<h3>1. SK케미칼 ECOZEN® T110G 공식 물성 (TDS)</h3><table><tr><th>물성 항목</th><th>공식 검증 수치</th><th>바이어 · 사용자 이점</th></tr><tr><td>식물 유래 바이오매스</td><td><strong>10% 함유</strong> (Bio-Copolyester)</td><td>BPA·프탈레이트 불검출 · 베트남 Quatest 1 (5/5) 전 항목 적합</td></tr><tr><td>광투과율 / 헤이즈(Haze)</td><td><strong>86% / 1.0% 미만</strong></td><td>유리처럼 맑은 투명도 및 낙하 파손 위험 제로</td></tr><tr><td>열변형 온도 (HDT @0.455MPa)</td><td><strong>99 ℃</strong> (실사용 -20℃~100℃)</td><td>식기세척기·냉동실·전자레인지 데우기 및 김치·강황 변색 저항</td></tr></table><h3>2. 공식 단품 8종 &amp; 수출·특판 세트 7종 (등록특허 제10-2878885호 · 제10-2742718호)</h3><table><tr><th>단품 코드</th><th>용량 · 치수(mm) · 소재</th><th>세트 코드</th><th>구성 내역 · 기프트박스(mm)</th></tr><tr><td>AL350R</td><td>350ml · 150×111×56 · SK Ecozen®</td><td>AL-4C-1</td><td>AL360C×2 + AL490C×2 (4P) · 285×140×135</td></tr><tr><td>AL770R</td><td>770ml · 182×136×69 · SK Ecozen®</td><td>HJ-4-1</td><td>HJ300RS×4 + 트레이 (BPA-Free PP) · 235×135×102</td></tr><tr><td>AL1400R</td><td>1,400ml · 217×162×83 · SK Ecozen®</td><td>AL-4R-N1</td><td>AL350R×2 + AL770R×2 (4P) · 312×188×122</td></tr><tr><td>AL1750R</td><td>1,750ml · 217×162×100 · SK Ecozen®</td><td>AL-4R-N2</td><td>350·770·1400·2600R (4P) · 258×196×120</td></tr><tr><td>AL2600R</td><td>2,600ml · 250×187×111 · SK Ecozen®</td><td>AL-6R-1</td><td>AL350R×4 + AL1400R×2 (6P) · 335×224×175</td></tr><tr><td>AL360C / 490C</td><td>360/490ml · Ø130.5/Ø146×61.5 · Ecozen®</td><td>AL-10R-N1</td><td>350×4 + 770×4 + 1750×2 (10P) · 446×225×288</td></tr><tr><td>HJ300RS</td><td>300ml · 106×58×101 · <strong>식품용 BPA-Free PP</strong></td><td>AL-20SET-1</td><td>에코젠 16P + 양념통 4P (20P) · 486×382×286</td></tr></table>", "vn": "<h3>TDS Nhựa Sinh Học SK Ecozen® T110G &amp; 8 Mã Đơn / 7 Bộ Quà Sẵn Khuôn</h3><p>Hàm lượng sinh khối thực vật 10%, độ truyền sáng 86%, Haze &lt; 1.0%, chịu nhiệt HDT 99℃, không BPA/Phthalate, đạt 5/5 phiếu Quatest 1. Gồm 7 mã hộp kín khí SK Ecozen® (AL350R–AL2600R, AL360C/490C), 1 mã hũ gia vị 1 chạm <strong>HJ300RS bằng nhựa PP nguyên sinh không BPA</strong>, và 7 bộ hộp quà xuất khẩu/công đoàn (AL-4C-1 đến AL-20SET-1).</p>"}}};
+    (function () {
+        var LANG_KEY = 'imtvina_editorial_tech_lang';
+        var currentLang = 'kr';
+        var activeSpecKey = null;
+
+        function showToast(msg) {
+            var el = document.getElementById('df2-toast');
+            if (el) {
+                el.textContent = msg;
+                el.style.display = 'block';
+                setTimeout(function () { el.style.display = 'none'; }, 2600);
+            }
+        }
+
+        window.toggleSiteMenu = function () {
+            var m = document.getElementById('site-nav-menu');
+            if (m) m.classList.toggle('open');
+        };
+
+        window.closeSiteMenu = function () {
+            var m = document.getElementById('site-nav-menu');
+            if (m) m.classList.remove('open');
+        };
+
+        function syncModalTabs() {
+            document.querySelectorAll('[data-spec-key]').forEach(function (btn) {
+                var k = btn.getAttribute('data-spec-key');
+                var s = window.DF2_SPECS && window.DF2_SPECS[k];
+                if (s) btn.textContent = s.tab[currentLang] || s.tab.kr;
+                btn.classList.toggle('active', k === activeSpecKey);
+            });
+        }
+
+        window.openSpecModal = function (key) {
+            var s = window.DF2_SPECS && window.DF2_SPECS[key];
+            if (!s) return;
+            activeSpecKey = key;
+            document.getElementById('spec-modal-tabs').style.display = 'flex';
+            syncModalTabs();
+            document.getElementById('dos-title').textContent = s.title[currentLang] || s.title.kr;
+            document.getElementById('dos-body').innerHTML = s.body[currentLang] || s.body.kr;
+            document.getElementById('dos-modal').classList.add('open');
+        };
+
+        window.openDf2Dossier = function (key) {
+            var d = window.DF2_DOSSIERS && window.DF2_DOSSIERS[key];
+            if (!d) return;
+            activeSpecKey = null;
+            document.getElementById('spec-modal-tabs').style.display = 'none';
+            document.getElementById('dos-title').textContent = d.title[currentLang] || d.title.kr;
+            document.getElementById('dos-body').innerHTML = d.body[currentLang] || d.body.kr;
+            document.getElementById('dos-modal').classList.add('open');
+        };
+
+        window.closeDf2Dossier = function () {
+            document.getElementById('dos-modal').classList.remove('open');
+        };
+
+        window.applyLang = function (lang) {
+            currentLang = (lang === 'en' || lang === 'vn' || lang === 'kr') ? lang : 'kr';
+            try { localStorage.setItem(LANG_KEY, currentLang); } catch (e) {}
+            document.documentElement.lang = (currentLang === 'kr') ? 'ko' : (currentLang === 'vn' ? 'vi' : 'en');
+            document.querySelectorAll('.lang-switch-btn').forEach(function (btn) {
+                btn.classList.toggle('active', btn.getAttribute('data-set-lang') === currentLang);
+            });
+            document.querySelectorAll('[data-' + currentLang + ']').forEach(function (el) {
+                el.innerHTML = el.getAttribute('data-' + currentLang);
+            });
+            document.querySelectorAll('[data-ph-' + currentLang + ']').forEach(function (el) {
+                el.placeholder = el.getAttribute('data-ph-' + currentLang);
+            });
+            syncModalTabs();
+        };
+
+        window.copyDf2PassUrl = function () {
+            var url = window.location.href.split('#')[0];
+            if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url);
+            showToast(currentLang === 'en'
+                ? 'IMT-VINA Digital Spec Pass URL copied.'
+                : (currentLang === 'vn' ? 'Đã sao chép đường dẫn Hồ sơ IMT-VINA.' : 'IMT-VINA 디지털 스펙 패스 주소가 복사되었습니다.'));
+        };
+
+        window.copyDf2Address = function () {
+            var addr = 'IMT-VINA Lot CN-16, Van Trung Industrial Zone, Nenh Ward, Bac Ninh City, Viet Nam (Postal Code: 26169)';
+            if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(addr);
+            showToast(currentLang === 'en'
+                ? 'Official Google-verified address (Code 26169) copied.'
+                : (currentLang === 'vn' ? 'Đã sao chép địa chỉ nhà máy Bắc Ninh (Code 26169).' : '구글 지도 공식 주소 + 우편번호(26169)가 복사되었습니다.'));
+        };
+
+        // Interactive Hero / Feature Scene Switcher support
+        window.switchHeroScene = function (idx) {
+            document.querySelectorAll('[data-hero-slide]').forEach(function (el, i) {
+                el.classList.toggle('active', i === idx);
+            });
+            document.querySelectorAll('[data-hero-btn]').forEach(function (btn, i) {
+                btn.classList.toggle('active', i === idx);
+            });
+        };
+
+        // Interactive Row-to-Photo Preview support (Editorial Tech site)
+        window.switchEngRow = function (idx) {
+            document.querySelectorAll('[data-eng-row]').forEach(function (el, i) {
+                el.classList.toggle('active', i === idx);
+            });
+            document.querySelectorAll('[data-eng-pane]').forEach(function (el, i) {
+                el.classList.toggle('active', i === idx);
+            });
+        };
+
+        // Interactive Product Category Filter (pure vanilla JS, zero layout jump)
+        window.filterWorks = function (cat, btn) {
+            document.querySelectorAll('[data-work-filter]').forEach(function (b) {
+                b.classList.toggle('active', b === btn);
+            });
+            document.querySelectorAll('[data-work-cat]').forEach(function (card) {
+                var c = card.getAttribute('data-work-cat');
+                card.style.display = (cat === '*' || c === cat) ? '' : 'none';
+            });
+        };
+
+        try {
+            var urlLang = new URLSearchParams(window.location.search).get('lang');
+            currentLang = urlLang || localStorage.getItem(LANG_KEY) || 'kr';
+        } catch (e) {}
+        applyLang(currentLang);
+
+        var rfqForm = document.getElementById('rfq-form');
+        if (rfqForm) {
+            rfqForm.addEventListener('submit', function (e) {
+                e.preventDefault();
+                var comp = (document.getElementById('rfq-company').value || '').trim();
+                var email = (document.getElementById('rfq-email').value || '').trim().toLowerCase();
+                var trkSel = document.getElementById('rfq-track');
+                var trkTxt = trkSel.options[trkSel.selectedIndex].text;
+                var moq = document.getElementById('rfq-moq').value;
+                var note = (document.getElementById('rfq-note').value || '').trim();
+                var nda = document.getElementById('rfq-nda').checked;
+                var box = document.getElementById('rfq-feedback');
+                var freeDomains = ['gmail.com', 'naver.com', 'yahoo.com', 'daum.net', 'hanmail.net', 'hotmail.com'];
+                var isFreeMail = freeDomains.some(function (d) { return email.endsWith('@' + d); });
+
+                box.style.display = 'block';
+                if (!comp || !email) {
+                    box.className = 'rfq-alert-box warn';
+                    box.textContent = currentLang === 'en'
+                        ? 'Please enter both Company Name and Corporate Email.'
+                        : (currentLang === 'vn' ? 'Vui lòng nhập Tên công ty và Email doanh nghiệp.' : '법인명과 회사 공식 이메일을 모두 입력해 주세요.');
+                    return;
+                }
+                if (moq === 'under' || isFreeMail) {
+                    box.className = 'rfq-alert-box warn';
+                    box.innerHTML = currentLang === 'kr'
+                        ? '<strong>[사전 자동 필터 안내]</strong> 500개 미만 소량 OEM 또는 일반 개인 웹메일(Gmail/Naver 등) 문의는 금형·품질 엔지니어 직통 배정에서 자동 제외됩니다. 법인 공식 도메인 이메일과 양산 물량(공단 특판은 100세트+)으로 접수해 주세요.'
+                        : (currentLang === 'vn'
+                            ? '<strong>[Thông báo Sàng lọc Tự động]</strong> Đơn OEM dưới 500 cái hoặc email cá nhân không chuyển thẳng tới kỹ sư khuôn mẫu. Vui lòng dùng email công ty và sản lượng đạt MOQ.'
+                            : '<strong>[Auto-Filter Notice]</strong> Trials under 500 pcs or personal webmail leads are held from direct tooling engineering escalation. Please submit with a corporate email domain and production volume.');
+                    return;
+                }
+
+                var brief = [
+                    '=== IMT-VINA PRE-QUALIFIED B2B ENGINEERING BRIEF (imt-vina.com) ===',
+                    'Company     : ' + comp,
+                    'Corp Email  : ' + email,
+                    'Program     : ' + trkTxt,
+                    'Volume Tier : ' + moq.toUpperCase(),
+                    '24h NDA     : ' + (nda ? 'REQUESTED PRIOR TO 3D STEP/IGS TRANSFER' : 'Standard'),
+                    'Spec / Note : ' + (note || '48h DFM & Bac Ninh plant audit requested'),
+                    'Plant Addr  : IMT-VINA Lot CN-16, Van Trung IZ, Nenh Ward, Bac Ninh City, Viet Nam (26169)',
+                    'Direct Desk : rfq@imt-vina.com'
+                ].join('\n');
+
+                box.className = 'rfq-alert-box';
+                var head = currentLang === 'en'
+                    ? '<strong>[B2B Qualification Passed · 24h NDA &amp; 48h DFM Ready]</strong> Official domain desk (<code>rfq@imt-vina.com</code>) receives this structured brief:'
+                    : (currentLang === 'vn'
+                        ? '<strong>[Đạt Điều Kiện B2B · Kích Hoạt NDA 24h &amp; DFM 48h]</strong> Hồ sơ kỹ thuật gửi tới <code>rfq@imt-vina.com</code>:'
+                        : '<strong>[법인 적격 검증 완료 · 24h 상호 NDA &amp; 48h DFM 브리프 생성]</strong> 공식 메일(<code>rfq@imt-vina.com</code>) 연동 즉시 아래 기술 브리프가 직통 전달됩니다:');
+                box.innerHTML = head + '<div class="rfq-brief-pre">' + brief.replace(/</g, '&lt;') + '</div>';
+            });
+        }
+    })();
+    </script>
+
+</body>
+</html>
