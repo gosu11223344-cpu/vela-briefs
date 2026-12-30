@@ -1,0 +1,1281 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>1-TOP Brand CI · BI Master Guideline Book (6대 공식 스타일 · SVG/PNG 다운로드)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: #F1F5F9; color: #0F172A; font-size: 15px; line-height: 1.6;
+  font-family: 'Pretendard Variable', 'Plus Jakarta Sans', 'Be Vietnam Pro', sans-serif;
+  word-break: keep-all;
+}
+a { color: inherit; text-decoration: none; }
+
+/* Hero Cover */
+.cibi-hero {
+  background: linear-gradient(125deg, #071318 0%, #00464A 58%, #0F172A 100%);
+  color: #FFFFFF; padding: 44px 28px 38px; border-bottom: 4px solid #10B981;
+}
+.cibi-hero-in { max-width: 1380px; margin: 0 auto; display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; }
+.cibi-eyebrow { color: #6EE7B7; font-size: 12.5px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 8px; }
+.cibi-hero h1 { font-size: clamp(24px, 2.5vw, 35px); font-weight: 900; margin: 0 0 10px; line-height: 1.24; letter-spacing: -0.02em; }
+.cibi-hero p { margin: 0; color: #D1FAE5; font-size: 15px; max-width: 840px; line-height: 1.62; }
+.hero-btns { display: flex; gap: 10px; flex-wrap: wrap; }
+.h-btn { padding: 11px 18px; border-radius: 999px; font-size: 13.8px; font-weight: 800; cursor: pointer; border: 0; display: inline-flex; align-items: center; gap: 6px; }
+.h-btn.white { background: #FFFFFF; color: #00464A; }
+.h-btn.ghost { background: rgba(255,255,255,0.12); color: #FFFFFF; border: 1px solid rgba(255,255,255,0.28); }
+
+/* Sticky Filter Bar */
+.filter-nav {
+  position: sticky; top: 0; z-index: 95; background: rgba(255,255,255,0.96); backdrop-filter: blur(10px);
+  border-bottom: 1px solid #CBD5E1; padding: 11px 24px;
+}
+.filter-in {
+  max-width: 1380px; margin: 0 auto; display: flex; align-items: center; gap: 8px;
+  overflow-x: auto; white-space: nowrap; scrollbar-width: none;
+}
+.filter-in::-webkit-scrollbar { display: none; }
+.flt-chip {
+  border: 1.5px solid #CBD5E1; background: #FFFFFF; color: #1E293B; padding: 7px 14px;
+  border-radius: 999px; font-size: 13px; font-weight: 800; cursor: pointer; font-family: inherit;
+}
+.flt-chip.active { background: #0F172A; color: #FFFFFF; border-color: #0F172A; }
+.flt-jump { margin-left: auto; color: #047857; font-weight: 800; font-size: 13px; padding-left: 10px; }
+
+/* Brand Essence & Grid Anatomy Strip */
+.wrap { max-width: 1380px; margin: 0 auto; padding: 28px 24px; }
+.anat-grid { display: grid; grid-template-columns: 1.15fr 1fr 1fr; gap: 20px; margin-bottom: 10px; }
+.anat-card { background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 16px; padding: 22px; min-width: 0; }
+.anat-k { font-size: 11.5px; font-weight: 800; letter-spacing: 0.12em; color: #047857; text-transform: uppercase; margin-bottom: 6px; }
+.anat-card h3 { font-size: 18px; font-weight: 800; margin: 0 0 8px; }
+.anat-card p { font-size: 13.8px; color: #475569; margin: 0; }
+.grid-blueprint {
+  margin-top: 12px; background: #F8FAFC; border: 1px dashed #94A3B8; border-radius: 12px; padding: 16px;
+  background-image: linear-gradient(to right, rgba(148,163,184,0.16) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(148,163,184,0.16) 1px, transparent 1px);
+  background-size: 16px 16px; text-align: center;
+}
+.grid-blueprint svg { height: 52px; width: auto; max-width: 100%; }
+.clear-note { display: inline-block; margin-top: 8px; font-size: 12px; font-weight: 700; color: #334155; background: #E2E8F0; padding: 3px 10px; border-radius: 999px; }
+
+/* 6 CI/BI Master Boards */
+.cibi-board {
+  background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 20px; padding: 28px;
+  margin-bottom: 26px; box-shadow: 0 10px 26px rgba(15,23,42,0.04);
+}
+.board-head {
+  display: flex; justify-content: space-between; align-items: flex-start; gap: 18px; flex-wrap: wrap;
+  padding-bottom: 18px; border-bottom: 1.5px solid #E2E8F0; margin-bottom: 22px;
+}
+.board-pill { display: inline-block; color: #FFFFFF; padding: 4px 12px; border-radius: 999px; font-size: 11.5px; font-weight: 800; letter-spacing: 0.08em; margin-bottom: 8px; }
+.board-head h2 { font-size: clamp(19px, 1.8vw, 24px); font-weight: 900; margin: 0 0 6px; }
+.board-head h2 small { font-size: 14px; font-weight: 700; color: #64748B; margin-left: 6px; }
+.board-concept { margin: 0 0 6px; color: #334155; font-size: 14.2px; max-width: 820px; }
+.board-target { font-size: 13.2px; color: #0F172A; background: #F8FAFC; display: inline-block; padding: 5px 12px; border-radius: 8px; border: 1px solid #E2E8F0; }
+.board-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.act-mockup-btn { background: #F1F5F9; color: #0F172A; border: 1.5px solid #CBD5E1; padding: 9px 14px; border-radius: 10px; font-size: 13px; font-weight: 800; cursor: pointer; font-family: inherit; }
+.act-mockup-btn:hover { background: #E2E8F0; }
+.act-live-btn { background: #0F172A; color: #FFFFFF; padding: 9px 15px; border-radius: 10px; font-size: 13px; font-weight: 800; }
+
+.lockup-4grid { display: grid; grid-template-columns: 1.25fr 1.25fr 0.85fr 0.75fr; gap: 16px; margin-bottom: 22px; }
+.lk-card { border: 1px solid #E2E8F0; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; background: #FFFFFF; min-width: 0; }
+.lk-lbl { padding: 9px 13px; font-size: 12px; font-weight: 800; color: #475569; background: #F8FAFC; border-bottom: 1px solid #E2E8F0; }
+.lk-stage {
+  height: 132px; display: flex; align-items: center; justify-content: center; padding: 16px;
+  background-image: radial-gradient(rgba(148,163,184,0.22) 1px, transparent 1px); background-size: 12px 12px;
+}
+.lk-stage.dark { background-image: none; }
+.lk-stage svg { max-width: 100%; max-height: 76px; width: auto; height: auto; display: block; }
+.lk-stage.vert svg { max-height: 104px; }
+.lk-stage.icon-st svg { max-height: 88px; }
+.lk-dl { margin-top: auto; display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid #E2E8F0; }
+.lk-dl button {
+  border: 0; background: #FFFFFF; color: #1E293B; padding: 8px 6px; font-size: 11.8px;
+  font-weight: 800; cursor: pointer; font-family: inherit; transition: background .15s;
+}
+.lk-dl button:first-child { border-right: 1px solid #E2E8F0; }
+.lk-dl button:hover { background: #EFF6FF; color: #1D4ED8; }
+
+.pal-title { font-size: 12.8px; font-weight: 800; color: #475569; margin-bottom: 10px; }
+.sw-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.sw-card { border: 1px solid #E2E8F0; border-radius: 12px; overflow: hidden; cursor: pointer; transition: transform .15s; min-width: 0; }
+.sw-card:hover { transform: translateY(-2px); }
+.sw-chip { height: 54px; padding: 8px 12px; display: flex; justify-content: space-between; align-items: flex-end; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; }
+.sw-chip small { font-size: 10px; opacity: 0.78; }
+.sw-info { padding: 10px 12px; background: #FFFFFF; }
+.sw-info strong { display: block; font-size: 13.5px; margin-bottom: 2px; }
+.sw-role { font-size: 11.8px; color: #64748B; margin-bottom: 4px; }
+.sw-codes { font-family: 'JetBrains Mono', monospace; font-size: 11.2px; color: #334155; line-height: 1.45; }
+
+/* Live Real-World Application Mockup Studio (6 Mockups) */
+.mockup-studio {
+  background: #0F172A; color: #FFFFFF; border-radius: 22px; padding: 30px 28px; margin-bottom: 28px;
+}
+.ms-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; margin-bottom: 22px; }
+.ms-head h2 { margin: 0; font-size: clamp(19px, 1.9vw, 25px); font-weight: 900; }
+.ms-picks { display: flex; gap: 6px; flex-wrap: wrap; }
+.ms-pick { border: 1px solid rgba(255,255,255,0.24); background: rgba(255,255,255,0.08); color: #E2E8F0; padding: 6px 12px; border-radius: 999px; font-size: 12.5px; font-weight: 800; cursor: pointer; font-family: inherit; }
+.ms-pick.active { background: #10B981; color: #022C22; border-color: #10B981; }
+.ms-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.mk-box { background: #1E293B; border: 1px solid rgba(255,255,255,0.12); border-radius: 16px; padding: 18px; min-width: 0; display: flex; flex-direction: column; gap: 12px; }
+.mk-lbl { font-size: 12px; font-weight: 800; color: #93C5FD; letter-spacing: 0.05em; }
+
+/* Individual Mockup Stages */
+.mk-phone-hdr { border-radius: 12px; padding: 12px 14px; transition: all .2s; }
+.mk-phone-r1 { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+.mk-phone-r1 svg { height: 34px; width: auto; max-width: 155px; display: block; }
+.mk-bag-pill { background: #FFFFFF; color: #0F172A; font-size: 11px; font-weight: 800; padding: 5px 10px; border-radius: 999px; white-space: nowrap; }
+.mk-phone-r2 { display: flex; gap: 10px; font-size: 11px; font-weight: 700; background: rgba(255,255,255,0.12); padding: 5px 9px; border-radius: 6px; color: #FFFFFF; }
+
+.mk-sns-row { display: flex; align-items: center; gap: 14px; background: #FFFFFF; color: #0F172A; padding: 14px; border-radius: 12px; }
+.mk-avatar { width: 62px; height: 62px; border-radius: 50%; overflow: hidden; flex-shrink: 0; box-shadow: 0 4px 12px rgba(0,0,0,0.14); }
+.mk-avatar svg { width: 100%; height: 100%; display: block; }
+
+.mk-giftbox { background: #FAF8F5; color: #0F172A; border-radius: 12px; padding: 16px; text-align: center; border: 2px solid #E2E8F0; position: relative; }
+.mk-giftbox svg { height: 84px; width: auto; margin: 0 auto 6px; display: block; }
+
+.mk-sticker { border-radius: 12px; padding: 14px 16px; background: #FEF2F2; color: #7F1D1D; border: 2px dashed #EF4444; display: flex; align-items: center; gap: 12px; }
+.mk-sticker-ic { width: 52px; height: 52px; flex-shrink: 0; }
+.mk-sticker-ic svg { width: 100%; height: 100%; display: block; }
+
+.mk-temphu { background: #FFFFFF; color: #0F172A; border-radius: 10px; padding: 13px 14px; font-size: 11.5px; line-height: 1.48; border: 1px solid #CBD5E1; }
+.mk-temphu-top { display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid #0F172A; padding-bottom: 6px; margin-bottom: 7px; }
+.mk-temphu-top svg { height: 24px; width: auto; }
+
+.mk-warranty { border-radius: 12px; padding: 15px; color: #FFFFFF; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.mk-warranty svg { height: 34px; width: auto; max-width: 145px; display: block; margin-bottom: 6px; }
+.mk-qr { width: 56px; height: 56px; background: #FFFFFF; color: #0F172A; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: 900; text-align: center; line-height: 1.15; flex-shrink: 0; }
+
+/* Typography & Misuse Rules */
+.rules-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 44px; }
+.rule-panel { background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 18px; padding: 24px; min-width: 0; }
+.rule-panel h3 { margin: 0 0 12px; font-size: 18.5px; font-weight: 900; }
+.dont-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.dont-item { background: #FEF2F2; border: 1px solid #FECACA; border-radius: 10px; padding: 10px 12px; font-size: 12.8px; color: #991B1B; font-weight: 700; }
+
+.toast {
+  position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); background: #0F172A; color: #FFFFFF;
+  padding: 11px 22px; border-radius: 999px; font-size: 13.5px; font-weight: 800; z-index: 9999; display: none;
+  box-shadow: 0 10px 26px rgba(0,0,0,0.28);
+}
+@media (max-width: 1040px) {
+  .anat-grid, .lockup-4grid, .ms-grid, .rules-2col { grid-template-columns: 1fr 1fr; }
+  .sw-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 680px) {
+  .anat-grid, .lockup-4grid, .ms-grid, .rules-2col, .dont-grid { grid-template-columns: 1fr; }
+  .cibi-hero { padding: 28px 16px; }
+  .wrap { padding: 18px 14px; }
+  .cibi-board { padding: 18px 15px; }
+  .mockup-studio { padding: 20px 15px; }
+}
+@media print {
+  .filter-nav, .hero-btns, .board-actions, .lk-dl { display: none !important; }
+  body { background: #FFFFFF; }
+  .cibi-board { break-inside: avoid; box-shadow: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="cibi-hero">
+  <div class="cibi-hero-in">
+    <div>
+      <div class="cibi-eyebrow">1-TOP VIETNAM OFFICIAL BRAND IDENTITY MANUAL · 6 STYLES × 4 VECTOR ASSETS = 24 MASTER LOGOS</div>
+      <h1>1-TOP 브랜드 CI · BI 마스터 가이드북 (6대 스타일 통합본)</h1>
+      <p>현재 상단 로고 스위치에 적용된 <b>6가지 공식 브랜드 로고 스타일(S01 정품 헤리티지 ~ S06 테라코타 서울리빙)</b> 각각의 <b>① 가로형 라이트 · ② 가로형 다크 반전 · ③ 세로형 패키지 인장 · ④ SNS/앱 정방형 심볼(총 24종 벡터 원본)</b>과 <b>인쇄용 CMYK·HEX 컬러 규격, 최소 여백, 6대 실물 패키지·스티커 목업</b>을 총망라한 공식 브랜드 매뉴얼입니다.</p>
+    </div>
+    <div class="hero-btns">
+      <button type="button" class="h-btn white" onclick="window.print()">🖨️ A4 CI·BI 매뉴얼 PDF 인쇄</button>
+      <a href="../1top-logo-ideas/" class="h-btn ghost">모바일 헤더 비교보드로 &rarr;</a>
+      <a href="../gallery-c8f2a9d4e1b0/" class="h-btn ghost">전체 20종 갤러리 &rarr;</a>
+    </div>
+  </div>
+</header>
+
+<nav class="filter-nav" aria-label="6대 CI/BI 스타일 필터">
+  <div class="filter-in">
+    <button type="button" class="flt-chip active" data-flt-style="ALL" onclick="filterStyle('ALL')">전체 6개 스타일 모두 보기</button>
+    <button type="button" class="flt-chip" data-flt-style="S01" onclick="filterStyle('S01')">S01 · ★ 정품 헤리티지 CI</button>
+    <button type="button" class="flt-chip" data-flt-style="S02" onclick="filterStyle('S02')">S02 · ① 크림슨 레드배지</button>
+    <button type="button" class="flt-chip" data-flt-style="S03" onclick="filterStyle('S03')">S03 · ② 블랙×골드 프레스티지</button>
+    <button type="button" class="flt-chip" data-flt-style="S04" onclick="filterStyle('S04')">S04 · ③ 로열 사파이어 공식몰</button>
+    <button type="button" class="flt-chip" data-flt-style="S05" onclick="filterStyle('S05')">S05 · ④ 네이비×네온 모바일</button>
+    <button type="button" class="flt-chip" data-flt-style="S06" onclick="filterStyle('S06')">S06 · ⑤ 테라코타 서울리빙</button>
+    <a href="#mockup-studio" class="flt-jump">📦 실물 패키지·SNS 목업 바로가기 &darr;</a>
+  </div>
+</nav>
+
+<main class="wrap">
+  <!-- Brand Symbol Anatomy & Clear Space Blueprint -->
+  <section class="anat-grid">
+    <div class="anat-card">
+      <div class="anat-k">01 · SYMBOL ANATOMY (조형 원리)</div>
+      <h3>1초 원터치 잠금(1s) × 양방향 진공 스월(Swirl)</h3>
+      <p><b>‘1’</b>은 4면 날개 없이 중앙 한 번 누름으로 끝나는 <b>1초 오토락(KR 특허 제10-2878885호)</b>을, 중앙의 <b>듀얼 스월 심볼</b>은 내부 공기를 배출해 완벽 밀폐하는 양방향 진공 결착 구조를 상징합니다.</p>
+      <div class="grid-blueprint">
+        <svg viewBox="0 0 260 64" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(12,13) scale(1.15) translate(-465.5,-751.2)"><path transform="matrix(1,0,0,-1,475.6803,782.7222)" d="M0 0H-4.573V22.632C-4.573 26.383-6.227 28.414-9.535 28.724V29.359H0Z" fill="#111827"/><path transform="matrix(1,0,0,-1,505.5504,754.8018)" d="M0 0H-10.07V-27.92H-11.53C-13.378-27.92-14.481-27.047-14.838-25.298V0H-17.173C-19.671 0-21.471-.338-22.573-1.015-23.676-1.692-24.227-2.834-24.227-4.442V-4.653H-24.908V1.438H0Z" fill="#111827"/><path transform="matrix(1,0,0,-1,512.648,772.866)" d="M0 0C2.23-.066 4.252 .777 5.634 2.156 4.74 2.758 4.152 3.779 4.152 4.938 4.152 6.789 5.652 8.289 7.503 8.289 7.632 8.289 7.758 8.28 7.884 8.266 8.884 10.92 11.72 12.788 15.002 12.691 19.031 12.571 22.204 9.537 22.09 5.913 22.318 13.161 15.972 19.23 7.914 19.469 5.727 19.534 3.641 19.156 1.754 18.435 1.756 18.44 1.759 18.445 1.761 18.45 1.752 18.441 1.736 18.432 1.724 18.423 1.502 18.338 1.108 18.235 .685 18.049 .542 17.986 .07 17.809-.031 17.785-1.066 17.541-1.36 17.741-2.325 19.012-2.818 19.66-3.247 20.953-3.827 19.816-4.195 19.098-4.492 16.984-4.129 14.342-4.141 14.328-4.156 14.313-4.168 14.298-4.195 14.278-4.34 14.083-4.392 14.008-6.015 11.966-7.003 9.481-7.088 6.778-7.089 6.749-7.089 6.721-7.09 6.693-7.152 3.106-3.997 .118 0 0" fill="#EF423C"/><path transform="matrix(1,0,0,-1,527.6593,763.23947)" d="M0 0C-2.155 .066-4.113-.721-5.492-2.017-4.683-2.629-4.158-3.596-4.158-4.689-4.158-6.539-5.658-8.04-7.509-8.04-7.612-8.04-7.715-8.033-7.816-8.024-8.738-10.8-11.638-12.781-15.014-12.677-19.043-12.554-22.213-9.517-22.096-5.893-22.331-13.141-15.99-19.216-7.933-19.462-5.745-19.528-3.659-19.152-1.772-18.433-1.774-18.439-1.777-18.443-1.779-18.449-1.77-18.439-1.753-18.431-1.742-18.421-1.52-18.336-1.125-18.234-.702-18.048-.559-17.986-.087-17.809 .014-17.786 1.05-17.542 1.343-17.742 2.307-19.014 2.799-19.663 3.227-20.956 3.809-19.82 4.176-19.102 4.476-16.988 4.115-14.346 4.127-14.331 4.143-14.316 4.155-14.302 4.182-14.282 4.326-14.087 4.378-14.012 6.004-11.972 6.994-9.487 7.081-6.784 7.082-6.756 7.083-6.727 7.084-6.699 7.149-3.113 3.997-.122 0 0" fill="#203E81"/><path transform="matrix(1,0,0,-1,550.0347,753.3635)" d="M0 0C3.075 0 5.478-.705 7.21-2.115 8.942-3.526 9.808-5.457 9.808-7.911 9.808-10.477 9.016-12.458 7.432-13.854 5.848-15.251 3.584-15.949 .643-15.949H-.861C-2.64-15.949-3.82-16.104-4.401-16.414-5.21-16.809-5.614-17.683-5.614-19.037V-29.316H-7.121C-8.873-29.316-9.96-28.443-10.381-26.694V-5.711C-10.381-3.68-10.608-2.355-11.062-1.734-11.614-.973-12.831-.592-14.711-.592H-15.1V0ZM-5.614-11.549C-5.614-12.706-5.403-13.495-4.981-13.918-4.56-14.341-3.7-14.552-2.403-14.552 .419-14.552 2.462-14.059 3.727-13.072 4.992-12.085 5.625-10.477 5.625-8.249 5.625-3.709 2.867-1.438-2.646-1.438H-5.614Z" fill="#111827"/></g>
+  <line x1="133" y1="15" x2="133" y2="49" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="145" y="28" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="10.5" font-weight="800" letter-spacing="2" fill="#00464A">KOREA PATENT</text>
+  <text x="145" y="45" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="15.5" font-weight="900" letter-spacing="1.5" fill="#111827">VIETNAM</text>
+</svg>
+        <div><span class="clear-note">최소 보호 여백(Clear Space) = 로고 높이(H) × 0.35 이상 확보</span></div>
+      </div>
+    </div>
+
+    <div class="anat-card">
+      <div class="anat-k">02 · CHANNEL ARCHITECTURE (6대 스타일 운용 기준)</div>
+      <h3>법인·채널·타깃별 멀티 BI 플렉시블 시스템</h3>
+      <p>마스터 원형(<b>S01 정품 브로셔 CI</b>)을 중심으로, 오픈마켓 공식몰(<b>S04 로열블루</b>), 백화점 혼수/선물관(<b>S03 블랙·골드</b>), 숏폼·모바일 커머스(<b>S02 크림슨 / S05 네이비</b>), K-리빙 편집숍(<b>S06 테라코타</b>)까지 일관된 비례로 확장합니다.</p>
+      <div style="margin-top:12px;font-size:12.8px;background:#F8FAFC;padding:10px 12px;border-radius:10px;border:1px solid #E2E8F0;">
+        <strong>최소 사용 크기 규정:</strong><br>
+        · 모바일 웹/앱 헤더: 높이 <b>32px 이상</b> (아이콘 단독 <b>24px 이상</b>)<br>
+        · 패키지·라벨 인쇄: 가로폭 <b>22mm 이상</b> (금박/실크인쇄 시 <b>26mm 이상</b>)
+      </div>
+    </div>
+
+    <div class="anat-card">
+      <div class="anat-k">03 · MATERIAL HONESTY RULE (표기 철칙)</div>
+      <h3>소재 정직 분리 &amp; 베트남 공인 표기</h3>
+      <p>모든 패키지·라벨·상세페이지 BI 적용 시 소재와 인증을 100% 정직하게 분리 표기합니다.</p>
+      <div style="margin-top:12px;font-size:12.8px;background:#ECFDF5;color:#065F46;padding:10px 12px;border-radius:10px;border:1px solid #A7F3D0;">
+        · 밀폐용기 본체(5P·10P·20P): <b>SK Chemicals ECOZEN® T110G</b><br>
+        · 원터치 3단 양념통(OT-12): <b>전용 Virgin BPA-Free PP</b><br>
+        · 공인 성적서: <b>Vietnam Quatest 1 (5/5 적합) · Tem phụ 893</b>
+      </div>
+    </div>
+  </section>
+
+  <!-- All 6 Master CI/BI Boards -->
+  
+    <section class="cibi-board" data-style-board="S01">
+      <div class="board-head">
+        <div>
+          <span class="board-pill" style="background:#00464A;">S01 · MASTER IDENTITY SYSTEM</span>
+          <h2>STYLE 01 · 정품 오리지널 헤리티지 CI/BI <small>(Official Heritage Swirl Identity)</small></h2>
+          <p class="board-concept">공식 브로셔 원본의 클래식 세리프 조형(1·T·P)과 양방향 진공 오토락 메커니즘을 상징하는 레드·로열블루 스월(Swirl) 심볼을 결합한 정통 마스터 아이덴티티입니다.</p>
+          <div class="board-target"><strong>적용 권장 매체:</strong> 전 채널 마스터 CI · 공식 수출 패키지 · 보증서 · 실전 자사몰(1-top.vn) 표준</div>
+        </div>
+        <div class="board-actions">
+          <button type="button" class="act-mockup-btn" onclick="applyMockupStyle('S01')">📦 하단 실물 목업에 이 스타일 입혀보기</button>
+          <a href="../db5-5f2a9d84e1c7/?logo=ci" target="_blank" rel="noopener" class="act-live-btn">쇼핑몰 실시간 적용 보기 &rarr;</a>
+        </div>
+      </div>
+
+      <div class="lockup-4grid">
+        <div class="lk-card">
+          <div class="lk-lbl">① 가로형 마스터 시그니처 (Light Ground)</div>
+          <div class="lk-stage" style="background:#FFFFFF;" id="svg-S01-horiz_light"><svg viewBox="0 0 260 64" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(12,13) scale(1.15) translate(-465.5,-751.2)"><path transform="matrix(1,0,0,-1,475.6803,782.7222)" d="M0 0H-4.573V22.632C-4.573 26.383-6.227 28.414-9.535 28.724V29.359H0Z" fill="#111827"/><path transform="matrix(1,0,0,-1,505.5504,754.8018)" d="M0 0H-10.07V-27.92H-11.53C-13.378-27.92-14.481-27.047-14.838-25.298V0H-17.173C-19.671 0-21.471-.338-22.573-1.015-23.676-1.692-24.227-2.834-24.227-4.442V-4.653H-24.908V1.438H0Z" fill="#111827"/><path transform="matrix(1,0,0,-1,512.648,772.866)" d="M0 0C2.23-.066 4.252 .777 5.634 2.156 4.74 2.758 4.152 3.779 4.152 4.938 4.152 6.789 5.652 8.289 7.503 8.289 7.632 8.289 7.758 8.28 7.884 8.266 8.884 10.92 11.72 12.788 15.002 12.691 19.031 12.571 22.204 9.537 22.09 5.913 22.318 13.161 15.972 19.23 7.914 19.469 5.727 19.534 3.641 19.156 1.754 18.435 1.756 18.44 1.759 18.445 1.761 18.45 1.752 18.441 1.736 18.432 1.724 18.423 1.502 18.338 1.108 18.235 .685 18.049 .542 17.986 .07 17.809-.031 17.785-1.066 17.541-1.36 17.741-2.325 19.012-2.818 19.66-3.247 20.953-3.827 19.816-4.195 19.098-4.492 16.984-4.129 14.342-4.141 14.328-4.156 14.313-4.168 14.298-4.195 14.278-4.34 14.083-4.392 14.008-6.015 11.966-7.003 9.481-7.088 6.778-7.089 6.749-7.089 6.721-7.09 6.693-7.152 3.106-3.997 .118 0 0" fill="#EF423C"/><path transform="matrix(1,0,0,-1,527.6593,763.23947)" d="M0 0C-2.155 .066-4.113-.721-5.492-2.017-4.683-2.629-4.158-3.596-4.158-4.689-4.158-6.539-5.658-8.04-7.509-8.04-7.612-8.04-7.715-8.033-7.816-8.024-8.738-10.8-11.638-12.781-15.014-12.677-19.043-12.554-22.213-9.517-22.096-5.893-22.331-13.141-15.99-19.216-7.933-19.462-5.745-19.528-3.659-19.152-1.772-18.433-1.774-18.439-1.777-18.443-1.779-18.449-1.77-18.439-1.753-18.431-1.742-18.421-1.52-18.336-1.125-18.234-.702-18.048-.559-17.986-.087-17.809 .014-17.786 1.05-17.542 1.343-17.742 2.307-19.014 2.799-19.663 3.227-20.956 3.809-19.82 4.176-19.102 4.476-16.988 4.115-14.346 4.127-14.331 4.143-14.316 4.155-14.302 4.182-14.282 4.326-14.087 4.378-14.012 6.004-11.972 6.994-9.487 7.081-6.784 7.082-6.756 7.083-6.727 7.084-6.699 7.149-3.113 3.997-.122 0 0" fill="#203E81"/><path transform="matrix(1,0,0,-1,550.0347,753.3635)" d="M0 0C3.075 0 5.478-.705 7.21-2.115 8.942-3.526 9.808-5.457 9.808-7.911 9.808-10.477 9.016-12.458 7.432-13.854 5.848-15.251 3.584-15.949 .643-15.949H-.861C-2.64-15.949-3.82-16.104-4.401-16.414-5.21-16.809-5.614-17.683-5.614-19.037V-29.316H-7.121C-8.873-29.316-9.96-28.443-10.381-26.694V-5.711C-10.381-3.68-10.608-2.355-11.062-1.734-11.614-.973-12.831-.592-14.711-.592H-15.1V0ZM-5.614-11.549C-5.614-12.706-5.403-13.495-4.981-13.918-4.56-14.341-3.7-14.552-2.403-14.552 .419-14.552 2.462-14.059 3.727-13.072 4.992-12.085 5.625-10.477 5.625-8.249 5.625-3.709 2.867-1.438-2.646-1.438H-5.614Z" fill="#111827"/></g>
+  <line x1="133" y1="15" x2="133" y2="49" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="145" y="28" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="10.5" font-weight="800" letter-spacing="2" fill="#00464A">KOREA PATENT</text>
+  <text x="145" y="45" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="15.5" font-weight="900" letter-spacing="1.5" fill="#111827">VIETNAM</text>
+</svg></div>
+          <div class="lk-dl">
+            <button type="button" onclick="dlSvg('svg-S01-horiz_light','1TOP_S01_Horizontal_Light.svg')">SVG 벡터 저장</button>
+            <button type="button" onclick="dlPng('svg-S01-horiz_light','1TOP_S01_Horizontal_Light.png',2400)">투명 PNG(2400px)</button>
+          </div>
+        </div>
+
+        <div class="lk-card">
+          <div class="lk-lbl">② 가로형 다크 반전 시그니처 (Dark Ground)</div>
+          <div class="lk-stage dark" style="background:#00464A;" id="svg-S01-horiz_dark"><svg viewBox="0 0 260 64" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(12,13) scale(1.15) translate(-465.5,-751.2)"><path transform="matrix(1,0,0,-1,475.6803,782.7222)" d="M0 0H-4.573V22.632C-4.573 26.383-6.227 28.414-9.535 28.724V29.359H0Z" fill="#FFFFFF"/><path transform="matrix(1,0,0,-1,505.5504,754.8018)" d="M0 0H-10.07V-27.92H-11.53C-13.378-27.92-14.481-27.047-14.838-25.298V0H-17.173C-19.671 0-21.471-.338-22.573-1.015-23.676-1.692-24.227-2.834-24.227-4.442V-4.653H-24.908V1.438H0Z" fill="#FFFFFF"/><path transform="matrix(1,0,0,-1,512.648,772.866)" d="M0 0C2.23-.066 4.252 .777 5.634 2.156 4.74 2.758 4.152 3.779 4.152 4.938 4.152 6.789 5.652 8.289 7.503 8.289 7.632 8.289 7.758 8.28 7.884 8.266 8.884 10.92 11.72 12.788 15.002 12.691 19.031 12.571 22.204 9.537 22.09 5.913 22.318 13.161 15.972 19.23 7.914 19.469 5.727 19.534 3.641 19.156 1.754 18.435 1.756 18.44 1.759 18.445 1.761 18.45 1.752 18.441 1.736 18.432 1.724 18.423 1.502 18.338 1.108 18.235 .685 18.049 .542 17.986 .07 17.809-.031 17.785-1.066 17.541-1.36 17.741-2.325 19.012-2.818 19.66-3.247 20.953-3.827 19.816-4.195 19.098-4.492 16.984-4.129 14.342-4.141 14.328-4.156 14.313-4.168 14.298-4.195 14.278-4.34 14.083-4.392 14.008-6.015 11.966-7.003 9.481-7.088 6.778-7.089 6.749-7.089 6.721-7.09 6.693-7.152 3.106-3.997 .118 0 0" fill="#FF4B44"/><path transform="matrix(1,0,0,-1,527.6593,763.23947)" d="M0 0C-2.155 .066-4.113-.721-5.492-2.017-4.683-2.629-4.158-3.596-4.158-4.689-4.158-6.539-5.658-8.04-7.509-8.04-7.612-8.04-7.715-8.033-7.816-8.024-8.738-10.8-11.638-12.781-15.014-12.677-19.043-12.554-22.213-9.517-22.096-5.893-22.331-13.141-15.99-19.216-7.933-19.462-5.745-19.528-3.659-19.152-1.772-18.433-1.774-18.439-1.777-18.443-1.779-18.449-1.77-18.439-1.753-18.431-1.742-18.421-1.52-18.336-1.125-18.234-.702-18.048-.559-17.986-.087-17.809 .014-17.786 1.05-17.542 1.343-17.742 2.307-19.014 2.799-19.663 3.227-20.956 3.809-19.82 4.176-19.102 4.476-16.988 4.115-14.346 4.127-14.331 4.143-14.316 4.155-14.302 4.182-14.282 4.326-14.087 4.378-14.012 6.004-11.972 6.994-9.487 7.081-6.784 7.082-6.756 7.083-6.727 7.084-6.699 7.149-3.113 3.997-.122 0 0" fill="#4785FF"/><path transform="matrix(1,0,0,-1,550.0347,753.3635)" d="M0 0C3.075 0 5.478-.705 7.21-2.115 8.942-3.526 9.808-5.457 9.808-7.911 9.808-10.477 9.016-12.458 7.432-13.854 5.848-15.251 3.584-15.949 .643-15.949H-.861C-2.64-15.949-3.82-16.104-4.401-16.414-5.21-16.809-5.614-17.683-5.614-19.037V-29.316H-7.121C-8.873-29.316-9.96-28.443-10.381-26.694V-5.711C-10.381-3.68-10.608-2.355-11.062-1.734-11.614-.973-12.831-.592-14.711-.592H-15.1V0ZM-5.614-11.549C-5.614-12.706-5.403-13.495-4.981-13.918-4.56-14.341-3.7-14.552-2.403-14.552 .419-14.552 2.462-14.059 3.727-13.072 4.992-12.085 5.625-10.477 5.625-8.249 5.625-3.709 2.867-1.438-2.646-1.438H-5.614Z" fill="#FFFFFF"/></g>
+  <line x1="133" y1="15" x2="133" y2="49" stroke="rgba(255,255,255,0.32)" stroke-width="1.4"/>
+  <text x="145" y="28" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="10.5" font-weight="800" letter-spacing="2" fill="#6EE7B7">KOREA PATENT</text>
+  <text x="145" y="45" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="15.5" font-weight="900" letter-spacing="1.5" fill="#FFFFFF">VIETNAM</text>
+</svg></div>
+          <div class="lk-dl">
+            <button type="button" onclick="dlSvg('svg-S01-horiz_dark','1TOP_S01_Horizontal_Dark.svg')">SVG 벡터 저장</button>
+            <button type="button" onclick="dlPng('svg-S01-horiz_dark','1TOP_S01_Horizontal_Dark.png',2400)">투명 PNG(2400px)</button>
+          </div>
+        </div>
+
+        <div class="lk-card">
+          <div class="lk-lbl">③ 세로형 패키지·인장 엠블럼 (Vertical Crest)</div>
+          <div class="lk-stage vert" style="background:#F8FAFC;" id="svg-S01-vertical"><svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="100" cy="54" r="36" fill="#00464A"/>
+  <g transform="translate(100,54) scale(1.45) translate(-520.15,-768.05)"><path transform="matrix(1,0,0,-1,512.648,772.866)" d="M0 0C2.23-.066 4.252 .777 5.634 2.156 4.74 2.758 4.152 3.779 4.152 4.938 4.152 6.789 5.652 8.289 7.503 8.289 7.632 8.289 7.758 8.28 7.884 8.266 8.884 10.92 11.72 12.788 15.002 12.691 19.031 12.571 22.204 9.537 22.09 5.913 22.318 13.161 15.972 19.23 7.914 19.469 5.727 19.534 3.641 19.156 1.754 18.435 1.756 18.44 1.759 18.445 1.761 18.45 1.752 18.441 1.736 18.432 1.724 18.423 1.502 18.338 1.108 18.235 .685 18.049 .542 17.986 .07 17.809-.031 17.785-1.066 17.541-1.36 17.741-2.325 19.012-2.818 19.66-3.247 20.953-3.827 19.816-4.195 19.098-4.492 16.984-4.129 14.342-4.141 14.328-4.156 14.313-4.168 14.298-4.195 14.278-4.34 14.083-4.392 14.008-6.015 11.966-7.003 9.481-7.088 6.778-7.089 6.749-7.089 6.721-7.09 6.693-7.152 3.106-3.997 .118 0 0" fill="#FF4B44"/><path transform="matrix(1,0,0,-1,527.6593,763.23947)" d="M0 0C-2.155 .066-4.113-.721-5.492-2.017-4.683-2.629-4.158-3.596-4.158-4.689-4.158-6.539-5.658-8.04-7.509-8.04-7.612-8.04-7.715-8.033-7.816-8.024-8.738-10.8-11.638-12.781-15.014-12.677-19.043-12.554-22.213-9.517-22.096-5.893-22.331-13.141-15.99-19.216-7.933-19.462-5.745-19.528-3.659-19.152-1.772-18.433-1.774-18.439-1.777-18.443-1.779-18.449-1.77-18.439-1.753-18.431-1.742-18.421-1.52-18.336-1.125-18.234-.702-18.048-.559-17.986-.087-17.809 .014-17.786 1.05-17.542 1.343-17.742 2.307-19.014 2.799-19.663 3.227-20.956 3.809-19.82 4.176-19.102 4.476-16.988 4.115-14.346 4.127-14.331 4.143-14.316 4.155-14.302 4.182-14.282 4.326-14.087 4.378-14.012 6.004-11.972 6.994-9.487 7.081-6.784 7.082-6.756 7.083-6.727 7.084-6.699 7.149-3.113 3.997-.122 0 0" fill="#5B95FF"/></g>
+  <g transform="translate(43,103) scale(1.2) translate(-465.5,-751.2)"><path transform="matrix(1,0,0,-1,475.6803,782.7222)" d="M0 0H-4.573V22.632C-4.573 26.383-6.227 28.414-9.535 28.724V29.359H0Z" fill="#111827"/><path transform="matrix(1,0,0,-1,505.5504,754.8018)" d="M0 0H-10.07V-27.92H-11.53C-13.378-27.92-14.481-27.047-14.838-25.298V0H-17.173C-19.671 0-21.471-.338-22.573-1.015-23.676-1.692-24.227-2.834-24.227-4.442V-4.653H-24.908V1.438H0Z" fill="#111827"/><path transform="matrix(1,0,0,-1,512.648,772.866)" d="M0 0C2.23-.066 4.252 .777 5.634 2.156 4.74 2.758 4.152 3.779 4.152 4.938 4.152 6.789 5.652 8.289 7.503 8.289 7.632 8.289 7.758 8.28 7.884 8.266 8.884 10.92 11.72 12.788 15.002 12.691 19.031 12.571 22.204 9.537 22.09 5.913 22.318 13.161 15.972 19.23 7.914 19.469 5.727 19.534 3.641 19.156 1.754 18.435 1.756 18.44 1.759 18.445 1.761 18.45 1.752 18.441 1.736 18.432 1.724 18.423 1.502 18.338 1.108 18.235 .685 18.049 .542 17.986 .07 17.809-.031 17.785-1.066 17.541-1.36 17.741-2.325 19.012-2.818 19.66-3.247 20.953-3.827 19.816-4.195 19.098-4.492 16.984-4.129 14.342-4.141 14.328-4.156 14.313-4.168 14.298-4.195 14.278-4.34 14.083-4.392 14.008-6.015 11.966-7.003 9.481-7.088 6.778-7.089 6.749-7.089 6.721-7.09 6.693-7.152 3.106-3.997 .118 0 0" fill="#EF423C"/><path transform="matrix(1,0,0,-1,527.6593,763.23947)" d="M0 0C-2.155 .066-4.113-.721-5.492-2.017-4.683-2.629-4.158-3.596-4.158-4.689-4.158-6.539-5.658-8.04-7.509-8.04-7.612-8.04-7.715-8.033-7.816-8.024-8.738-10.8-11.638-12.781-15.014-12.677-19.043-12.554-22.213-9.517-22.096-5.893-22.331-13.141-15.99-19.216-7.933-19.462-5.745-19.528-3.659-19.152-1.772-18.433-1.774-18.439-1.777-18.443-1.779-18.449-1.77-18.439-1.753-18.431-1.742-18.421-1.52-18.336-1.125-18.234-.702-18.048-.559-17.986-.087-17.809 .014-17.786 1.05-17.542 1.343-17.742 2.307-19.014 2.799-19.663 3.227-20.956 3.809-19.82 4.176-19.102 4.476-16.988 4.115-14.346 4.127-14.331 4.143-14.316 4.155-14.302 4.182-14.282 4.326-14.087 4.378-14.012 6.004-11.972 6.994-9.487 7.081-6.784 7.082-6.756 7.083-6.727 7.084-6.699 7.149-3.113 3.997-.122 0 0" fill="#203E81"/><path transform="matrix(1,0,0,-1,550.0347,753.3635)" d="M0 0C3.075 0 5.478-.705 7.21-2.115 8.942-3.526 9.808-5.457 9.808-7.911 9.808-10.477 9.016-12.458 7.432-13.854 5.848-15.251 3.584-15.949 .643-15.949H-.861C-2.64-15.949-3.82-16.104-4.401-16.414-5.21-16.809-5.614-17.683-5.614-19.037V-29.316H-7.121C-8.873-29.316-9.96-28.443-10.381-26.694V-5.711C-10.381-3.68-10.608-2.355-11.062-1.734-11.614-.973-12.831-.592-14.711-.592H-15.1V0ZM-5.614-11.549C-5.614-12.706-5.403-13.495-4.981-13.918-4.56-14.341-3.7-14.552-2.403-14.552 .419-14.552 2.462-14.059 3.727-13.072 4.992-12.085 5.625-10.477 5.625-8.249 5.625-3.709 2.867-1.438-2.646-1.438H-5.614Z" fill="#111827"/></g>
+  <text x="100" y="156" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="9.8" font-weight="800" letter-spacing="2.4" fill="#00464A">1S AUTO-LOCK · ECOZEN</text>
+</svg></div>
+          <div class="lk-dl">
+            <button type="button" onclick="dlSvg('svg-S01-vertical','1TOP_S01_Vertical_Crest.svg')">SVG 벡터 저장</button>
+            <button type="button" onclick="dlPng('svg-S01-vertical','1TOP_S01_Vertical_Crest.png',2000)">투명 PNG(2000px)</button>
+          </div>
+        </div>
+
+        <div class="lk-card">
+          <div class="lk-lbl">④ SNS · Shopee · TikTok · 앱 심볼 (1:1 Icon)</div>
+          <div class="lk-stage icon-st" style="background:#F8FAFC;" id="svg-S01-icon"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="4" width="112" height="112" rx="26" fill="#00464A"/>
+  <g transform="translate(60,46) scale(1.65) translate(-520.15,-768.05)"><path transform="matrix(1,0,0,-1,512.648,772.866)" d="M0 0C2.23-.066 4.252 .777 5.634 2.156 4.74 2.758 4.152 3.779 4.152 4.938 4.152 6.789 5.652 8.289 7.503 8.289 7.632 8.289 7.758 8.28 7.884 8.266 8.884 10.92 11.72 12.788 15.002 12.691 19.031 12.571 22.204 9.537 22.09 5.913 22.318 13.161 15.972 19.23 7.914 19.469 5.727 19.534 3.641 19.156 1.754 18.435 1.756 18.44 1.759 18.445 1.761 18.45 1.752 18.441 1.736 18.432 1.724 18.423 1.502 18.338 1.108 18.235 .685 18.049 .542 17.986 .07 17.809-.031 17.785-1.066 17.541-1.36 17.741-2.325 19.012-2.818 19.66-3.247 20.953-3.827 19.816-4.195 19.098-4.492 16.984-4.129 14.342-4.141 14.328-4.156 14.313-4.168 14.298-4.195 14.278-4.34 14.083-4.392 14.008-6.015 11.966-7.003 9.481-7.088 6.778-7.089 6.749-7.089 6.721-7.09 6.693-7.152 3.106-3.997 .118 0 0" fill="#FF4B44"/><path transform="matrix(1,0,0,-1,527.6593,763.23947)" d="M0 0C-2.155 .066-4.113-.721-5.492-2.017-4.683-2.629-4.158-3.596-4.158-4.689-4.158-6.539-5.658-8.04-7.509-8.04-7.612-8.04-7.715-8.033-7.816-8.024-8.738-10.8-11.638-12.781-15.014-12.677-19.043-12.554-22.213-9.517-22.096-5.893-22.331-13.141-15.99-19.216-7.933-19.462-5.745-19.528-3.659-19.152-1.772-18.433-1.774-18.439-1.777-18.443-1.779-18.449-1.77-18.439-1.753-18.431-1.742-18.421-1.52-18.336-1.125-18.234-.702-18.048-.559-17.986-.087-17.809 .014-17.786 1.05-17.542 1.343-17.742 2.307-19.014 2.799-19.663 3.227-20.956 3.809-19.82 4.176-19.102 4.476-16.988 4.115-14.346 4.127-14.331 4.143-14.316 4.155-14.302 4.182-14.282 4.326-14.087 4.378-14.012 6.004-11.972 6.994-9.487 7.081-6.784 7.082-6.756 7.083-6.727 7.084-6.699 7.149-3.113 3.997-.122 0 0" fill="#5B95FF"/></g>
+  <text x="60" y="96" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="22" font-weight="900" letter-spacing="1.2" fill="#FFFFFF">1TOP</text>
+</svg></div>
+          <div class="lk-dl">
+            <button type="button" onclick="dlSvg('svg-S01-icon','1TOP_S01_App_SNS_Icon.svg')">SVG 벡터 저장</button>
+            <button type="button" onclick="dlPng('svg-S01-icon','1TOP_S01_App_SNS_Icon_1024.png',1024)">정방형 PNG(1024px)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="palette-row">
+        <div class="pal-title">🎨 공식 지정 컬러 시스템 (클릭 시 HEX 복사 · 인쇄용 CMYK 병기)</div>
+        <div class="sw-grid">
+        <div class="sw-card" onclick="copyHex('#00464A')" title="클릭하여 HEX 색상코드 복사">
+          <div class="sw-chip" style="background:#00464A;color:#FFFFFF;">
+            <span>#00464A</span>
+            <small>CLICK COPY</small>
+          </div>
+          <div class="sw-info">
+            <strong>Heritage Deep Teal</strong>
+            <div class="sw-role">Primary Brand Surface</div>
+            <div class="sw-codes">RGB 0, 70, 74<br>C95 M35 Y52 K55</div>
+          </div>
+        </div>
+        <div class="sw-card" onclick="copyHex('#EF423C')" title="클릭하여 HEX 색상코드 복사">
+          <div class="sw-chip" style="background:#EF423C;color:#FFFFFF;">
+            <span>#EF423C</span>
+            <small>CLICK COPY</small>
+          </div>
+          <div class="sw-info">
+            <strong>Auto-Lock Vermilion</strong>
+            <div class="sw-role">Upper Swirl Accent</div>
+            <div class="sw-codes">RGB 239, 66, 60<br>C0 M84 Y78 K0</div>
+          </div>
+        </div>
+        <div class="sw-card" onclick="copyHex('#203E81')" title="클릭하여 HEX 색상코드 복사">
+          <div class="sw-chip" style="background:#203E81;color:#FFFFFF;">
+            <span>#203E81</span>
+            <small>CLICK COPY</small>
+          </div>
+          <div class="sw-info">
+            <strong>Royal Seal Cobalt</strong>
+            <div class="sw-role">Lower Swirl Accent</div>
+            <div class="sw-codes">RGB 32, 62, 129<br>C96 M80 Y5 K12</div>
+          </div>
+        </div>
+        <div class="sw-card" onclick="copyHex('#E6F4F1')" title="클릭하여 HEX 색상코드 복사">
+          <div class="sw-chip" style="background:#E6F4F1;color:#0F172A;">
+            <span>#E6F4F1</span>
+            <small>CLICK COPY</small>
+          </div>
+          <div class="sw-info">
+            <strong>Ecozen Crystal Mist</strong>
+            <div class="sw-role">Package & Sub Surface</div>
+            <div class="sw-codes">RGB 230, 244, 241<br>C10 M0 Y5 K2</div>
+          </div>
+        </div></div>
+      </div>
+    </section>
+    
+    <section class="cibi-board" data-style-board="S02">
+      <div class="board-head">
+        <div>
+          <span class="board-pill" style="background:#D91B38;">S02 · MASTER IDENTITY SYSTEM</span>
+          <h2>STYLE 02 · 시그니처 크림슨 레드배지 BI <small>(Crimson Atelier Block Identity)</small></h2>
+          <p class="board-concept">유럽 주방 명가(Zwilling·Staub)의 레드 스퀘어 시스템에서 착안해, 흰 배경이나 작은 모바일 화면에서도 0.1초 만에 시선을 잡는 솔리드 크림슨 블록 BI입니다.</p>
+          <div class="board-target"><strong>적용 권장 매체:</strong> DB3 모던 키친몰 · 틱톡샵/쇼피 썸네일 보증 스탬프 · 리테일 매대 POP</div>
+        </div>
+        <div class="board-actions">
+          <button type="button" class="act-mockup-btn" onclick="applyMockupStyle('S02')">📦 하단 실물 목업에 이 스타일 입혀보기</button>
+          <a href="../db5-5f2a9d84e1c7/?logo=1" target="_blank" rel="noopener" class="act-live-btn">쇼핑몰 실시간 적용 보기 &rarr;</a>
+        </div>
+      </div>
+
+      <div class="lockup-4grid">
+        <div class="lk-card">
+          <div class="lk-lbl">① 가로형 마스터 시그니처 (Light Ground)</div>
+          <div class="lk-stage" style="background:#FFFFFF;" id="svg-S02-horiz_light"><svg viewBox="0 0 260 64" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="s2g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#EE1D3E"/><stop offset="100%" stop-color="#B8102B"/></linearGradient></defs>
+  <rect x="8" y="10" width="152" height="44" rx="10" fill="url(#s2g1)"/>
+  <rect x="17" y="18" width="28" height="28" rx="6.5" fill="rgba(255,255,255,0.16)" stroke="#FFFFFF" stroke-width="1.6"/>
+  <path d="M14.5 29h3.5M44 29h3.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="31" cy="32" r="6.5" fill="#FFFFFF"/>
+  <text x="31" y="35.2" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="8.6" font-weight="900" fill="#C8102E">1s</text>
+  <text x="54" y="41" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="25" font-weight="900" letter-spacing="-0.6" fill="#FFFFFF">1-TOP</text>
+  <text x="172" y="28" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="9.5" font-weight="800" letter-spacing="1.5" fill="#D91B38">KR PATENT</text>
+  <text x="172" y="45" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="15" font-weight="900" letter-spacing="1.2" fill="#0F172A">VIETNAM</text>
+</svg></div>
+          <div class="lk-dl">
+            <button type="button" onclick="dlSvg('svg-S02-horiz_light','1TOP_S02_Horizontal_Light.svg')">SVG 벡터 저장</button>
+            <button type="button" onclick="dlPng('svg-S02-horiz_light','1TOP_S02_Horizontal_Light.png',2400)">투명 PNG(2400px)</button>
+          </div>
+        </div>
+
+        <div class="lk-card">
+          <div class="lk-lbl">② 가로형 다크 반전 시그니처 (Dark Ground)</div>
+          <div class="lk-stage dark" style="background:#111827;" id="svg-S02-horiz_dark"><svg viewBox="0 0 260 64" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="s2g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FF294B"/><stop offset="100%" stop-color="#C8102E"/></linearGradient></defs>
+  <rect x="8" y="10" width="152" height="44" rx="10" fill="url(#s2g2)"/>
+  <rect x="17" y="18" width="28" height="28" rx="6.5" fill="rgba(255,255,255,0.18)" stroke="#FFFFFF" stroke-width="1.6"/>
+  <circle cx="31" cy="32" r="6.5" fill="#FFFFFF"/>
+  <text x="31" y="35.2" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="8.6" font-weight="900" fill="#C8102E">1s</text>
+  <text x="54" y="41" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="25" font-weight="900" letter-spacing="-0.6" fill="#FFFFFF">1-TOP</text>
+  <text x="172" y="28" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="9.5" font-weight="800" letter-spacing="1.5" fill="#FDA4AF">KR PATENT</text>
+  <text x="172" y="45" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="15" font-weight="900" letter-spacing="1.2" fill="#FFFFFF">VIETNAM</text>
+</svg></div>
+          <div class="lk-dl">
+            <button type="button" onclick="dlSvg('svg-S02-horiz_dark','1TOP_S02_Horizontal_Dark.svg')">SVG 벡터 저장</button>
+            <button type="button" onclick="dlPng('svg-S02-horiz_dark','1TOP_S02_Horizontal_Dark.png',2400)">투명 PNG(2400px)</button>
+          </div>
+        </div>
+
+        <div class="lk-card">
+          <div class="lk-lbl">③ 세로형 패키지·인장 엠블럼 (Vertical Crest)</div>
+          <div class="lk-stage vert" style="background:#F8FAFC;" id="svg-S02-vertical"><svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+  <rect x="64" y="16" width="72" height="72" rx="18" fill="#D91B38"/>
+  <rect x="76" y="28" width="48" height="48" rx="11" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
+  <circle cx="100" cy="52" r="12" fill="#FFFFFF"/>
+  <text x="100" y="56.5" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="13" font-weight="900" fill="#D91B38">1s</text>
+  <text x="100" y="126" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="32" font-weight="900" letter-spacing="-0.8" fill="#0F172A">1-TOP</text>
+  <text x="100" y="150" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="10.5" font-weight="800" letter-spacing="2.4" fill="#D91B38">OFFICIAL VIETNAM</text>
+</svg></div>
+          <div class="lk-dl">
+            <button type="button" onclick="dlSvg('svg-S02-vertical','1TOP_S02_Vertical_Crest.svg')">SVG 벡터 저장</button>
+            <button type="button" onclick="dlPng('svg-S02-vertical','1TOP_S02_Vertical_Crest.png',2000)">투명 PNG(2000px)</button>
+          </div>
+        </div>
+
+        <div class="lk-card">
+          <div class="lk-lbl">④ SNS · Shopee · TikTok · 앱 심볼 (1:1 Icon)</div>
+          <div class="lk-stage icon-st" style="background:#F8FAFC;" id="svg-S02-icon"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="4" width="112" height="112" rx="24" fill="#D91B38"/>
+  <rect x="20" y="18" width="80" height="52" rx="13" fill="rgba(255,255,255,0.15)" stroke="#FFFFFF" stroke-width="2.4"/>
+  <circle cx="60" cy="44" r="12" fill="#FFFFFF"/>
+  <text x="60" y="48.5" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="13" font-weight="900" fill="#D91B38">1s</text>
+  <text x="60" y="97" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="24" font-weight="900" letter-spacing="-0.5" fill="#FFFFFF">1-TOP</text>
+</svg></div>
+          <div class="lk-dl">
+            <button type="button" onclick="dlSvg('svg-S02-icon','1TOP_S02_App_SNS_Icon.svg')">SVG 벡터 저장</button>
+            <button type="button" onclick="dlPng('svg-S02-icon','1TOP_S02_App_SNS_Icon_1024.png',1024)">정방형 PNG(1024px)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="palette-row">
+        <div class="pal-title">🎨 공식 지정 컬러 시스템 (클릭 시 HEX 복사 · 인쇄용 CMYK 병기)</div>
+        <div class="sw-grid">
+        <div class="sw-card" onclick="copyHex('#D91B38')" title="클릭하여 HEX 색상코드 복사">
+          <div class="sw-chip" style="background:#D91B38;color:#FFFFFF;">
+            <span>#D91B38</span>
+            <small>CLICK COPY</small>
+          </div>
+          <div class="sw-info">
+            <strong>Atelier Crimson</strong>
+            <div class="sw-role">Primary Emblem Block</div>
+            <div class="sw-codes">RGB 217, 27, 56<br>C8 M98 Y76 K2</div>
+          </div>
+        </div>
+        <div class="sw-card" onclick="copyHex('#9F1239')" title="클릭하여 HEX 색상코드 복사">
+          <div class="sw-chip" style="background:#9F1239;color:#FFFFFF;">
+            <span>#9F1239</span>
+            <small>CLICK COPY</small>
+          </div>
+          <div class="sw-info">
+            <strong>Burgundy Depth</strong>
+            <div class="sw-role">Gradient Shadow</div>
+            <div class="sw-codes">RGB 159, 18, 57<br>C22 M98 Y62 K18</div>
+          </div>
+        </div>
+        <div class="sw-card" onclick="copyHex('#0F172A')" title="클릭하여 HEX 색상코드 복사">
+          <div class="sw-chip" style="background:#0F172A;color:#FFFFFF;">
+            <span>#0F172A</span>
+            <small>CLICK COPY</small>
+          </div>
+          <div class="sw-info">
+            <strong>Slate Charcoal</strong>
+            <div class="sw-role">Typography & Contrast</div>
+            <div class="sw-codes">RGB 15, 23, 42<br>C88 M76 Y52 K66</div>
+          </div>
+        </div>
+        <div class="sw-card" onclick="copyHex('#FFF1F2')" title="클릭하여 HEX 색상코드 복사">
+          <div class="sw-chip" style="background:#FFF1F2;color:#0F172A;">
+            <span>#FFF1F2</span>
+            <small>CLICK COPY</small>
+          </div>
+          <div class="sw-info">
+            <strong>Rose Quartz Tint</strong>
+            <div class="sw-role">Badge & Sub Surface</div>
+            <div class="sw-codes">RGB 255, 241, 242<br>C0 M8 Y4 K0</div>
+          </div>
+        </div></div>
+      </div>
+    </section>
+    
+    <section class="cibi-board" data-style-board="S03">
+      <div class="board-head">
+        <div>
+          <span class="board-pill" style="background:#D4AF37;">S03 · MASTER IDENTITY SYSTEM</span>
+          <h2>STYLE 03 · 프레스티지 블랙 × 샴페인 골드 BI <small>(Atelier Prestige Obsidian & Gold Identity)</small></h2>
+          <p class="board-concept">베트남 프리미엄 신혼·집들이 선물 시장을 겨냥해 옵시디언 블랙(#0D1017)과 메탈릭 샴페인 골드(#D4AF37) 더블 프레임 인장으로 권위와 품격을 극대화한 하이엔드 BI입니다.</p>
+          <div class="board-target"><strong>적용 권장 매체:</strong> DB7 백화점 명품관형 · 집들이/혼수 10P·20P 기프트박스 금박 인쇄 · VIP 보증카드</div>
+        </div>
+        <div class="board-actions">
+          <button type="button" class="act-mockup-btn" onclick="applyMockupStyle('S03')">📦 하단 실물 목업에 이 스타일 입혀보기</button>
+          <a href="../db5-5f2a9d84e1c7/?logo=2" target="_blank" rel="noopener" class="act-live-btn">쇼핑몰 실시간 적용 보기 &rarr;</a>
+        </div>
+      </div>
+
+      <div class="lockup-4grid">
+        <div class="lk-card">
+          <div class="lk-lbl">① 가로형 마스터 시그니처 (Light Ground)</div>
+          <div class="lk-stage" style="background:#FAF8F5;" id="svg-S03-horiz_light"><svg viewBox="0 0 260 64" xmlns="http://www.w3.org/2000/svg">
+  <rect x="6" y="10" width="248" height="44" rx="5" fill="#121620" stroke="#D4AF37" stroke-width="2"/>
+  <rect x="16" y="18" width="28" height="28" rx="3" fill="#D4AF37"/>
+  <rect x="20.5" y="22.5" width="19" height="19" rx="2" fill="none" stroke="#121620" stroke-width="1.6"/>
+  <text x="30" y="36" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="10.5" font-weight="900" fill="#121620">1s</text>
+  <text x="55" y="40.5" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="23.5" font-weight="900" letter-spacing="1" fill="#FFFFFF">1-TOP</text>
+  <line x1="149" y1="20" x2="149" y2="44" stroke="#D4AF37" stroke-width="1.2" opacity="0.7"/>
+  <text x="160" y="28.5" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="8.5" font-weight="800" letter-spacing="2.2" fill="#F7E199">ATELIER</text>
+  <text x="160" y="42.5" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="1.8" fill="#D4AF37">PRESTIGE</text>
+</svg></div>
+          <div class="lk-dl">
+            <button type="button" onclick="dlSvg('svg-S03-horiz_light','1TOP_S03_Horizontal_Light.svg')">SVG 벡터 저장</button>
+            <button type="button" onclick="dlPng('svg-S03-horiz_light','1TOP_S03_Horizontal_Light.png',2400)">투명 PNG(2400px)</button>
+          </div>
+        </div>
+
+        <div class="lk-card">
+          <div class="lk-lbl">② 가로형 다크 반전 시그니처 (Dark Ground)</div>
+          <div class="lk-stage dark" style="background:#0D1017;" id="svg-S03-horiz_dark"><svg viewBox="0 0 260 64" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="s3gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F7E199"/><stop offset="50%" stop-color="#D4AF37"/><stop offset="100%" stop-color="#A88220"/></linearGradient></defs>
+  <rect x="6" y="10" width="248" height="44" rx="5" fill="#121620" stroke="url(#s3gd)" stroke-width="2"/>
+  <rect x="16" y="18" width="28" height="28" rx="3" fill="url(#s3gd)"/>
+  <rect x="20.5" y="22.5" width="19" height="19" rx="2" fill="none" stroke="#121620" stroke-width="1.6"/>
+  <text x="30" y="36" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="10.5" font-weight="900" fill="#121620">1s</text>
+  <text x="55" y="40.5" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="23.5" font-weight="900" letter-spacing="1" fill="#FFFFFF">1-TOP</text>
+  <line x1="149" y1="20" x2="149" y2="44" stroke="#D4AF37" stroke-width="1.2" opacity="0.7"/>
+  <text x="160" y="28.5" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="8.5" font-weight="800" letter-spacing="2.2" fill="#F7E199">ATELIER</text>
+  <text x="160" y="42.5" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="1.8" fill="#D4AF37">PRESTIGE</text>
+</svg></div>
+          <div class="lk-dl">
+            <button type="button" onclick="dlSvg('svg-S03-horiz_dark','1TOP_S03_Horizontal_Dark.svg')">SVG 벡터 저장</button>
+            <button type="button" onclick="dlPng('svg-S03-horiz_dark','1TOP_S03_Horizontal_Dark.png',2400)">투명 PNG(2400px)</button>
+          </div>
+        </div>
+
+        <div class="lk-card">
+          <div class="lk-lbl">③ 세로형 패키지·인장 엠블럼 (Vertical Crest)</div>
+          <div class="lk-stage vert" style="background:#F8FAFC;" id="svg-S03-vertical"><svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+  <rect x="18" y="12" width="164" height="156" rx="8" fill="#0D1017" stroke="#D4AF37" stroke-width="2"/>
+  <rect x="74" y="26" width="52" height="52" rx="6" fill="#D4AF37"/>
+  <rect x="82" y="34" width="36" height="36" rx="3" fill="none" stroke="#0D1017" stroke-width="2"/>
+  <text x="100" y="57.5" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="16" font-weight="900" fill="#0D1017">1s</text>
+  <text x="100" y="118" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="29" font-weight="900" letter-spacing="2" fill="#FFFFFF">1-TOP</text>
+  <text x="100" y="144" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="10.5" font-weight="800" letter-spacing="3.2" fill="#D4AF37">ATELIER PRESTIGE</text>
+</svg></div>
+          <div class="lk-dl">
+            <button type="button" onclick="dlSvg('svg-S03-vertical','1TOP_S03_Vertical_Crest.svg')">SVG 벡터 저장</button>
+            <button type="button" onclick="dlPng('svg-S03-vertical','1TOP_S03_Vertical_Crest.png',2000)">투명 PNG(2000px)</button>
+          </div>
+        </div>
+
+        <div class="lk-card">
+          <div class="lk-lbl">④ SNS · Shopee · TikTok · 앱 심볼 (1:1 Icon)</div>
+          <div class="lk-stage icon-st" style="background:#F8FAFC;" id="svg-S03-icon"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="4" width="112" height="112" rx="22" fill="#0D1017" stroke="#D4AF37" stroke-width="3.5"/>
+  <rect x="36" y="20" width="48" height="44" rx="6" fill="#D4AF37"/>
+  <text x="60" y="48.5" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="18" font-weight="900" fill="#0D1017">1s</text>
+  <text x="60" y="94" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="22" font-weight="900" letter-spacing="1.4" fill="#F7E199">1-TOP</text>
+</svg></div>
+          <div class="lk-dl">
+            <button type="button" onclick="dlSvg('svg-S03-icon','1TOP_S03_App_SNS_Icon.svg')">SVG 벡터 저장</button>
+            <button type="button" onclick="dlPng('svg-S03-icon','1TOP_S03_App_SNS_Icon_1024.png',1024)">정방형 PNG(1024px)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="palette-row">
+        <div class="pal-title">🎨 공식 지정 컬러 시스템 (클릭 시 HEX 복사 · 인쇄용 CMYK 병기)</div>
+        <div class="sw-grid">
+        <div class="sw-card" onclick="copyHex('#0D1017')" title="클릭하여 HEX 색상코드 복사">
+          <div class="sw-chip" style="background:#0D1017;color:#FFFFFF;">
+            <span>#0D1017</span>
+            <small>CLICK COPY</small>
+          </div>
+          <div class="sw-info">
+            <strong>Obsidian Velvet</strong>
+            <div class="sw-role">Primary Luxury Ground</div>
+            <div class="sw-codes">RGB 13, 16, 23<br>C82 M74 Y62 K82</div>
+          </div>
+        </div>
+        <div class="sw-card" onclick="copyHex('#D4AF37')" title="클릭하여 HEX 색상코드 복사">
+          <div class="sw-chip" style="background:#D4AF37;color:#FFFFFF;">
+            <span>#D4AF37</span>
+            <small>CLICK COPY</small>
+          </div>
+          <div class="sw-info">
+            <strong>Champagne Gold</strong>
+            <div class="sw-role">Foil Frame & Emblem</div>
+            <div class="sw-codes">RGB 212, 175, 55<br>C18 M30 Y78 K4</div>
+          </div>
+        </div>
+        <div class="sw-card" onclick="copyHex('#F7E199')" title="클릭하여 HEX 색상코드 복사">
+          <div class="sw-chip" style="background:#F7E199;color:#0F172A;">
+            <span>#F7E199</span>
+            <small>CLICK COPY</small>
+          </div>
+          <div class="sw-info">
+            <strong>Luminous Gold Leaf</strong>
+            <div class="sw-role">Highlight Gradient</div>
+            <div class="sw-codes">RGB 247, 225, 153<br>C4 M9 Y46 K0</div>
+          </div>
+        </div>
+        <div class="sw-card" onclick="copyHex('#FAF8F5')" title="클릭하여 HEX 색상코드 복사">
+          <div class="sw-chip" style="background:#FAF8F5;color:#0F172A;">
+            <span>#FAF8F5</span>
+            <small>CLICK COPY</small>
+          </div>
+          <div class="sw-info">
+            <strong>Alabaster Porcelain</strong>
+            <div class="sw-role">Light Card Surface</div>
+            <div class="sw-codes">RGB 250, 248, 245<br>C2 M2 Y4 K0</div>
+          </div>
+        </div></div>
+      </div>
+    </section>
+    
+    <section class="cibi-board" data-style-board="S04">
+      <div class="board-head">
+        <div>
+          <span class="board-pill" style="background:#1D4ED8;">S04 · MASTER IDENTITY SYSTEM</span>
+          <h2>STYLE 04 · 로열 사파이어 공식몰 트러스트 BI <small>(Royal Sapphire Official Mall Identity)</small></h2>
+          <p class="board-concept">방금 최종 보정한 솔리드 로열 사파이어 블루(#1D4ED8→#102C7A) 명판과 듀얼 아크 오토락 심볼을 결합해 위생·안전·공식몰 신뢰도를 즉시 전달하는 클린 코퍼레이트 BI입니다.</p>
+          <div class="board-target"><strong>적용 권장 매체:</strong> DB5 대기업 공식몰형 · Shopee Mall / LazMall 공식 인증 스토어 · Quatest 1 보증서</div>
+        </div>
+        <div class="board-actions">
+          <button type="button" class="act-mockup-btn" onclick="applyMockupStyle('S04')">📦 하단 실물 목업에 이 스타일 입혀보기</button>
+          <a href="../db5-5f2a9d84e1c7/?logo=3" target="_blank" rel="noopener" class="act-live-btn">쇼핑몰 실시간 적용 보기 &rarr;</a>
+        </div>
+      </div>
+
+      <div class="lockup-4grid">
+        <div class="lk-card">
+          <div class="lk-lbl">① 가로형 마스터 시그니처 (Light Ground)</div>
+          <div class="lk-stage" style="background:#FFFFFF;" id="svg-S04-horiz_light"><svg viewBox="0 0 260 64" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="s4g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2563EB"/><stop offset="55%" stop-color="#1D4ED8"/><stop offset="100%" stop-color="#102C7A"/></linearGradient></defs>
+  <rect x="8" y="11" width="150" height="42" rx="10" fill="url(#s4g1)"/>
+  <g transform="translate(18, 19)">
+    <rect x="0" y="0" width="26" height="26" rx="6.5" fill="rgba(255,255,255,0.15)" stroke="#FFFFFF" stroke-width="1.5"/>
+    <path d="M13 5.2A7.8 7.8 0 0 1 20.6 12h-3.1a4.8 4.8 0 0 0-4.5-3.8V5.2z" fill="#93C5FD"/>
+    <path d="M13 20.8A7.8 7.8 0 0 1 5.4 14h3.1a4.8 4.8 0 0 0 4.5 3.8v3z" fill="#FFFFFF"/>
+    <circle cx="13" cy="13" r="2.6" fill="#FFFFFF"/>
+  </g>
+  <text x="53" y="40.5" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="24" font-weight="900" letter-spacing="-0.5" fill="#FFFFFF">1-TOP</text>
+  <text x="170" y="28.5" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="9.5" font-weight="800" letter-spacing="1.5" fill="#1D4ED8">OFFICIAL</text>
+  <text x="170" y="45" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="15" font-weight="900" letter-spacing="1" fill="#0F172A">VIETNAM</text>
+</svg></div>
+          <div class="lk-dl">
+            <button type="button" onclick="dlSvg('svg-S04-horiz_light','1TOP_S04_Horizontal_Light.svg')">SVG 벡터 저장</button>
+            <button type="button" onclick="dlPng('svg-S04-horiz_light','1TOP_S04_Horizontal_Light.png',2400)">투명 PNG(2400px)</button>
+          </div>
+        </div>
+
+        <div class="lk-card">
+          <div class="lk-lbl">② 가로형 다크 반전 시그니처 (Dark Ground)</div>
+          <div class="lk-stage dark" style="background:#0F1E4A;" id="svg-S04-horiz_dark"><svg viewBox="0 0 260 64" xmlns="http://www.w3.org/2000/svg">
+  <rect x="8" y="11" width="150" height="42" rx="10" fill="#2563EB" stroke="#93C5FD" stroke-width="1.2"/>
+  <g transform="translate(18, 19)">
+    <rect x="0" y="0" width="26" height="26" rx="6.5" fill="rgba(255,255,255,0.18)" stroke="#FFFFFF" stroke-width="1.5"/>
+    <path d="M13 5.2A7.8 7.8 0 0 1 20.6 12h-3.1a4.8 4.8 0 0 0-4.5-3.8V5.2z" fill="#BAE6FD"/>
+    <path d="M13 20.8A7.8 7.8 0 0 1 5.4 14h3.1a4.8 4.8 0 0 0 4.5 3.8v3z" fill="#FFFFFF"/>
+    <circle cx="13" cy="13" r="2.6" fill="#FFFFFF"/>
+  </g>
+  <text x="53" y="40.5" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="24" font-weight="900" letter-spacing="-0.5" fill="#FFFFFF">1-TOP</text>
+  <text x="170" y="28.5" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="9.5" font-weight="800" letter-spacing="1.5" fill="#93C5FD">OFFICIAL</text>
+  <text x="170" y="45" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="15" font-weight="900" letter-spacing="1" fill="#FFFFFF">VIETNAM</text>
+</svg></div>
+          <div class="lk-dl">
+            <button type="button" onclick="dlSvg('svg-S04-horiz_dark','1TOP_S04_Horizontal_Dark.svg')">SVG 벡터 저장</button>
+            <button type="button" onclick="dlPng('svg-S04-horiz_dark','1TOP_S04_Horizontal_Dark.png',2400)">투명 PNG(2400px)</button>
+          </div>
+        </div>
+
+        <div class="lk-card">
+          <div class="lk-lbl">③ 세로형 패키지·인장 엠블럼 (Vertical Crest)</div>
+          <div class="lk-stage vert" style="background:#F8FAFC;" id="svg-S04-vertical"><svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+  <rect x="64" y="16" width="72" height="72" rx="18" fill="#1D4ED8"/>
+  <circle cx="100" cy="52" r="21" fill="none" stroke="#93C5FD" stroke-width="4" stroke-dasharray="48 18"/>
+  <circle cx="100" cy="52" r="7" fill="#FFFFFF"/>
+  <text x="100" y="126" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="32" font-weight="900" letter-spacing="-0.8" fill="#0F172A">1-TOP</text>
+  <text x="100" y="150" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="10.5" font-weight="800" letter-spacing="2.4" fill="#1D4ED8">OFFICIAL STORE VN</text>
+</svg></div>
+          <div class="lk-dl">
+            <button type="button" onclick="dlSvg('svg-S04-vertical','1TOP_S04_Vertical_Crest.svg')">SVG 벡터 저장</button>
+            <button type="button" onclick="dlPng('svg-S04-vertical','1TOP_S04_Vertical_Crest.png',2000)">투명 PNG(2000px)</button>
+          </div>
+        </div>
+
+        <div class="lk-card">
+          <div class="lk-lbl">④ SNS · Shopee · TikTok · 앱 심볼 (1:1 Icon)</div>
+          <div class="lk-stage icon-st" style="background:#F8FAFC;" id="svg-S04-icon"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="s4gi" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2563EB"/><stop offset="100%" stop-color="#102C7A"/></linearGradient></defs>
+  <rect x="4" y="4" width="112" height="112" rx="26" fill="url(#s4gi)"/>
+  <circle cx="60" cy="45" r="20" fill="none" stroke="#93C5FD" stroke-width="4.5" stroke-dasharray="44 16"/>
+  <circle cx="60" cy="45" r="6.5" fill="#FFFFFF"/>
+  <text x="60" y="96" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="24" font-weight="900" letter-spacing="-0.5" fill="#FFFFFF">1-TOP</text>
+</svg></div>
+          <div class="lk-dl">
+            <button type="button" onclick="dlSvg('svg-S04-icon','1TOP_S04_App_SNS_Icon.svg')">SVG 벡터 저장</button>
+            <button type="button" onclick="dlPng('svg-S04-icon','1TOP_S04_App_SNS_Icon_1024.png',1024)">정방형 PNG(1024px)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="palette-row">
+        <div class="pal-title">🎨 공식 지정 컬러 시스템 (클릭 시 HEX 복사 · 인쇄용 CMYK 병기)</div>
+        <div class="sw-grid">
+        <div class="sw-card" onclick="copyHex('#1D4ED8')" title="클릭하여 HEX 색상코드 복사">
+          <div class="sw-chip" style="background:#1D4ED8;color:#FFFFFF;">
+            <span>#1D4ED8</span>
+            <small>CLICK COPY</small>
+          </div>
+          <div class="sw-info">
+            <strong>Royal Sapphire</strong>
+            <div class="sw-role">Primary Trust Block</div>
+            <div class="sw-codes">RGB 29, 78, 216<br>C88 M66 Y0 K0</div>
+          </div>
+        </div>
+        <div class="sw-card" onclick="copyHex('#102C7A')" title="클릭하여 HEX 색상코드 복사">
+          <div class="sw-chip" style="background:#102C7A;color:#FFFFFF;">
+            <span>#102C7A</span>
+            <small>CLICK COPY</small>
+          </div>
+          <div class="sw-info">
+            <strong>Midnight Indigo</strong>
+            <div class="sw-role">Deep Authority Shade</div>
+            <div class="sw-codes">RGB 16, 44, 122<br>C98 M84 Y12 K24</div>
+          </div>
+        </div>
+        <div class="sw-card" onclick="copyHex('#93C5FD')" title="클릭하여 HEX 색상코드 복사">
+          <div class="sw-chip" style="background:#93C5FD;color:#0F172A;">
+            <span>#93C5FD</span>
+            <small>CLICK COPY</small>
+          </div>
+          <div class="sw-info">
+            <strong>Crystal Sky Arc</strong>
+            <div class="sw-role">Swirl Highlight</div>
+            <div class="sw-codes">RGB 147, 197, 253<br>C40 M12 Y0 K0</div>
+          </div>
+        </div>
+        <div class="sw-card" onclick="copyHex('#EFF6FF')" title="클릭하여 HEX 색상코드 복사">
+          <div class="sw-chip" style="background:#EFF6FF;color:#0F172A;">
+            <span>#EFF6FF</span>
+            <small>CLICK COPY</small>
+          </div>
+          <div class="sw-info">
+            <strong>Ice Mall Surface</strong>
+            <div class="sw-role">Clean Sub Tint</div>
+            <div class="sw-codes">RGB 239, 246, 255<br>C6 M2 Y0 K0</div>
+          </div>
+        </div></div>
+      </div>
+    </section>
+    
+    <section class="cibi-board" data-style-board="S05">
+      <div class="board-head">
+        <div>
+          <span class="board-pill" style="background:#FF2446;">S05 · MASTER IDENTITY SYSTEM</span>
+          <h2>STYLE 05 · 다크 네이비 × 네온 크림슨 모바일 BI <small>(Mobile Max-Contrast Navy & Crimson Identity)</small></h2>
+          <p class="board-concept">스마트폰 야외 화면과 숏폼 영상에서 명암비 15.8:1의 압도적 주목도를 내도록 인크 네이비(#0B1120) 위에 네온 크림슨(#FF2446) ‘1s’ 심볼과 스카이 민트 배지를 조합한 디지털 퍼스트 BI입니다.</p>
+          <div class="board-target"><strong>적용 권장 매체:</strong> DB2·DB9·DB10 모바일 커머스 · TikTok / Reels / Shorts 영상 워터마크 · 앱 푸시 아이콘</div>
+        </div>
+        <div class="board-actions">
+          <button type="button" class="act-mockup-btn" onclick="applyMockupStyle('S05')">📦 하단 실물 목업에 이 스타일 입혀보기</button>
+          <a href="../db5-5f2a9d84e1c7/?logo=4" target="_blank" rel="noopener" class="act-live-btn">쇼핑몰 실시간 적용 보기 &rarr;</a>
+        </div>
+      </div>
+
+      <div class="lockup-4grid">
+        <div class="lk-card">
+          <div class="lk-lbl">① 가로형 마스터 시그니처 (Light Ground)</div>
+          <div class="lk-stage" style="background:#F8FAFC;" id="svg-S05-horiz_light"><svg viewBox="0 0 260 64" xmlns="http://www.w3.org/2000/svg">
+  <rect x="8" y="12" width="42" height="40" rx="11" fill="#FF2446"/>
+  <circle cx="29" cy="32" r="12.5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+  <text x="29" y="36.2" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="12" font-weight="900" fill="#FFFFFF">1s</text>
+  <text x="60" y="42" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="27" font-weight="900" letter-spacing="-0.6" fill="#0B1120">1-TOP</text>
+  <rect x="158" y="20" width="88" height="24" rx="7" fill="#0B1120"/>
+  <text x="202" y="35.8" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="1.2" fill="#38BDF8">VIETNAM</text>
+</svg></div>
+          <div class="lk-dl">
+            <button type="button" onclick="dlSvg('svg-S05-horiz_light','1TOP_S05_Horizontal_Light.svg')">SVG 벡터 저장</button>
+            <button type="button" onclick="dlPng('svg-S05-horiz_light','1TOP_S05_Horizontal_Light.png',2400)">투명 PNG(2400px)</button>
+          </div>
+        </div>
+
+        <div class="lk-card">
+          <div class="lk-lbl">② 가로형 다크 반전 시그니처 (Dark Ground)</div>
+          <div class="lk-stage dark" style="background:#0B1120;" id="svg-S05-horiz_dark"><svg viewBox="0 0 260 64" xmlns="http://www.w3.org/2000/svg">
+  <rect x="8" y="12" width="42" height="40" rx="11" fill="#FF2446"/>
+  <circle cx="29" cy="32" r="12.5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+  <text x="29" y="36.2" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="12" font-weight="900" fill="#FFFFFF">1s</text>
+  <text x="60" y="42" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="27" font-weight="900" letter-spacing="-0.6" fill="#FFFFFF">1-TOP</text>
+  <rect x="158" y="20" width="88" height="24" rx="7" fill="rgba(56,189,248,0.18)" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="202" y="35.8" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="1.2" fill="#7DD3FC">VIETNAM</text>
+</svg></div>
+          <div class="lk-dl">
+            <button type="button" onclick="dlSvg('svg-S05-horiz_dark','1TOP_S05_Horizontal_Dark.svg')">SVG 벡터 저장</button>
+            <button type="button" onclick="dlPng('svg-S05-horiz_dark','1TOP_S05_Horizontal_Dark.png',2400)">투명 PNG(2400px)</button>
+          </div>
+        </div>
+
+        <div class="lk-card">
+          <div class="lk-lbl">③ 세로형 패키지·인장 엠블럼 (Vertical Crest)</div>
+          <div class="lk-stage vert" style="background:#F8FAFC;" id="svg-S05-vertical"><svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+  <rect x="18" y="12" width="164" height="156" rx="20" fill="#0B1120"/>
+  <rect x="70" y="26" width="60" height="54" rx="15" fill="#FF2446"/>
+  <circle cx="100" cy="53" r="16" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>
+  <text x="100" y="58" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="15" font-weight="900" fill="#FFFFFF">1s</text>
+  <text x="100" y="118" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="30" font-weight="900" letter-spacing="-0.6" fill="#FFFFFF">1-TOP</text>
+  <text x="100" y="144" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="10.5" font-weight="800" letter-spacing="2.4" fill="#38BDF8">VIETNAM OFFICIAL</text>
+</svg></div>
+          <div class="lk-dl">
+            <button type="button" onclick="dlSvg('svg-S05-vertical','1TOP_S05_Vertical_Crest.svg')">SVG 벡터 저장</button>
+            <button type="button" onclick="dlPng('svg-S05-vertical','1TOP_S05_Vertical_Crest.png',2000)">투명 PNG(2000px)</button>
+          </div>
+        </div>
+
+        <div class="lk-card">
+          <div class="lk-lbl">④ SNS · Shopee · TikTok · 앱 심볼 (1:1 Icon)</div>
+          <div class="lk-stage icon-st" style="background:#F8FAFC;" id="svg-S05-icon"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="4" width="112" height="112" rx="28" fill="#0B1120"/>
+  <rect x="33" y="18" width="54" height="46" rx="14" fill="#FF2446"/>
+  <circle cx="60" cy="41" r="14" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
+  <text x="60" y="45.8" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="13.5" font-weight="900" fill="#FFFFFF">1s</text>
+  <text x="60" y="96" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="24" font-weight="900" letter-spacing="-0.5" fill="#FFFFFF">1-TOP</text>
+</svg></div>
+          <div class="lk-dl">
+            <button type="button" onclick="dlSvg('svg-S05-icon','1TOP_S05_App_SNS_Icon.svg')">SVG 벡터 저장</button>
+            <button type="button" onclick="dlPng('svg-S05-icon','1TOP_S05_App_SNS_Icon_1024.png',1024)">정방형 PNG(1024px)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="palette-row">
+        <div class="pal-title">🎨 공식 지정 컬러 시스템 (클릭 시 HEX 복사 · 인쇄용 CMYK 병기)</div>
+        <div class="sw-grid">
+        <div class="sw-card" onclick="copyHex('#0B1120')" title="클릭하여 HEX 색상코드 복사">
+          <div class="sw-chip" style="background:#0B1120;color:#FFFFFF;">
+            <span>#0B1120</span>
+            <small>CLICK COPY</small>
+          </div>
+          <div class="sw-info">
+            <strong>Deep Ink Navy</strong>
+            <div class="sw-role">Full Header Bar Ground</div>
+            <div class="sw-codes">RGB 11, 17, 32<br>C90 M78 Y50 K72</div>
+          </div>
+        </div>
+        <div class="sw-card" onclick="copyHex('#FF2446')" title="클릭하여 HEX 색상코드 복사">
+          <div class="sw-chip" style="background:#FF2446;color:#FFFFFF;">
+            <span>#FF2446</span>
+            <small>CLICK COPY</small>
+          </div>
+          <div class="sw-info">
+            <strong>Neon Lock Crimson</strong>
+            <div class="sw-role">High-Impact 1s Symbol</div>
+            <div class="sw-codes">RGB 255, 36, 70<br>C0 M92 Y66 K0</div>
+          </div>
+        </div>
+        <div class="sw-card" onclick="copyHex('#38BDF8')" title="클릭하여 HEX 색상코드 복사">
+          <div class="sw-chip" style="background:#38BDF8;color:#FFFFFF;">
+            <span>#38BDF8</span>
+            <small>CLICK COPY</small>
+          </div>
+          <div class="sw-info">
+            <strong>Cyber Sky Mint</strong>
+            <div class="sw-role">Digital Sub Pill</div>
+            <div class="sw-codes">RGB 56, 189, 248<br>C68 M8 Y0 K0</div>
+          </div>
+        </div>
+        <div class="sw-card" onclick="copyHex('#FFFFFF')" title="클릭하여 HEX 색상코드 복사">
+          <div class="sw-chip" style="background:#FFFFFF;color:#0F172A;">
+            <span>#FFFFFF</span>
+            <small>CLICK COPY</small>
+          </div>
+          <div class="sw-info">
+            <strong>Pure Signal White</strong>
+            <div class="sw-role">Max-Contrast Wordmark</div>
+            <div class="sw-codes">RGB 255, 255, 255<br>C0 M0 Y0 K0</div>
+          </div>
+        </div></div>
+      </div>
+    </section>
+    
+    <section class="cibi-board" data-style-board="S06">
+      <div class="board-head">
+        <div>
+          <span class="board-pill" style="background:#A8381F;">S06 · MASTER IDENTITY SYSTEM</span>
+          <h2>STYLE 06 · 테라코타 & 에스프레소 서울리빙 BI <small>(Seoul Living Warm Ceramic & Tableware Identity)</small></h2>
+          <p class="board-concept">‘보관용기에서 식탁 그릇으로’라는 1-TOP 테이블웨어 철학을 따뜻한 테라코타 브릭(#B94426)과 에스프레소(#29201B), 양날개 용기 미니멀 픽토그램으로 풀어낸 K-리빙 감성 BI입니다.</p>
+          <div class="board-target"><strong>적용 권장 매체:</strong> DB4·DB6·DB8 K-리빙 셀렉트숍 · 파스텔 에디션 띠지(Sleeve) · 라이프스타일 룩북</div>
+        </div>
+        <div class="board-actions">
+          <button type="button" class="act-mockup-btn" onclick="applyMockupStyle('S06')">📦 하단 실물 목업에 이 스타일 입혀보기</button>
+          <a href="../db5-5f2a9d84e1c7/?logo=5" target="_blank" rel="noopener" class="act-live-btn">쇼핑몰 실시간 적용 보기 &rarr;</a>
+        </div>
+      </div>
+
+      <div class="lockup-4grid">
+        <div class="lk-card">
+          <div class="lk-lbl">① 가로형 마스터 시그니처 (Light Ground)</div>
+          <div class="lk-stage" style="background:#FFFDF9;" id="svg-S06-horiz_light"><svg viewBox="0 0 260 64" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="s6g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#B94426"/><stop offset="100%" stop-color="#8A2D15"/></linearGradient></defs>
+  <rect x="8" y="11" width="148" height="42" rx="10" fill="url(#s6g1)"/>
+  <rect x="17" y="19" width="26" height="26" rx="6" fill="#FFF8F1"/>
+  <rect x="22" y="25" width="16" height="14" rx="3" fill="none" stroke="#9A3412" stroke-width="2"/>
+  <line x1="20" y1="30" x2="40" y2="30" stroke="#9A3412" stroke-width="2"/>
+  <text x="51" y="40.5" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="24" font-weight="900" letter-spacing="-0.4" fill="#FFFDF9">1-TOP</text>
+  <text x="168" y="28.5" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="9.2" font-weight="800" letter-spacing="1.4" fill="#9A3412">K-LIVING</text>
+  <text x="168" y="44.5" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="14.2" font-weight="900" letter-spacing="0.8" fill="#29201B">SEOUL · VN</text>
+</svg></div>
+          <div class="lk-dl">
+            <button type="button" onclick="dlSvg('svg-S06-horiz_light','1TOP_S06_Horizontal_Light.svg')">SVG 벡터 저장</button>
+            <button type="button" onclick="dlPng('svg-S06-horiz_light','1TOP_S06_Horizontal_Light.png',2400)">투명 PNG(2400px)</button>
+          </div>
+        </div>
+
+        <div class="lk-card">
+          <div class="lk-lbl">② 가로형 다크 반전 시그니처 (Dark Ground)</div>
+          <div class="lk-stage dark" style="background:#231B17;" id="svg-S06-horiz_dark"><svg viewBox="0 0 260 64" xmlns="http://www.w3.org/2000/svg">
+  <rect x="8" y="11" width="148" height="42" rx="10" fill="#C24E30"/>
+  <rect x="17" y="19" width="26" height="26" rx="6" fill="#FFFDF9"/>
+  <rect x="22" y="25" width="16" height="14" rx="3" fill="none" stroke="#9A3412" stroke-width="2"/>
+  <line x1="20" y1="30" x2="40" y2="30" stroke="#9A3412" stroke-width="2"/>
+  <text x="51" y="40.5" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="24" font-weight="900" letter-spacing="-0.4" fill="#FFFDF9">1-TOP</text>
+  <text x="168" y="28.5" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="9.2" font-weight="800" letter-spacing="1.4" fill="#FDBA74">K-LIVING</text>
+  <text x="168" y="44.5" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="14.2" font-weight="900" letter-spacing="0.8" fill="#FFFDF9">SEOUL · VN</text>
+</svg></div>
+          <div class="lk-dl">
+            <button type="button" onclick="dlSvg('svg-S06-horiz_dark','1TOP_S06_Horizontal_Dark.svg')">SVG 벡터 저장</button>
+            <button type="button" onclick="dlPng('svg-S06-horiz_dark','1TOP_S06_Horizontal_Dark.png',2400)">투명 PNG(2400px)</button>
+          </div>
+        </div>
+
+        <div class="lk-card">
+          <div class="lk-lbl">③ 세로형 패키지·인장 엠블럼 (Vertical Crest)</div>
+          <div class="lk-stage vert" style="background:#F8FAFC;" id="svg-S06-vertical"><svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+  <rect x="64" y="16" width="72" height="72" rx="18" fill="#A8381F"/>
+  <rect x="80" y="34" width="40" height="34" rx="7" fill="none" stroke="#FFFDF9" stroke-width="3.2"/>
+  <line x1="74" y1="45" x2="126" y2="45" stroke="#FFFDF9" stroke-width="3.2" stroke-linecap="round"/>
+  <text x="100" y="126" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="31" font-weight="900" letter-spacing="-0.5" fill="#29201B">1-TOP</text>
+  <text x="100" y="150" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="10.5" font-weight="800" letter-spacing="2.4" fill="#A8381F">SEOUL K-LIVING</text>
+</svg></div>
+          <div class="lk-dl">
+            <button type="button" onclick="dlSvg('svg-S06-vertical','1TOP_S06_Vertical_Crest.svg')">SVG 벡터 저장</button>
+            <button type="button" onclick="dlPng('svg-S06-vertical','1TOP_S06_Vertical_Crest.png',2000)">투명 PNG(2000px)</button>
+          </div>
+        </div>
+
+        <div class="lk-card">
+          <div class="lk-lbl">④ SNS · Shopee · TikTok · 앱 심볼 (1:1 Icon)</div>
+          <div class="lk-stage icon-st" style="background:#F8FAFC;" id="svg-S06-icon"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="4" width="112" height="112" rx="26" fill="#A8381F"/>
+  <rect x="38" y="22" width="44" height="36" rx="8" fill="none" stroke="#FFFDF9" stroke-width="3.5"/>
+  <line x1="31" y1="34" x2="89" y2="34" stroke="#FFFDF9" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="60" y="96" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="24" font-weight="900" letter-spacing="-0.4" fill="#FFFDF9">1-TOP</text>
+</svg></div>
+          <div class="lk-dl">
+            <button type="button" onclick="dlSvg('svg-S06-icon','1TOP_S06_App_SNS_Icon.svg')">SVG 벡터 저장</button>
+            <button type="button" onclick="dlPng('svg-S06-icon','1TOP_S06_App_SNS_Icon_1024.png',1024)">정방형 PNG(1024px)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="palette-row">
+        <div class="pal-title">🎨 공식 지정 컬러 시스템 (클릭 시 HEX 복사 · 인쇄용 CMYK 병기)</div>
+        <div class="sw-grid">
+        <div class="sw-card" onclick="copyHex('#B94426')" title="클릭하여 HEX 색상코드 복사">
+          <div class="sw-chip" style="background:#B94426;color:#FFFFFF;">
+            <span>#B94426</span>
+            <small>CLICK COPY</small>
+          </div>
+          <div class="sw-info">
+            <strong>Terracotta Kiln</strong>
+            <div class="sw-role">Primary Warm Plate</div>
+            <div class="sw-codes">RGB 185, 68, 38<br>C18 M82 Y88 K8</div>
+          </div>
+        </div>
+        <div class="sw-card" onclick="copyHex('#29201B')" title="클릭하여 HEX 색상코드 복사">
+          <div class="sw-chip" style="background:#29201B;color:#FFFFFF;">
+            <span>#29201B</span>
+            <small>CLICK COPY</small>
+          </div>
+          <div class="sw-info">
+            <strong>Roasted Espresso</strong>
+            <div class="sw-role">Deep Earth Contrast</div>
+            <div class="sw-codes">RGB 41, 32, 27<br>C66 M72 Y74 K72</div>
+          </div>
+        </div>
+        <div class="sw-card" onclick="copyHex('#F3ECE2')" title="클릭하여 HEX 색상코드 복사">
+          <div class="sw-chip" style="background:#F3ECE2;color:#0F172A;">
+            <span>#F3ECE2</span>
+            <small>CLICK COPY</small>
+          </div>
+          <div class="sw-info">
+            <strong>Oat Linen Sand</strong>
+            <div class="sw-role">Editorial Sub Ground</div>
+            <div class="sw-codes">RGB 243, 236, 226<br>C5 M7 Y12 K0</div>
+          </div>
+        </div>
+        <div class="sw-card" onclick="copyHex('#FFFDF9')" title="클릭하여 HEX 색상코드 복사">
+          <div class="sw-chip" style="background:#FFFDF9;color:#0F172A;">
+            <span>#FFFDF9</span>
+            <small>CLICK COPY</small>
+          </div>
+          <div class="sw-info">
+            <strong>Porcelain Ivory</strong>
+            <div class="sw-role">Clean Ceramic White</div>
+            <div class="sw-codes">RGB 255, 253, 249<br>C0 M1 Y3 K0</div>
+          </div>
+        </div></div>
+      </div>
+    </section>
+    
+
+  <!-- Interactive Live Mockup Studio -->
+  <section class="mockup-studio" id="mockup-studio">
+    <div class="ms-head">
+      <div>
+        <div style="font-size:12px;font-weight:800;color:#6EE7B7;letter-spacing:0.12em;">LIVE APPLICATION SIMULATOR · 클릭 즉시 6종 실물 목업 동시 변환</div>
+        <h2>실전 패키지 · SNS 프로필 · 정품 스티커 · 모바일 헤더 BI 적용 시뮬레이터</h2>
+      </div>
+      <div class="ms-picks">
+        <button type="button" class="ms-pick active" data-ms-btn="S01" onclick="applyMockupStyle('S01')">S01 정품CI</button>
+        <button type="button" class="ms-pick" data-ms-btn="S02" onclick="applyMockupStyle('S02')">S02 크림슨</button>
+        <button type="button" class="ms-pick" data-ms-btn="S03" onclick="applyMockupStyle('S03')">S03 블랙·골드</button>
+        <button type="button" class="ms-pick" data-ms-btn="S04" onclick="applyMockupStyle('S04')">S04 로열블루</button>
+        <button type="button" class="ms-pick" data-ms-btn="S05" onclick="applyMockupStyle('S05')">S05 네이비·네온</button>
+        <button type="button" class="ms-pick" data-ms-btn="S06" onclick="applyMockupStyle('S06')">S06 테라코타</button>
+      </div>
+    </div>
+
+    <div class="ms-grid">
+      <div class="mk-box">
+        <div class="mk-lbl">MOCKUP 01 · 스마트폰 자사몰(1-top.vn) 상단 헤더</div>
+        <div class="mk-phone-hdr" id="mk-phone-hdr" style="background:#00464A;border-bottom:3px solid #EF423C;">
+          <div class="mk-phone-r1">
+            <div id="mk-slot-hdr"><svg viewBox="0 0 260 64" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(12,13) scale(1.15) translate(-465.5,-751.2)"><path transform="matrix(1,0,0,-1,475.6803,782.7222)" d="M0 0H-4.573V22.632C-4.573 26.383-6.227 28.414-9.535 28.724V29.359H0Z" fill="#FFFFFF"/><path transform="matrix(1,0,0,-1,505.5504,754.8018)" d="M0 0H-10.07V-27.92H-11.53C-13.378-27.92-14.481-27.047-14.838-25.298V0H-17.173C-19.671 0-21.471-.338-22.573-1.015-23.676-1.692-24.227-2.834-24.227-4.442V-4.653H-24.908V1.438H0Z" fill="#FFFFFF"/><path transform="matrix(1,0,0,-1,512.648,772.866)" d="M0 0C2.23-.066 4.252 .777 5.634 2.156 4.74 2.758 4.152 3.779 4.152 4.938 4.152 6.789 5.652 8.289 7.503 8.289 7.632 8.289 7.758 8.28 7.884 8.266 8.884 10.92 11.72 12.788 15.002 12.691 19.031 12.571 22.204 9.537 22.09 5.913 22.318 13.161 15.972 19.23 7.914 19.469 5.727 19.534 3.641 19.156 1.754 18.435 1.756 18.44 1.759 18.445 1.761 18.45 1.752 18.441 1.736 18.432 1.724 18.423 1.502 18.338 1.108 18.235 .685 18.049 .542 17.986 .07 17.809-.031 17.785-1.066 17.541-1.36 17.741-2.325 19.012-2.818 19.66-3.247 20.953-3.827 19.816-4.195 19.098-4.492 16.984-4.129 14.342-4.141 14.328-4.156 14.313-4.168 14.298-4.195 14.278-4.34 14.083-4.392 14.008-6.015 11.966-7.003 9.481-7.088 6.778-7.089 6.749-7.089 6.721-7.09 6.693-7.152 3.106-3.997 .118 0 0" fill="#FF4B44"/><path transform="matrix(1,0,0,-1,527.6593,763.23947)" d="M0 0C-2.155 .066-4.113-.721-5.492-2.017-4.683-2.629-4.158-3.596-4.158-4.689-4.158-6.539-5.658-8.04-7.509-8.04-7.612-8.04-7.715-8.033-7.816-8.024-8.738-10.8-11.638-12.781-15.014-12.677-19.043-12.554-22.213-9.517-22.096-5.893-22.331-13.141-15.99-19.216-7.933-19.462-5.745-19.528-3.659-19.152-1.772-18.433-1.774-18.439-1.777-18.443-1.779-18.449-1.77-18.439-1.753-18.431-1.742-18.421-1.52-18.336-1.125-18.234-.702-18.048-.559-17.986-.087-17.809 .014-17.786 1.05-17.542 1.343-17.742 2.307-19.014 2.799-19.663 3.227-20.956 3.809-19.82 4.176-19.102 4.476-16.988 4.115-14.346 4.127-14.331 4.143-14.316 4.155-14.302 4.182-14.282 4.326-14.087 4.378-14.012 6.004-11.972 6.994-9.487 7.081-6.784 7.082-6.756 7.083-6.727 7.084-6.699 7.149-3.113 3.997-.122 0 0" fill="#4785FF"/><path transform="matrix(1,0,0,-1,550.0347,753.3635)" d="M0 0C3.075 0 5.478-.705 7.21-2.115 8.942-3.526 9.808-5.457 9.808-7.911 9.808-10.477 9.016-12.458 7.432-13.854 5.848-15.251 3.584-15.949 .643-15.949H-.861C-2.64-15.949-3.82-16.104-4.401-16.414-5.21-16.809-5.614-17.683-5.614-19.037V-29.316H-7.121C-8.873-29.316-9.96-28.443-10.381-26.694V-5.711C-10.381-3.68-10.608-2.355-11.062-1.734-11.614-.973-12.831-.592-14.711-.592H-15.1V0ZM-5.614-11.549C-5.614-12.706-5.403-13.495-4.981-13.918-4.56-14.341-3.7-14.552-2.403-14.552 .419-14.552 2.462-14.059 3.727-13.072 4.992-12.085 5.625-10.477 5.625-8.249 5.625-3.709 2.867-1.438-2.646-1.438H-5.614Z" fill="#FFFFFF"/></g>
+  <line x1="133" y1="15" x2="133" y2="49" stroke="rgba(255,255,255,0.32)" stroke-width="1.4"/>
+  <text x="145" y="28" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="10.5" font-weight="800" letter-spacing="2" fill="#6EE7B7">KOREA PATENT</text>
+  <text x="145" y="45" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="15.5" font-weight="900" letter-spacing="1.5" fill="#FFFFFF">VIETNAM</text>
+</svg></div>
+            <span class="mk-bag-pill">Giỏ (1) · 732.000đ</span>
+          </div>
+          <div class="mk-phone-r2"><span>Bộ 10P·20P</span><span>OT-12 PP</span><span>Quatest 1</span></div>
+        </div>
+      </div>
+
+      <div class="mk-box">
+        <div class="mk-lbl">MOCKUP 02 · Shopee Mall · TikTok Shop · Zalo 공식 프로필</div>
+        <div class="mk-sns-row">
+          <div class="mk-avatar" id="mk-slot-avatar"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="4" width="112" height="112" rx="26" fill="#00464A"/>
+  <g transform="translate(60,46) scale(1.65) translate(-520.15,-768.05)"><path transform="matrix(1,0,0,-1,512.648,772.866)" d="M0 0C2.23-.066 4.252 .777 5.634 2.156 4.74 2.758 4.152 3.779 4.152 4.938 4.152 6.789 5.652 8.289 7.503 8.289 7.632 8.289 7.758 8.28 7.884 8.266 8.884 10.92 11.72 12.788 15.002 12.691 19.031 12.571 22.204 9.537 22.09 5.913 22.318 13.161 15.972 19.23 7.914 19.469 5.727 19.534 3.641 19.156 1.754 18.435 1.756 18.44 1.759 18.445 1.761 18.45 1.752 18.441 1.736 18.432 1.724 18.423 1.502 18.338 1.108 18.235 .685 18.049 .542 17.986 .07 17.809-.031 17.785-1.066 17.541-1.36 17.741-2.325 19.012-2.818 19.66-3.247 20.953-3.827 19.816-4.195 19.098-4.492 16.984-4.129 14.342-4.141 14.328-4.156 14.313-4.168 14.298-4.195 14.278-4.34 14.083-4.392 14.008-6.015 11.966-7.003 9.481-7.088 6.778-7.089 6.749-7.089 6.721-7.09 6.693-7.152 3.106-3.997 .118 0 0" fill="#FF4B44"/><path transform="matrix(1,0,0,-1,527.6593,763.23947)" d="M0 0C-2.155 .066-4.113-.721-5.492-2.017-4.683-2.629-4.158-3.596-4.158-4.689-4.158-6.539-5.658-8.04-7.509-8.04-7.612-8.04-7.715-8.033-7.816-8.024-8.738-10.8-11.638-12.781-15.014-12.677-19.043-12.554-22.213-9.517-22.096-5.893-22.331-13.141-15.99-19.216-7.933-19.462-5.745-19.528-3.659-19.152-1.772-18.433-1.774-18.439-1.777-18.443-1.779-18.449-1.77-18.439-1.753-18.431-1.742-18.421-1.52-18.336-1.125-18.234-.702-18.048-.559-17.986-.087-17.809 .014-17.786 1.05-17.542 1.343-17.742 2.307-19.014 2.799-19.663 3.227-20.956 3.809-19.82 4.176-19.102 4.476-16.988 4.115-14.346 4.127-14.331 4.143-14.316 4.155-14.302 4.182-14.282 4.326-14.087 4.378-14.012 6.004-11.972 6.994-9.487 7.081-6.784 7.082-6.756 7.083-6.727 7.084-6.699 7.149-3.113 3.997-.122 0 0" fill="#5B95FF"/></g>
+  <text x="60" y="96" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="22" font-weight="900" letter-spacing="1.2" fill="#FFFFFF">1TOP</text>
+</svg></div>
+          <div>
+            <strong style="font-size:14.5px;display:block;">1-TOP Vietnam Official Mall</strong>
+            <span style="font-size:12px;color:#047857;font-weight:800;">✔ Gian Hàng Chính Hãng · Quatest 1 (5/5)</span>
+            <div style="font-size:11.5px;color:#64748B;margin-top:2px;">TikTok · Shopee · Zalo OA 통합 아바타</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mk-box">
+        <div class="mk-lbl">MOCKUP 03 · 10P·20P 선물세트 외박스 전면 인쇄</div>
+        <div class="mk-giftbox" id="mk-giftbox">
+          <div id="mk-slot-box"><svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="100" cy="54" r="36" fill="#00464A"/>
+  <g transform="translate(100,54) scale(1.45) translate(-520.15,-768.05)"><path transform="matrix(1,0,0,-1,512.648,772.866)" d="M0 0C2.23-.066 4.252 .777 5.634 2.156 4.74 2.758 4.152 3.779 4.152 4.938 4.152 6.789 5.652 8.289 7.503 8.289 7.632 8.289 7.758 8.28 7.884 8.266 8.884 10.92 11.72 12.788 15.002 12.691 19.031 12.571 22.204 9.537 22.09 5.913 22.318 13.161 15.972 19.23 7.914 19.469 5.727 19.534 3.641 19.156 1.754 18.435 1.756 18.44 1.759 18.445 1.761 18.45 1.752 18.441 1.736 18.432 1.724 18.423 1.502 18.338 1.108 18.235 .685 18.049 .542 17.986 .07 17.809-.031 17.785-1.066 17.541-1.36 17.741-2.325 19.012-2.818 19.66-3.247 20.953-3.827 19.816-4.195 19.098-4.492 16.984-4.129 14.342-4.141 14.328-4.156 14.313-4.168 14.298-4.195 14.278-4.34 14.083-4.392 14.008-6.015 11.966-7.003 9.481-7.088 6.778-7.089 6.749-7.089 6.721-7.09 6.693-7.152 3.106-3.997 .118 0 0" fill="#FF4B44"/><path transform="matrix(1,0,0,-1,527.6593,763.23947)" d="M0 0C-2.155 .066-4.113-.721-5.492-2.017-4.683-2.629-4.158-3.596-4.158-4.689-4.158-6.539-5.658-8.04-7.509-8.04-7.612-8.04-7.715-8.033-7.816-8.024-8.738-10.8-11.638-12.781-15.014-12.677-19.043-12.554-22.213-9.517-22.096-5.893-22.331-13.141-15.99-19.216-7.933-19.462-5.745-19.528-3.659-19.152-1.772-18.433-1.774-18.439-1.777-18.443-1.779-18.449-1.77-18.439-1.753-18.431-1.742-18.421-1.52-18.336-1.125-18.234-.702-18.048-.559-17.986-.087-17.809 .014-17.786 1.05-17.542 1.343-17.742 2.307-19.014 2.799-19.663 3.227-20.956 3.809-19.82 4.176-19.102 4.476-16.988 4.115-14.346 4.127-14.331 4.143-14.316 4.155-14.302 4.182-14.282 4.326-14.087 4.378-14.012 6.004-11.972 6.994-9.487 7.081-6.784 7.082-6.756 7.083-6.727 7.084-6.699 7.149-3.113 3.997-.122 0 0" fill="#5B95FF"/></g>
+  <g transform="translate(43,103) scale(1.2) translate(-465.5,-751.2)"><path transform="matrix(1,0,0,-1,475.6803,782.7222)" d="M0 0H-4.573V22.632C-4.573 26.383-6.227 28.414-9.535 28.724V29.359H0Z" fill="#111827"/><path transform="matrix(1,0,0,-1,505.5504,754.8018)" d="M0 0H-10.07V-27.92H-11.53C-13.378-27.92-14.481-27.047-14.838-25.298V0H-17.173C-19.671 0-21.471-.338-22.573-1.015-23.676-1.692-24.227-2.834-24.227-4.442V-4.653H-24.908V1.438H0Z" fill="#111827"/><path transform="matrix(1,0,0,-1,512.648,772.866)" d="M0 0C2.23-.066 4.252 .777 5.634 2.156 4.74 2.758 4.152 3.779 4.152 4.938 4.152 6.789 5.652 8.289 7.503 8.289 7.632 8.289 7.758 8.28 7.884 8.266 8.884 10.92 11.72 12.788 15.002 12.691 19.031 12.571 22.204 9.537 22.09 5.913 22.318 13.161 15.972 19.23 7.914 19.469 5.727 19.534 3.641 19.156 1.754 18.435 1.756 18.44 1.759 18.445 1.761 18.45 1.752 18.441 1.736 18.432 1.724 18.423 1.502 18.338 1.108 18.235 .685 18.049 .542 17.986 .07 17.809-.031 17.785-1.066 17.541-1.36 17.741-2.325 19.012-2.818 19.66-3.247 20.953-3.827 19.816-4.195 19.098-4.492 16.984-4.129 14.342-4.141 14.328-4.156 14.313-4.168 14.298-4.195 14.278-4.34 14.083-4.392 14.008-6.015 11.966-7.003 9.481-7.088 6.778-7.089 6.749-7.089 6.721-7.09 6.693-7.152 3.106-3.997 .118 0 0" fill="#EF423C"/><path transform="matrix(1,0,0,-1,527.6593,763.23947)" d="M0 0C-2.155 .066-4.113-.721-5.492-2.017-4.683-2.629-4.158-3.596-4.158-4.689-4.158-6.539-5.658-8.04-7.509-8.04-7.612-8.04-7.715-8.033-7.816-8.024-8.738-10.8-11.638-12.781-15.014-12.677-19.043-12.554-22.213-9.517-22.096-5.893-22.331-13.141-15.99-19.216-7.933-19.462-5.745-19.528-3.659-19.152-1.772-18.433-1.774-18.439-1.777-18.443-1.779-18.449-1.77-18.439-1.753-18.431-1.742-18.421-1.52-18.336-1.125-18.234-.702-18.048-.559-17.986-.087-17.809 .014-17.786 1.05-17.542 1.343-17.742 2.307-19.014 2.799-19.663 3.227-20.956 3.809-19.82 4.176-19.102 4.476-16.988 4.115-14.346 4.127-14.331 4.143-14.316 4.155-14.302 4.182-14.282 4.326-14.087 4.378-14.012 6.004-11.972 6.994-9.487 7.081-6.784 7.082-6.756 7.083-6.727 7.084-6.699 7.149-3.113 3.997-.122 0 0" fill="#203E81"/><path transform="matrix(1,0,0,-1,550.0347,753.3635)" d="M0 0C3.075 0 5.478-.705 7.21-2.115 8.942-3.526 9.808-5.457 9.808-7.911 9.808-10.477 9.016-12.458 7.432-13.854 5.848-15.251 3.584-15.949 .643-15.949H-.861C-2.64-15.949-3.82-16.104-4.401-16.414-5.21-16.809-5.614-17.683-5.614-19.037V-29.316H-7.121C-8.873-29.316-9.96-28.443-10.381-26.694V-5.711C-10.381-3.68-10.608-2.355-11.062-1.734-11.614-.973-12.831-.592-14.711-.592H-15.1V0ZM-5.614-11.549C-5.614-12.706-5.403-13.495-4.981-13.918-4.56-14.341-3.7-14.552-2.403-14.552 .419-14.552 2.462-14.059 3.727-13.072 4.992-12.085 5.625-10.477 5.625-8.249 5.625-3.709 2.867-1.438-2.646-1.438H-5.614Z" fill="#111827"/></g>
+  <text x="100" y="156" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="9.8" font-weight="800" letter-spacing="2.4" fill="#00464A">1S AUTO-LOCK · ECOZEN</text>
+</svg></div>
+          <div style="font-size:11.5px;font-weight:800;color:#475569;">SK ECOZEN® CRYSTAL GIFT COLLECTION · 10P / 20P</div>
+        </div>
+      </div>
+
+      <div class="mk-box">
+        <div class="mk-lbl">MOCKUP 04 · 외박스 개봉영상(Video Unbox) 24h 교환 봉인씰</div>
+        <div class="mk-sticker">
+          <div class="mk-sticker-ic" id="mk-slot-sticker"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="4" width="112" height="112" rx="26" fill="#00464A"/>
+  <g transform="translate(60,46) scale(1.65) translate(-520.15,-768.05)"><path transform="matrix(1,0,0,-1,512.648,772.866)" d="M0 0C2.23-.066 4.252 .777 5.634 2.156 4.74 2.758 4.152 3.779 4.152 4.938 4.152 6.789 5.652 8.289 7.503 8.289 7.632 8.289 7.758 8.28 7.884 8.266 8.884 10.92 11.72 12.788 15.002 12.691 19.031 12.571 22.204 9.537 22.09 5.913 22.318 13.161 15.972 19.23 7.914 19.469 5.727 19.534 3.641 19.156 1.754 18.435 1.756 18.44 1.759 18.445 1.761 18.45 1.752 18.441 1.736 18.432 1.724 18.423 1.502 18.338 1.108 18.235 .685 18.049 .542 17.986 .07 17.809-.031 17.785-1.066 17.541-1.36 17.741-2.325 19.012-2.818 19.66-3.247 20.953-3.827 19.816-4.195 19.098-4.492 16.984-4.129 14.342-4.141 14.328-4.156 14.313-4.168 14.298-4.195 14.278-4.34 14.083-4.392 14.008-6.015 11.966-7.003 9.481-7.088 6.778-7.089 6.749-7.089 6.721-7.09 6.693-7.152 3.106-3.997 .118 0 0" fill="#FF4B44"/><path transform="matrix(1,0,0,-1,527.6593,763.23947)" d="M0 0C-2.155 .066-4.113-.721-5.492-2.017-4.683-2.629-4.158-3.596-4.158-4.689-4.158-6.539-5.658-8.04-7.509-8.04-7.612-8.04-7.715-8.033-7.816-8.024-8.738-10.8-11.638-12.781-15.014-12.677-19.043-12.554-22.213-9.517-22.096-5.893-22.331-13.141-15.99-19.216-7.933-19.462-5.745-19.528-3.659-19.152-1.772-18.433-1.774-18.439-1.777-18.443-1.779-18.449-1.77-18.439-1.753-18.431-1.742-18.421-1.52-18.336-1.125-18.234-.702-18.048-.559-17.986-.087-17.809 .014-17.786 1.05-17.542 1.343-17.742 2.307-19.014 2.799-19.663 3.227-20.956 3.809-19.82 4.176-19.102 4.476-16.988 4.115-14.346 4.127-14.331 4.143-14.316 4.155-14.302 4.182-14.282 4.326-14.087 4.378-14.012 6.004-11.972 6.994-9.487 7.081-6.784 7.082-6.756 7.083-6.727 7.084-6.699 7.149-3.113 3.997-.122 0 0" fill="#5B95FF"/></g>
+  <text x="60" y="96" text-anchor="middle" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="22" font-weight="900" letter-spacing="1.2" fill="#FFFFFF">1TOP</text>
+</svg></div>
+          <div>
+            <strong style="font-size:13px;display:block;">QUAY VIDEO MỞ HỘP (UNBOX)</strong>
+            <span style="font-size:11.5px;">Đổi mới 100% miễn phí trong 24h nếu nứt vỡ khi vận chuyển · Zalo OA</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="mk-box">
+        <div class="mk-lbl">MOCKUP 05 · 베트남 정품 한글·베트남어 보조라벨 (Tem phụ 893)</div>
+        <div class="mk-temphu">
+          <div class="mk-temphu-top">
+            <div id="mk-slot-tem"><svg viewBox="0 0 260 64" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(12,13) scale(1.15) translate(-465.5,-751.2)"><path transform="matrix(1,0,0,-1,475.6803,782.7222)" d="M0 0H-4.573V22.632C-4.573 26.383-6.227 28.414-9.535 28.724V29.359H0Z" fill="#111827"/><path transform="matrix(1,0,0,-1,505.5504,754.8018)" d="M0 0H-10.07V-27.92H-11.53C-13.378-27.92-14.481-27.047-14.838-25.298V0H-17.173C-19.671 0-21.471-.338-22.573-1.015-23.676-1.692-24.227-2.834-24.227-4.442V-4.653H-24.908V1.438H0Z" fill="#111827"/><path transform="matrix(1,0,0,-1,512.648,772.866)" d="M0 0C2.23-.066 4.252 .777 5.634 2.156 4.74 2.758 4.152 3.779 4.152 4.938 4.152 6.789 5.652 8.289 7.503 8.289 7.632 8.289 7.758 8.28 7.884 8.266 8.884 10.92 11.72 12.788 15.002 12.691 19.031 12.571 22.204 9.537 22.09 5.913 22.318 13.161 15.972 19.23 7.914 19.469 5.727 19.534 3.641 19.156 1.754 18.435 1.756 18.44 1.759 18.445 1.761 18.45 1.752 18.441 1.736 18.432 1.724 18.423 1.502 18.338 1.108 18.235 .685 18.049 .542 17.986 .07 17.809-.031 17.785-1.066 17.541-1.36 17.741-2.325 19.012-2.818 19.66-3.247 20.953-3.827 19.816-4.195 19.098-4.492 16.984-4.129 14.342-4.141 14.328-4.156 14.313-4.168 14.298-4.195 14.278-4.34 14.083-4.392 14.008-6.015 11.966-7.003 9.481-7.088 6.778-7.089 6.749-7.089 6.721-7.09 6.693-7.152 3.106-3.997 .118 0 0" fill="#EF423C"/><path transform="matrix(1,0,0,-1,527.6593,763.23947)" d="M0 0C-2.155 .066-4.113-.721-5.492-2.017-4.683-2.629-4.158-3.596-4.158-4.689-4.158-6.539-5.658-8.04-7.509-8.04-7.612-8.04-7.715-8.033-7.816-8.024-8.738-10.8-11.638-12.781-15.014-12.677-19.043-12.554-22.213-9.517-22.096-5.893-22.331-13.141-15.99-19.216-7.933-19.462-5.745-19.528-3.659-19.152-1.772-18.433-1.774-18.439-1.777-18.443-1.779-18.449-1.77-18.439-1.753-18.431-1.742-18.421-1.52-18.336-1.125-18.234-.702-18.048-.559-17.986-.087-17.809 .014-17.786 1.05-17.542 1.343-17.742 2.307-19.014 2.799-19.663 3.227-20.956 3.809-19.82 4.176-19.102 4.476-16.988 4.115-14.346 4.127-14.331 4.143-14.316 4.155-14.302 4.182-14.282 4.326-14.087 4.378-14.012 6.004-11.972 6.994-9.487 7.081-6.784 7.082-6.756 7.083-6.727 7.084-6.699 7.149-3.113 3.997-.122 0 0" fill="#203E81"/><path transform="matrix(1,0,0,-1,550.0347,753.3635)" d="M0 0C3.075 0 5.478-.705 7.21-2.115 8.942-3.526 9.808-5.457 9.808-7.911 9.808-10.477 9.016-12.458 7.432-13.854 5.848-15.251 3.584-15.949 .643-15.949H-.861C-2.64-15.949-3.82-16.104-4.401-16.414-5.21-16.809-5.614-17.683-5.614-19.037V-29.316H-7.121C-8.873-29.316-9.96-28.443-10.381-26.694V-5.711C-10.381-3.68-10.608-2.355-11.062-1.734-11.614-.973-12.831-.592-14.711-.592H-15.1V0ZM-5.614-11.549C-5.614-12.706-5.403-13.495-4.981-13.918-4.56-14.341-3.7-14.552-2.403-14.552 .419-14.552 2.462-14.059 3.727-13.072 4.992-12.085 5.625-10.477 5.625-8.249 5.625-3.709 2.867-1.438-2.646-1.438H-5.614Z" fill="#111827"/></g>
+  <line x1="133" y1="15" x2="133" y2="49" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="145" y="28" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="10.5" font-weight="800" letter-spacing="2" fill="#00464A">KOREA PATENT</text>
+  <text x="145" y="45" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="15.5" font-weight="900" letter-spacing="1.5" fill="#111827">VIETNAM</text>
+</svg></div>
+            <strong style="font-size:11px;">QCVN 12-1/BYT</strong>
+          </div>
+          <div><b>Tên SP:</b> Hộp bảo quản thực phẩm khóa 1 giây 1-TOP<br><b>Chất liệu:</b> Thân SK Ecozen® T110G (Riêng OT-12: BPA-Free PP)<br><b>Kiểm định:</b> Quatest 1 (26/TN4/2028/01~05) · Chịu nhiệt -20°C~110°C</div>
+        </div>
+      </div>
+
+      <div class="mk-box">
+        <div class="mk-lbl">MOCKUP 06 · 박스 동봉 정품 보증서 &amp; Zalo 재구매 쿠폰 카드</div>
+        <div class="mk-warranty" id="mk-warranty" style="background:#00464A;">
+          <div>
+            <div id="mk-slot-card"><svg viewBox="0 0 260 64" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(12,13) scale(1.15) translate(-465.5,-751.2)"><path transform="matrix(1,0,0,-1,475.6803,782.7222)" d="M0 0H-4.573V22.632C-4.573 26.383-6.227 28.414-9.535 28.724V29.359H0Z" fill="#FFFFFF"/><path transform="matrix(1,0,0,-1,505.5504,754.8018)" d="M0 0H-10.07V-27.92H-11.53C-13.378-27.92-14.481-27.047-14.838-25.298V0H-17.173C-19.671 0-21.471-.338-22.573-1.015-23.676-1.692-24.227-2.834-24.227-4.442V-4.653H-24.908V1.438H0Z" fill="#FFFFFF"/><path transform="matrix(1,0,0,-1,512.648,772.866)" d="M0 0C2.23-.066 4.252 .777 5.634 2.156 4.74 2.758 4.152 3.779 4.152 4.938 4.152 6.789 5.652 8.289 7.503 8.289 7.632 8.289 7.758 8.28 7.884 8.266 8.884 10.92 11.72 12.788 15.002 12.691 19.031 12.571 22.204 9.537 22.09 5.913 22.318 13.161 15.972 19.23 7.914 19.469 5.727 19.534 3.641 19.156 1.754 18.435 1.756 18.44 1.759 18.445 1.761 18.45 1.752 18.441 1.736 18.432 1.724 18.423 1.502 18.338 1.108 18.235 .685 18.049 .542 17.986 .07 17.809-.031 17.785-1.066 17.541-1.36 17.741-2.325 19.012-2.818 19.66-3.247 20.953-3.827 19.816-4.195 19.098-4.492 16.984-4.129 14.342-4.141 14.328-4.156 14.313-4.168 14.298-4.195 14.278-4.34 14.083-4.392 14.008-6.015 11.966-7.003 9.481-7.088 6.778-7.089 6.749-7.089 6.721-7.09 6.693-7.152 3.106-3.997 .118 0 0" fill="#FF4B44"/><path transform="matrix(1,0,0,-1,527.6593,763.23947)" d="M0 0C-2.155 .066-4.113-.721-5.492-2.017-4.683-2.629-4.158-3.596-4.158-4.689-4.158-6.539-5.658-8.04-7.509-8.04-7.612-8.04-7.715-8.033-7.816-8.024-8.738-10.8-11.638-12.781-15.014-12.677-19.043-12.554-22.213-9.517-22.096-5.893-22.331-13.141-15.99-19.216-7.933-19.462-5.745-19.528-3.659-19.152-1.772-18.433-1.774-18.439-1.777-18.443-1.779-18.449-1.77-18.439-1.753-18.431-1.742-18.421-1.52-18.336-1.125-18.234-.702-18.048-.559-17.986-.087-17.809 .014-17.786 1.05-17.542 1.343-17.742 2.307-19.014 2.799-19.663 3.227-20.956 3.809-19.82 4.176-19.102 4.476-16.988 4.115-14.346 4.127-14.331 4.143-14.316 4.155-14.302 4.182-14.282 4.326-14.087 4.378-14.012 6.004-11.972 6.994-9.487 7.081-6.784 7.082-6.756 7.083-6.727 7.084-6.699 7.149-3.113 3.997-.122 0 0" fill="#4785FF"/><path transform="matrix(1,0,0,-1,550.0347,753.3635)" d="M0 0C3.075 0 5.478-.705 7.21-2.115 8.942-3.526 9.808-5.457 9.808-7.911 9.808-10.477 9.016-12.458 7.432-13.854 5.848-15.251 3.584-15.949 .643-15.949H-.861C-2.64-15.949-3.82-16.104-4.401-16.414-5.21-16.809-5.614-17.683-5.614-19.037V-29.316H-7.121C-8.873-29.316-9.96-28.443-10.381-26.694V-5.711C-10.381-3.68-10.608-2.355-11.062-1.734-11.614-.973-12.831-.592-14.711-.592H-15.1V0ZM-5.614-11.549C-5.614-12.706-5.403-13.495-4.981-13.918-4.56-14.341-3.7-14.552-2.403-14.552 .419-14.552 2.462-14.059 3.727-13.072 4.992-12.085 5.625-10.477 5.625-8.249 5.625-3.709 2.867-1.438-2.646-1.438H-5.614Z" fill="#FFFFFF"/></g>
+  <line x1="133" y1="15" x2="133" y2="49" stroke="rgba(255,255,255,0.32)" stroke-width="1.4"/>
+  <text x="145" y="28" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="10.5" font-weight="800" letter-spacing="2" fill="#6EE7B7">KOREA PATENT</text>
+  <text x="145" y="45" font-family="'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif" font-size="15.5" font-weight="900" letter-spacing="1.5" fill="#FFFFFF">VIETNAM</text>
+</svg></div>
+            <div style="font-size:11.5px;opacity:0.9;">Quét QR Zalo Official nhận mã giảm 15% đơn tiếp theo (0% phí sàn)</div>
+          </div>
+          <div class="mk-qr">ZALO<br>VIP QR</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Typography & Misuse Guardrails -->
+  <section class="rules-2col">
+    <div class="rule-panel">
+      <h3>🔤 3개국어(VN · KR · EN) 공식 지정 서체 시스템</h3>
+      <p style="font-size:13.8px;color:#475569;margin:0 0 12px;">베트남어 성조 부호(ắ, ệ, ữ, ộ) 깨짐을 원천 방지하고 한·영·베 브랜드 톤을 통일하는 공식 웹/인쇄 서체 조합입니다.</p>
+      <div style="display:grid;gap:8px;font-size:13.5px;">
+        <div style="padding:10px 12px;background:#F8FAFC;border-radius:10px;border:1px solid #E2E8F0;"><b>1. 영문 로고·디스플레이:</b> Plus Jakarta Sans (Bold 700 ~ Black 900)</div>
+        <div style="padding:10px 12px;background:#F8FAFC;border-radius:10px;border:1px solid #E2E8F0;"><b>2. 베트남어 공식 본문·제목:</b> Be Vietnam Pro (Medium 500 ~ ExtraBold 800)</div>
+        <div style="padding:10px 12px;background:#F8FAFC;border-radius:10px;border:1px solid #E2E8F0;"><b>3. 한국어 공식 본문·제목:</b> Pretendard Variable (Medium 500 ~ ExtraBold 800)</div>
+        <div style="padding:10px 12px;background:#F8FAFC;border-radius:10px;border:1px solid #E2E8F0;"><b>4. 용량(ml)·치수(mm)·성적서 번호:</b> JetBrains Mono (Tabular Numerals)</div>
+      </div>
+    </div>
+
+    <div class="rule-panel">
+      <h3>🚫 로고 오용 금지 규정 (Brand Misuse Guardrails)</h3>
+      <p style="font-size:13.8px;color:#475569;margin:0 0 12px;">브랜드 신뢰도 유지를 위해 모든 웹사이트·썸네일·인쇄물에서 아래 4가지 변형을 엄격히 금지합니다.</p>
+      <div class="dont-grid">
+        <div class="dont-item">✕ 가로·세로 비율 임의 늘림/찌그러뜨리기 절대 금지</div>
+        <div class="dont-item">✕ 썸네일·배너에서 3색 이상 난잡한 글자 테두리/그림자 금지 (원톤·투톤 엄수)</div>
+        <div class="dont-item">✕ 밝은 사진 위에 배지/명판 없이 흰색 로고 단독 배치 금지</div>
+        <div class="dont-item">✕ OT-12(BPA-Free PP) 제품에 SK Ecozen 로고 태그 혼용 금지</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="toast" id="cibi-toast">복사 완료</div>
+
+<script>
+var CIBI_DATA = {"S01": {"name": "STYLE 01 · 정품 오리지널 헤리티지 CI/BI", "dark_surface": "#00464A", "light_surface": "#FFFFFF", "accent": "#00464A", "accent2": "#EF423C", "horiz_dark": "<svg viewBox=\"0 0 260 64\" xmlns=\"http://www.w3.org/2000/svg\">\n  <g transform=\"translate(12,13) scale(1.15) translate(-465.5,-751.2)\"><path transform=\"matrix(1,0,0,-1,475.6803,782.7222)\" d=\"M0 0H-4.573V22.632C-4.573 26.383-6.227 28.414-9.535 28.724V29.359H0Z\" fill=\"#FFFFFF\"/><path transform=\"matrix(1,0,0,-1,505.5504,754.8018)\" d=\"M0 0H-10.07V-27.92H-11.53C-13.378-27.92-14.481-27.047-14.838-25.298V0H-17.173C-19.671 0-21.471-.338-22.573-1.015-23.676-1.692-24.227-2.834-24.227-4.442V-4.653H-24.908V1.438H0Z\" fill=\"#FFFFFF\"/><path transform=\"matrix(1,0,0,-1,512.648,772.866)\" d=\"M0 0C2.23-.066 4.252 .777 5.634 2.156 4.74 2.758 4.152 3.779 4.152 4.938 4.152 6.789 5.652 8.289 7.503 8.289 7.632 8.289 7.758 8.28 7.884 8.266 8.884 10.92 11.72 12.788 15.002 12.691 19.031 12.571 22.204 9.537 22.09 5.913 22.318 13.161 15.972 19.23 7.914 19.469 5.727 19.534 3.641 19.156 1.754 18.435 1.756 18.44 1.759 18.445 1.761 18.45 1.752 18.441 1.736 18.432 1.724 18.423 1.502 18.338 1.108 18.235 .685 18.049 .542 17.986 .07 17.809-.031 17.785-1.066 17.541-1.36 17.741-2.325 19.012-2.818 19.66-3.247 20.953-3.827 19.816-4.195 19.098-4.492 16.984-4.129 14.342-4.141 14.328-4.156 14.313-4.168 14.298-4.195 14.278-4.34 14.083-4.392 14.008-6.015 11.966-7.003 9.481-7.088 6.778-7.089 6.749-7.089 6.721-7.09 6.693-7.152 3.106-3.997 .118 0 0\" fill=\"#FF4B44\"/><path transform=\"matrix(1,0,0,-1,527.6593,763.23947)\" d=\"M0 0C-2.155 .066-4.113-.721-5.492-2.017-4.683-2.629-4.158-3.596-4.158-4.689-4.158-6.539-5.658-8.04-7.509-8.04-7.612-8.04-7.715-8.033-7.816-8.024-8.738-10.8-11.638-12.781-15.014-12.677-19.043-12.554-22.213-9.517-22.096-5.893-22.331-13.141-15.99-19.216-7.933-19.462-5.745-19.528-3.659-19.152-1.772-18.433-1.774-18.439-1.777-18.443-1.779-18.449-1.77-18.439-1.753-18.431-1.742-18.421-1.52-18.336-1.125-18.234-.702-18.048-.559-17.986-.087-17.809 .014-17.786 1.05-17.542 1.343-17.742 2.307-19.014 2.799-19.663 3.227-20.956 3.809-19.82 4.176-19.102 4.476-16.988 4.115-14.346 4.127-14.331 4.143-14.316 4.155-14.302 4.182-14.282 4.326-14.087 4.378-14.012 6.004-11.972 6.994-9.487 7.081-6.784 7.082-6.756 7.083-6.727 7.084-6.699 7.149-3.113 3.997-.122 0 0\" fill=\"#4785FF\"/><path transform=\"matrix(1,0,0,-1,550.0347,753.3635)\" d=\"M0 0C3.075 0 5.478-.705 7.21-2.115 8.942-3.526 9.808-5.457 9.808-7.911 9.808-10.477 9.016-12.458 7.432-13.854 5.848-15.251 3.584-15.949 .643-15.949H-.861C-2.64-15.949-3.82-16.104-4.401-16.414-5.21-16.809-5.614-17.683-5.614-19.037V-29.316H-7.121C-8.873-29.316-9.96-28.443-10.381-26.694V-5.711C-10.381-3.68-10.608-2.355-11.062-1.734-11.614-.973-12.831-.592-14.711-.592H-15.1V0ZM-5.614-11.549C-5.614-12.706-5.403-13.495-4.981-13.918-4.56-14.341-3.7-14.552-2.403-14.552 .419-14.552 2.462-14.059 3.727-13.072 4.992-12.085 5.625-10.477 5.625-8.249 5.625-3.709 2.867-1.438-2.646-1.438H-5.614Z\" fill=\"#FFFFFF\"/></g>\n  <line x1=\"133\" y1=\"15\" x2=\"133\" y2=\"49\" stroke=\"rgba(255,255,255,0.32)\" stroke-width=\"1.4\"/>\n  <text x=\"145\" y=\"28\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"10.5\" font-weight=\"800\" letter-spacing=\"2\" fill=\"#6EE7B7\">KOREA PATENT</text>\n  <text x=\"145\" y=\"45\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"15.5\" font-weight=\"900\" letter-spacing=\"1.5\" fill=\"#FFFFFF\">VIETNAM</text>\n</svg>", "horiz_light": "<svg viewBox=\"0 0 260 64\" xmlns=\"http://www.w3.org/2000/svg\">\n  <g transform=\"translate(12,13) scale(1.15) translate(-465.5,-751.2)\"><path transform=\"matrix(1,0,0,-1,475.6803,782.7222)\" d=\"M0 0H-4.573V22.632C-4.573 26.383-6.227 28.414-9.535 28.724V29.359H0Z\" fill=\"#111827\"/><path transform=\"matrix(1,0,0,-1,505.5504,754.8018)\" d=\"M0 0H-10.07V-27.92H-11.53C-13.378-27.92-14.481-27.047-14.838-25.298V0H-17.173C-19.671 0-21.471-.338-22.573-1.015-23.676-1.692-24.227-2.834-24.227-4.442V-4.653H-24.908V1.438H0Z\" fill=\"#111827\"/><path transform=\"matrix(1,0,0,-1,512.648,772.866)\" d=\"M0 0C2.23-.066 4.252 .777 5.634 2.156 4.74 2.758 4.152 3.779 4.152 4.938 4.152 6.789 5.652 8.289 7.503 8.289 7.632 8.289 7.758 8.28 7.884 8.266 8.884 10.92 11.72 12.788 15.002 12.691 19.031 12.571 22.204 9.537 22.09 5.913 22.318 13.161 15.972 19.23 7.914 19.469 5.727 19.534 3.641 19.156 1.754 18.435 1.756 18.44 1.759 18.445 1.761 18.45 1.752 18.441 1.736 18.432 1.724 18.423 1.502 18.338 1.108 18.235 .685 18.049 .542 17.986 .07 17.809-.031 17.785-1.066 17.541-1.36 17.741-2.325 19.012-2.818 19.66-3.247 20.953-3.827 19.816-4.195 19.098-4.492 16.984-4.129 14.342-4.141 14.328-4.156 14.313-4.168 14.298-4.195 14.278-4.34 14.083-4.392 14.008-6.015 11.966-7.003 9.481-7.088 6.778-7.089 6.749-7.089 6.721-7.09 6.693-7.152 3.106-3.997 .118 0 0\" fill=\"#EF423C\"/><path transform=\"matrix(1,0,0,-1,527.6593,763.23947)\" d=\"M0 0C-2.155 .066-4.113-.721-5.492-2.017-4.683-2.629-4.158-3.596-4.158-4.689-4.158-6.539-5.658-8.04-7.509-8.04-7.612-8.04-7.715-8.033-7.816-8.024-8.738-10.8-11.638-12.781-15.014-12.677-19.043-12.554-22.213-9.517-22.096-5.893-22.331-13.141-15.99-19.216-7.933-19.462-5.745-19.528-3.659-19.152-1.772-18.433-1.774-18.439-1.777-18.443-1.779-18.449-1.77-18.439-1.753-18.431-1.742-18.421-1.52-18.336-1.125-18.234-.702-18.048-.559-17.986-.087-17.809 .014-17.786 1.05-17.542 1.343-17.742 2.307-19.014 2.799-19.663 3.227-20.956 3.809-19.82 4.176-19.102 4.476-16.988 4.115-14.346 4.127-14.331 4.143-14.316 4.155-14.302 4.182-14.282 4.326-14.087 4.378-14.012 6.004-11.972 6.994-9.487 7.081-6.784 7.082-6.756 7.083-6.727 7.084-6.699 7.149-3.113 3.997-.122 0 0\" fill=\"#203E81\"/><path transform=\"matrix(1,0,0,-1,550.0347,753.3635)\" d=\"M0 0C3.075 0 5.478-.705 7.21-2.115 8.942-3.526 9.808-5.457 9.808-7.911 9.808-10.477 9.016-12.458 7.432-13.854 5.848-15.251 3.584-15.949 .643-15.949H-.861C-2.64-15.949-3.82-16.104-4.401-16.414-5.21-16.809-5.614-17.683-5.614-19.037V-29.316H-7.121C-8.873-29.316-9.96-28.443-10.381-26.694V-5.711C-10.381-3.68-10.608-2.355-11.062-1.734-11.614-.973-12.831-.592-14.711-.592H-15.1V0ZM-5.614-11.549C-5.614-12.706-5.403-13.495-4.981-13.918-4.56-14.341-3.7-14.552-2.403-14.552 .419-14.552 2.462-14.059 3.727-13.072 4.992-12.085 5.625-10.477 5.625-8.249 5.625-3.709 2.867-1.438-2.646-1.438H-5.614Z\" fill=\"#111827\"/></g>\n  <line x1=\"133\" y1=\"15\" x2=\"133\" y2=\"49\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"145\" y=\"28\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"10.5\" font-weight=\"800\" letter-spacing=\"2\" fill=\"#00464A\">KOREA PATENT</text>\n  <text x=\"145\" y=\"45\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"15.5\" font-weight=\"900\" letter-spacing=\"1.5\" fill=\"#111827\">VIETNAM</text>\n</svg>", "vertical": "<svg viewBox=\"0 0 200 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <circle cx=\"100\" cy=\"54\" r=\"36\" fill=\"#00464A\"/>\n  <g transform=\"translate(100,54) scale(1.45) translate(-520.15,-768.05)\"><path transform=\"matrix(1,0,0,-1,512.648,772.866)\" d=\"M0 0C2.23-.066 4.252 .777 5.634 2.156 4.74 2.758 4.152 3.779 4.152 4.938 4.152 6.789 5.652 8.289 7.503 8.289 7.632 8.289 7.758 8.28 7.884 8.266 8.884 10.92 11.72 12.788 15.002 12.691 19.031 12.571 22.204 9.537 22.09 5.913 22.318 13.161 15.972 19.23 7.914 19.469 5.727 19.534 3.641 19.156 1.754 18.435 1.756 18.44 1.759 18.445 1.761 18.45 1.752 18.441 1.736 18.432 1.724 18.423 1.502 18.338 1.108 18.235 .685 18.049 .542 17.986 .07 17.809-.031 17.785-1.066 17.541-1.36 17.741-2.325 19.012-2.818 19.66-3.247 20.953-3.827 19.816-4.195 19.098-4.492 16.984-4.129 14.342-4.141 14.328-4.156 14.313-4.168 14.298-4.195 14.278-4.34 14.083-4.392 14.008-6.015 11.966-7.003 9.481-7.088 6.778-7.089 6.749-7.089 6.721-7.09 6.693-7.152 3.106-3.997 .118 0 0\" fill=\"#FF4B44\"/><path transform=\"matrix(1,0,0,-1,527.6593,763.23947)\" d=\"M0 0C-2.155 .066-4.113-.721-5.492-2.017-4.683-2.629-4.158-3.596-4.158-4.689-4.158-6.539-5.658-8.04-7.509-8.04-7.612-8.04-7.715-8.033-7.816-8.024-8.738-10.8-11.638-12.781-15.014-12.677-19.043-12.554-22.213-9.517-22.096-5.893-22.331-13.141-15.99-19.216-7.933-19.462-5.745-19.528-3.659-19.152-1.772-18.433-1.774-18.439-1.777-18.443-1.779-18.449-1.77-18.439-1.753-18.431-1.742-18.421-1.52-18.336-1.125-18.234-.702-18.048-.559-17.986-.087-17.809 .014-17.786 1.05-17.542 1.343-17.742 2.307-19.014 2.799-19.663 3.227-20.956 3.809-19.82 4.176-19.102 4.476-16.988 4.115-14.346 4.127-14.331 4.143-14.316 4.155-14.302 4.182-14.282 4.326-14.087 4.378-14.012 6.004-11.972 6.994-9.487 7.081-6.784 7.082-6.756 7.083-6.727 7.084-6.699 7.149-3.113 3.997-.122 0 0\" fill=\"#5B95FF\"/></g>\n  <g transform=\"translate(43,103) scale(1.2) translate(-465.5,-751.2)\"><path transform=\"matrix(1,0,0,-1,475.6803,782.7222)\" d=\"M0 0H-4.573V22.632C-4.573 26.383-6.227 28.414-9.535 28.724V29.359H0Z\" fill=\"#111827\"/><path transform=\"matrix(1,0,0,-1,505.5504,754.8018)\" d=\"M0 0H-10.07V-27.92H-11.53C-13.378-27.92-14.481-27.047-14.838-25.298V0H-17.173C-19.671 0-21.471-.338-22.573-1.015-23.676-1.692-24.227-2.834-24.227-4.442V-4.653H-24.908V1.438H0Z\" fill=\"#111827\"/><path transform=\"matrix(1,0,0,-1,512.648,772.866)\" d=\"M0 0C2.23-.066 4.252 .777 5.634 2.156 4.74 2.758 4.152 3.779 4.152 4.938 4.152 6.789 5.652 8.289 7.503 8.289 7.632 8.289 7.758 8.28 7.884 8.266 8.884 10.92 11.72 12.788 15.002 12.691 19.031 12.571 22.204 9.537 22.09 5.913 22.318 13.161 15.972 19.23 7.914 19.469 5.727 19.534 3.641 19.156 1.754 18.435 1.756 18.44 1.759 18.445 1.761 18.45 1.752 18.441 1.736 18.432 1.724 18.423 1.502 18.338 1.108 18.235 .685 18.049 .542 17.986 .07 17.809-.031 17.785-1.066 17.541-1.36 17.741-2.325 19.012-2.818 19.66-3.247 20.953-3.827 19.816-4.195 19.098-4.492 16.984-4.129 14.342-4.141 14.328-4.156 14.313-4.168 14.298-4.195 14.278-4.34 14.083-4.392 14.008-6.015 11.966-7.003 9.481-7.088 6.778-7.089 6.749-7.089 6.721-7.09 6.693-7.152 3.106-3.997 .118 0 0\" fill=\"#EF423C\"/><path transform=\"matrix(1,0,0,-1,527.6593,763.23947)\" d=\"M0 0C-2.155 .066-4.113-.721-5.492-2.017-4.683-2.629-4.158-3.596-4.158-4.689-4.158-6.539-5.658-8.04-7.509-8.04-7.612-8.04-7.715-8.033-7.816-8.024-8.738-10.8-11.638-12.781-15.014-12.677-19.043-12.554-22.213-9.517-22.096-5.893-22.331-13.141-15.99-19.216-7.933-19.462-5.745-19.528-3.659-19.152-1.772-18.433-1.774-18.439-1.777-18.443-1.779-18.449-1.77-18.439-1.753-18.431-1.742-18.421-1.52-18.336-1.125-18.234-.702-18.048-.559-17.986-.087-17.809 .014-17.786 1.05-17.542 1.343-17.742 2.307-19.014 2.799-19.663 3.227-20.956 3.809-19.82 4.176-19.102 4.476-16.988 4.115-14.346 4.127-14.331 4.143-14.316 4.155-14.302 4.182-14.282 4.326-14.087 4.378-14.012 6.004-11.972 6.994-9.487 7.081-6.784 7.082-6.756 7.083-6.727 7.084-6.699 7.149-3.113 3.997-.122 0 0\" fill=\"#203E81\"/><path transform=\"matrix(1,0,0,-1,550.0347,753.3635)\" d=\"M0 0C3.075 0 5.478-.705 7.21-2.115 8.942-3.526 9.808-5.457 9.808-7.911 9.808-10.477 9.016-12.458 7.432-13.854 5.848-15.251 3.584-15.949 .643-15.949H-.861C-2.64-15.949-3.82-16.104-4.401-16.414-5.21-16.809-5.614-17.683-5.614-19.037V-29.316H-7.121C-8.873-29.316-9.96-28.443-10.381-26.694V-5.711C-10.381-3.68-10.608-2.355-11.062-1.734-11.614-.973-12.831-.592-14.711-.592H-15.1V0ZM-5.614-11.549C-5.614-12.706-5.403-13.495-4.981-13.918-4.56-14.341-3.7-14.552-2.403-14.552 .419-14.552 2.462-14.059 3.727-13.072 4.992-12.085 5.625-10.477 5.625-8.249 5.625-3.709 2.867-1.438-2.646-1.438H-5.614Z\" fill=\"#111827\"/></g>\n  <text x=\"100\" y=\"156\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"9.8\" font-weight=\"800\" letter-spacing=\"2.4\" fill=\"#00464A\">1S AUTO-LOCK · ECOZEN</text>\n</svg>", "icon": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#00464A\"/>\n  <g transform=\"translate(60,46) scale(1.65) translate(-520.15,-768.05)\"><path transform=\"matrix(1,0,0,-1,512.648,772.866)\" d=\"M0 0C2.23-.066 4.252 .777 5.634 2.156 4.74 2.758 4.152 3.779 4.152 4.938 4.152 6.789 5.652 8.289 7.503 8.289 7.632 8.289 7.758 8.28 7.884 8.266 8.884 10.92 11.72 12.788 15.002 12.691 19.031 12.571 22.204 9.537 22.09 5.913 22.318 13.161 15.972 19.23 7.914 19.469 5.727 19.534 3.641 19.156 1.754 18.435 1.756 18.44 1.759 18.445 1.761 18.45 1.752 18.441 1.736 18.432 1.724 18.423 1.502 18.338 1.108 18.235 .685 18.049 .542 17.986 .07 17.809-.031 17.785-1.066 17.541-1.36 17.741-2.325 19.012-2.818 19.66-3.247 20.953-3.827 19.816-4.195 19.098-4.492 16.984-4.129 14.342-4.141 14.328-4.156 14.313-4.168 14.298-4.195 14.278-4.34 14.083-4.392 14.008-6.015 11.966-7.003 9.481-7.088 6.778-7.089 6.749-7.089 6.721-7.09 6.693-7.152 3.106-3.997 .118 0 0\" fill=\"#FF4B44\"/><path transform=\"matrix(1,0,0,-1,527.6593,763.23947)\" d=\"M0 0C-2.155 .066-4.113-.721-5.492-2.017-4.683-2.629-4.158-3.596-4.158-4.689-4.158-6.539-5.658-8.04-7.509-8.04-7.612-8.04-7.715-8.033-7.816-8.024-8.738-10.8-11.638-12.781-15.014-12.677-19.043-12.554-22.213-9.517-22.096-5.893-22.331-13.141-15.99-19.216-7.933-19.462-5.745-19.528-3.659-19.152-1.772-18.433-1.774-18.439-1.777-18.443-1.779-18.449-1.77-18.439-1.753-18.431-1.742-18.421-1.52-18.336-1.125-18.234-.702-18.048-.559-17.986-.087-17.809 .014-17.786 1.05-17.542 1.343-17.742 2.307-19.014 2.799-19.663 3.227-20.956 3.809-19.82 4.176-19.102 4.476-16.988 4.115-14.346 4.127-14.331 4.143-14.316 4.155-14.302 4.182-14.282 4.326-14.087 4.378-14.012 6.004-11.972 6.994-9.487 7.081-6.784 7.082-6.756 7.083-6.727 7.084-6.699 7.149-3.113 3.997-.122 0 0\" fill=\"#5B95FF\"/></g>\n  <text x=\"60\" y=\"96\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"22\" font-weight=\"900\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">1TOP</text>\n</svg>"}, "S02": {"name": "STYLE 02 · 시그니처 크림슨 레드배지 BI", "dark_surface": "#111827", "light_surface": "#FFFFFF", "accent": "#D91B38", "accent2": "#0F172A", "horiz_dark": "<svg viewBox=\"0 0 260 64\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><linearGradient id=\"s2g2\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#FF294B\"/><stop offset=\"100%\" stop-color=\"#C8102E\"/></linearGradient></defs>\n  <rect x=\"8\" y=\"10\" width=\"152\" height=\"44\" rx=\"10\" fill=\"url(#s2g2)\"/>\n  <rect x=\"17\" y=\"18\" width=\"28\" height=\"28\" rx=\"6.5\" fill=\"rgba(255,255,255,0.18)\" stroke=\"#FFFFFF\" stroke-width=\"1.6\"/>\n  <circle cx=\"31\" cy=\"32\" r=\"6.5\" fill=\"#FFFFFF\"/>\n  <text x=\"31\" y=\"35.2\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"8.6\" font-weight=\"900\" fill=\"#C8102E\">1s</text>\n  <text x=\"54\" y=\"41\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"25\" font-weight=\"900\" letter-spacing=\"-0.6\" fill=\"#FFFFFF\">1-TOP</text>\n  <text x=\"172\" y=\"28\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"9.5\" font-weight=\"800\" letter-spacing=\"1.5\" fill=\"#FDA4AF\">KR PATENT</text>\n  <text x=\"172\" y=\"45\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"15\" font-weight=\"900\" letter-spacing=\"1.2\" fill=\"#FFFFFF\">VIETNAM</text>\n</svg>", "horiz_light": "<svg viewBox=\"0 0 260 64\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><linearGradient id=\"s2g1\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#EE1D3E\"/><stop offset=\"100%\" stop-color=\"#B8102B\"/></linearGradient></defs>\n  <rect x=\"8\" y=\"10\" width=\"152\" height=\"44\" rx=\"10\" fill=\"url(#s2g1)\"/>\n  <rect x=\"17\" y=\"18\" width=\"28\" height=\"28\" rx=\"6.5\" fill=\"rgba(255,255,255,0.16)\" stroke=\"#FFFFFF\" stroke-width=\"1.6\"/>\n  <path d=\"M14.5 29h3.5M44 29h3.5\" stroke=\"#FFFFFF\" stroke-width=\"2.2\" stroke-linecap=\"round\"/>\n  <circle cx=\"31\" cy=\"32\" r=\"6.5\" fill=\"#FFFFFF\"/>\n  <text x=\"31\" y=\"35.2\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"8.6\" font-weight=\"900\" fill=\"#C8102E\">1s</text>\n  <text x=\"54\" y=\"41\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"25\" font-weight=\"900\" letter-spacing=\"-0.6\" fill=\"#FFFFFF\">1-TOP</text>\n  <text x=\"172\" y=\"28\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"9.5\" font-weight=\"800\" letter-spacing=\"1.5\" fill=\"#D91B38\">KR PATENT</text>\n  <text x=\"172\" y=\"45\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"15\" font-weight=\"900\" letter-spacing=\"1.2\" fill=\"#0F172A\">VIETNAM</text>\n</svg>", "vertical": "<svg viewBox=\"0 0 200 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"64\" y=\"16\" width=\"72\" height=\"72\" rx=\"18\" fill=\"#D91B38\"/>\n  <rect x=\"76\" y=\"28\" width=\"48\" height=\"48\" rx=\"11\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2.4\"/>\n  <circle cx=\"100\" cy=\"52\" r=\"12\" fill=\"#FFFFFF\"/>\n  <text x=\"100\" y=\"56.5\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"13\" font-weight=\"900\" fill=\"#D91B38\">1s</text>\n  <text x=\"100\" y=\"126\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"32\" font-weight=\"900\" letter-spacing=\"-0.8\" fill=\"#0F172A\">1-TOP</text>\n  <text x=\"100\" y=\"150\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"10.5\" font-weight=\"800\" letter-spacing=\"2.4\" fill=\"#D91B38\">OFFICIAL VIETNAM</text>\n</svg>", "icon": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"24\" fill=\"#D91B38\"/>\n  <rect x=\"20\" y=\"18\" width=\"80\" height=\"52\" rx=\"13\" fill=\"rgba(255,255,255,0.15)\" stroke=\"#FFFFFF\" stroke-width=\"2.4\"/>\n  <circle cx=\"60\" cy=\"44\" r=\"12\" fill=\"#FFFFFF\"/>\n  <text x=\"60\" y=\"48.5\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"13\" font-weight=\"900\" fill=\"#D91B38\">1s</text>\n  <text x=\"60\" y=\"97\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"24\" font-weight=\"900\" letter-spacing=\"-0.5\" fill=\"#FFFFFF\">1-TOP</text>\n</svg>"}, "S03": {"name": "STYLE 03 · 프레스티지 블랙 × 샴페인 골드 BI", "dark_surface": "#0D1017", "light_surface": "#FAF8F5", "accent": "#D4AF37", "accent2": "#0D1017", "horiz_dark": "<svg viewBox=\"0 0 260 64\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><linearGradient id=\"s3gd\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F7E199\"/><stop offset=\"50%\" stop-color=\"#D4AF37\"/><stop offset=\"100%\" stop-color=\"#A88220\"/></linearGradient></defs>\n  <rect x=\"6\" y=\"10\" width=\"248\" height=\"44\" rx=\"5\" fill=\"#121620\" stroke=\"url(#s3gd)\" stroke-width=\"2\"/>\n  <rect x=\"16\" y=\"18\" width=\"28\" height=\"28\" rx=\"3\" fill=\"url(#s3gd)\"/>\n  <rect x=\"20.5\" y=\"22.5\" width=\"19\" height=\"19\" rx=\"2\" fill=\"none\" stroke=\"#121620\" stroke-width=\"1.6\"/>\n  <text x=\"30\" y=\"36\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"10.5\" font-weight=\"900\" fill=\"#121620\">1s</text>\n  <text x=\"55\" y=\"40.5\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"23.5\" font-weight=\"900\" letter-spacing=\"1\" fill=\"#FFFFFF\">1-TOP</text>\n  <line x1=\"149\" y1=\"20\" x2=\"149\" y2=\"44\" stroke=\"#D4AF37\" stroke-width=\"1.2\" opacity=\"0.7\"/>\n  <text x=\"160\" y=\"28.5\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"8.5\" font-weight=\"800\" letter-spacing=\"2.2\" fill=\"#F7E199\">ATELIER</text>\n  <text x=\"160\" y=\"42.5\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"13\" font-weight=\"800\" letter-spacing=\"1.8\" fill=\"#D4AF37\">PRESTIGE</text>\n</svg>", "horiz_light": "<svg viewBox=\"0 0 260 64\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"6\" y=\"10\" width=\"248\" height=\"44\" rx=\"5\" fill=\"#121620\" stroke=\"#D4AF37\" stroke-width=\"2\"/>\n  <rect x=\"16\" y=\"18\" width=\"28\" height=\"28\" rx=\"3\" fill=\"#D4AF37\"/>\n  <rect x=\"20.5\" y=\"22.5\" width=\"19\" height=\"19\" rx=\"2\" fill=\"none\" stroke=\"#121620\" stroke-width=\"1.6\"/>\n  <text x=\"30\" y=\"36\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"10.5\" font-weight=\"900\" fill=\"#121620\">1s</text>\n  <text x=\"55\" y=\"40.5\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"23.5\" font-weight=\"900\" letter-spacing=\"1\" fill=\"#FFFFFF\">1-TOP</text>\n  <line x1=\"149\" y1=\"20\" x2=\"149\" y2=\"44\" stroke=\"#D4AF37\" stroke-width=\"1.2\" opacity=\"0.7\"/>\n  <text x=\"160\" y=\"28.5\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"8.5\" font-weight=\"800\" letter-spacing=\"2.2\" fill=\"#F7E199\">ATELIER</text>\n  <text x=\"160\" y=\"42.5\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"13\" font-weight=\"800\" letter-spacing=\"1.8\" fill=\"#D4AF37\">PRESTIGE</text>\n</svg>", "vertical": "<svg viewBox=\"0 0 200 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"18\" y=\"12\" width=\"164\" height=\"156\" rx=\"8\" fill=\"#0D1017\" stroke=\"#D4AF37\" stroke-width=\"2\"/>\n  <rect x=\"74\" y=\"26\" width=\"52\" height=\"52\" rx=\"6\" fill=\"#D4AF37\"/>\n  <rect x=\"82\" y=\"34\" width=\"36\" height=\"36\" rx=\"3\" fill=\"none\" stroke=\"#0D1017\" stroke-width=\"2\"/>\n  <text x=\"100\" y=\"57.5\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"16\" font-weight=\"900\" fill=\"#0D1017\">1s</text>\n  <text x=\"100\" y=\"118\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"29\" font-weight=\"900\" letter-spacing=\"2\" fill=\"#FFFFFF\">1-TOP</text>\n  <text x=\"100\" y=\"144\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"10.5\" font-weight=\"800\" letter-spacing=\"3.2\" fill=\"#D4AF37\">ATELIER PRESTIGE</text>\n</svg>", "icon": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"22\" fill=\"#0D1017\" stroke=\"#D4AF37\" stroke-width=\"3.5\"/>\n  <rect x=\"36\" y=\"20\" width=\"48\" height=\"44\" rx=\"6\" fill=\"#D4AF37\"/>\n  <text x=\"60\" y=\"48.5\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"18\" font-weight=\"900\" fill=\"#0D1017\">1s</text>\n  <text x=\"60\" y=\"94\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"22\" font-weight=\"900\" letter-spacing=\"1.4\" fill=\"#F7E199\">1-TOP</text>\n</svg>"}, "S04": {"name": "STYLE 04 · 로열 사파이어 공식몰 트러스트 BI", "dark_surface": "#0F1E4A", "light_surface": "#FFFFFF", "accent": "#1D4ED8", "accent2": "#102C7A", "horiz_dark": "<svg viewBox=\"0 0 260 64\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"8\" y=\"11\" width=\"150\" height=\"42\" rx=\"10\" fill=\"#2563EB\" stroke=\"#93C5FD\" stroke-width=\"1.2\"/>\n  <g transform=\"translate(18, 19)\">\n    <rect x=\"0\" y=\"0\" width=\"26\" height=\"26\" rx=\"6.5\" fill=\"rgba(255,255,255,0.18)\" stroke=\"#FFFFFF\" stroke-width=\"1.5\"/>\n    <path d=\"M13 5.2A7.8 7.8 0 0 1 20.6 12h-3.1a4.8 4.8 0 0 0-4.5-3.8V5.2z\" fill=\"#BAE6FD\"/>\n    <path d=\"M13 20.8A7.8 7.8 0 0 1 5.4 14h3.1a4.8 4.8 0 0 0 4.5 3.8v3z\" fill=\"#FFFFFF\"/>\n    <circle cx=\"13\" cy=\"13\" r=\"2.6\" fill=\"#FFFFFF\"/>\n  </g>\n  <text x=\"53\" y=\"40.5\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"24\" font-weight=\"900\" letter-spacing=\"-0.5\" fill=\"#FFFFFF\">1-TOP</text>\n  <text x=\"170\" y=\"28.5\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"9.5\" font-weight=\"800\" letter-spacing=\"1.5\" fill=\"#93C5FD\">OFFICIAL</text>\n  <text x=\"170\" y=\"45\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"15\" font-weight=\"900\" letter-spacing=\"1\" fill=\"#FFFFFF\">VIETNAM</text>\n</svg>", "horiz_light": "<svg viewBox=\"0 0 260 64\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><linearGradient id=\"s4g1\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#2563EB\"/><stop offset=\"55%\" stop-color=\"#1D4ED8\"/><stop offset=\"100%\" stop-color=\"#102C7A\"/></linearGradient></defs>\n  <rect x=\"8\" y=\"11\" width=\"150\" height=\"42\" rx=\"10\" fill=\"url(#s4g1)\"/>\n  <g transform=\"translate(18, 19)\">\n    <rect x=\"0\" y=\"0\" width=\"26\" height=\"26\" rx=\"6.5\" fill=\"rgba(255,255,255,0.15)\" stroke=\"#FFFFFF\" stroke-width=\"1.5\"/>\n    <path d=\"M13 5.2A7.8 7.8 0 0 1 20.6 12h-3.1a4.8 4.8 0 0 0-4.5-3.8V5.2z\" fill=\"#93C5FD\"/>\n    <path d=\"M13 20.8A7.8 7.8 0 0 1 5.4 14h3.1a4.8 4.8 0 0 0 4.5 3.8v3z\" fill=\"#FFFFFF\"/>\n    <circle cx=\"13\" cy=\"13\" r=\"2.6\" fill=\"#FFFFFF\"/>\n  </g>\n  <text x=\"53\" y=\"40.5\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"24\" font-weight=\"900\" letter-spacing=\"-0.5\" fill=\"#FFFFFF\">1-TOP</text>\n  <text x=\"170\" y=\"28.5\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"9.5\" font-weight=\"800\" letter-spacing=\"1.5\" fill=\"#1D4ED8\">OFFICIAL</text>\n  <text x=\"170\" y=\"45\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"15\" font-weight=\"900\" letter-spacing=\"1\" fill=\"#0F172A\">VIETNAM</text>\n</svg>", "vertical": "<svg viewBox=\"0 0 200 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"64\" y=\"16\" width=\"72\" height=\"72\" rx=\"18\" fill=\"#1D4ED8\"/>\n  <circle cx=\"100\" cy=\"52\" r=\"21\" fill=\"none\" stroke=\"#93C5FD\" stroke-width=\"4\" stroke-dasharray=\"48 18\"/>\n  <circle cx=\"100\" cy=\"52\" r=\"7\" fill=\"#FFFFFF\"/>\n  <text x=\"100\" y=\"126\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"32\" font-weight=\"900\" letter-spacing=\"-0.8\" fill=\"#0F172A\">1-TOP</text>\n  <text x=\"100\" y=\"150\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"10.5\" font-weight=\"800\" letter-spacing=\"2.4\" fill=\"#1D4ED8\">OFFICIAL STORE VN</text>\n</svg>", "icon": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><linearGradient id=\"s4gi\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#2563EB\"/><stop offset=\"100%\" stop-color=\"#102C7A\"/></linearGradient></defs>\n  <rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"url(#s4gi)\"/>\n  <circle cx=\"60\" cy=\"45\" r=\"20\" fill=\"none\" stroke=\"#93C5FD\" stroke-width=\"4.5\" stroke-dasharray=\"44 16\"/>\n  <circle cx=\"60\" cy=\"45\" r=\"6.5\" fill=\"#FFFFFF\"/>\n  <text x=\"60\" y=\"96\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"24\" font-weight=\"900\" letter-spacing=\"-0.5\" fill=\"#FFFFFF\">1-TOP</text>\n</svg>"}, "S05": {"name": "STYLE 05 · 다크 네이비 × 네온 크림슨 모바일 BI", "dark_surface": "#0B1120", "light_surface": "#F8FAFC", "accent": "#FF2446", "accent2": "#0B1120", "horiz_dark": "<svg viewBox=\"0 0 260 64\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"8\" y=\"12\" width=\"42\" height=\"40\" rx=\"11\" fill=\"#FF2446\"/>\n  <circle cx=\"29\" cy=\"32\" r=\"12.5\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2.2\"/>\n  <text x=\"29\" y=\"36.2\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"12\" font-weight=\"900\" fill=\"#FFFFFF\">1s</text>\n  <text x=\"60\" y=\"42\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"27\" font-weight=\"900\" letter-spacing=\"-0.6\" fill=\"#FFFFFF\">1-TOP</text>\n  <rect x=\"158\" y=\"20\" width=\"88\" height=\"24\" rx=\"7\" fill=\"rgba(56,189,248,0.18)\" stroke=\"#38BDF8\" stroke-width=\"1.4\"/>\n  <text x=\"202\" y=\"35.8\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"11\" font-weight=\"800\" letter-spacing=\"1.2\" fill=\"#7DD3FC\">VIETNAM</text>\n</svg>", "horiz_light": "<svg viewBox=\"0 0 260 64\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"8\" y=\"12\" width=\"42\" height=\"40\" rx=\"11\" fill=\"#FF2446\"/>\n  <circle cx=\"29\" cy=\"32\" r=\"12.5\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2.2\"/>\n  <text x=\"29\" y=\"36.2\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"12\" font-weight=\"900\" fill=\"#FFFFFF\">1s</text>\n  <text x=\"60\" y=\"42\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"27\" font-weight=\"900\" letter-spacing=\"-0.6\" fill=\"#0B1120\">1-TOP</text>\n  <rect x=\"158\" y=\"20\" width=\"88\" height=\"24\" rx=\"7\" fill=\"#0B1120\"/>\n  <text x=\"202\" y=\"35.8\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"11\" font-weight=\"800\" letter-spacing=\"1.2\" fill=\"#38BDF8\">VIETNAM</text>\n</svg>", "vertical": "<svg viewBox=\"0 0 200 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"18\" y=\"12\" width=\"164\" height=\"156\" rx=\"20\" fill=\"#0B1120\"/>\n  <rect x=\"70\" y=\"26\" width=\"60\" height=\"54\" rx=\"15\" fill=\"#FF2446\"/>\n  <circle cx=\"100\" cy=\"53\" r=\"16\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2.6\"/>\n  <text x=\"100\" y=\"58\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"15\" font-weight=\"900\" fill=\"#FFFFFF\">1s</text>\n  <text x=\"100\" y=\"118\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"30\" font-weight=\"900\" letter-spacing=\"-0.6\" fill=\"#FFFFFF\">1-TOP</text>\n  <text x=\"100\" y=\"144\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"10.5\" font-weight=\"800\" letter-spacing=\"2.4\" fill=\"#38BDF8\">VIETNAM OFFICIAL</text>\n</svg>", "icon": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"28\" fill=\"#0B1120\"/>\n  <rect x=\"33\" y=\"18\" width=\"54\" height=\"46\" rx=\"14\" fill=\"#FF2446\"/>\n  <circle cx=\"60\" cy=\"41\" r=\"14\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2.4\"/>\n  <text x=\"60\" y=\"45.8\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"13.5\" font-weight=\"900\" fill=\"#FFFFFF\">1s</text>\n  <text x=\"60\" y=\"96\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"24\" font-weight=\"900\" letter-spacing=\"-0.5\" fill=\"#FFFFFF\">1-TOP</text>\n</svg>"}, "S06": {"name": "STYLE 06 · 테라코타 & 에스프레소 서울리빙 BI", "dark_surface": "#231B17", "light_surface": "#FFFDF9", "accent": "#A8381F", "accent2": "#29201B", "horiz_dark": "<svg viewBox=\"0 0 260 64\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"8\" y=\"11\" width=\"148\" height=\"42\" rx=\"10\" fill=\"#C24E30\"/>\n  <rect x=\"17\" y=\"19\" width=\"26\" height=\"26\" rx=\"6\" fill=\"#FFFDF9\"/>\n  <rect x=\"22\" y=\"25\" width=\"16\" height=\"14\" rx=\"3\" fill=\"none\" stroke=\"#9A3412\" stroke-width=\"2\"/>\n  <line x1=\"20\" y1=\"30\" x2=\"40\" y2=\"30\" stroke=\"#9A3412\" stroke-width=\"2\"/>\n  <text x=\"51\" y=\"40.5\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"24\" font-weight=\"900\" letter-spacing=\"-0.4\" fill=\"#FFFDF9\">1-TOP</text>\n  <text x=\"168\" y=\"28.5\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"9.2\" font-weight=\"800\" letter-spacing=\"1.4\" fill=\"#FDBA74\">K-LIVING</text>\n  <text x=\"168\" y=\"44.5\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"14.2\" font-weight=\"900\" letter-spacing=\"0.8\" fill=\"#FFFDF9\">SEOUL · VN</text>\n</svg>", "horiz_light": "<svg viewBox=\"0 0 260 64\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><linearGradient id=\"s6g1\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#B94426\"/><stop offset=\"100%\" stop-color=\"#8A2D15\"/></linearGradient></defs>\n  <rect x=\"8\" y=\"11\" width=\"148\" height=\"42\" rx=\"10\" fill=\"url(#s6g1)\"/>\n  <rect x=\"17\" y=\"19\" width=\"26\" height=\"26\" rx=\"6\" fill=\"#FFF8F1\"/>\n  <rect x=\"22\" y=\"25\" width=\"16\" height=\"14\" rx=\"3\" fill=\"none\" stroke=\"#9A3412\" stroke-width=\"2\"/>\n  <line x1=\"20\" y1=\"30\" x2=\"40\" y2=\"30\" stroke=\"#9A3412\" stroke-width=\"2\"/>\n  <text x=\"51\" y=\"40.5\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"24\" font-weight=\"900\" letter-spacing=\"-0.4\" fill=\"#FFFDF9\">1-TOP</text>\n  <text x=\"168\" y=\"28.5\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"9.2\" font-weight=\"800\" letter-spacing=\"1.4\" fill=\"#9A3412\">K-LIVING</text>\n  <text x=\"168\" y=\"44.5\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"14.2\" font-weight=\"900\" letter-spacing=\"0.8\" fill=\"#29201B\">SEOUL · VN</text>\n</svg>", "vertical": "<svg viewBox=\"0 0 200 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"64\" y=\"16\" width=\"72\" height=\"72\" rx=\"18\" fill=\"#A8381F\"/>\n  <rect x=\"80\" y=\"34\" width=\"40\" height=\"34\" rx=\"7\" fill=\"none\" stroke=\"#FFFDF9\" stroke-width=\"3.2\"/>\n  <line x1=\"74\" y1=\"45\" x2=\"126\" y2=\"45\" stroke=\"#FFFDF9\" stroke-width=\"3.2\" stroke-linecap=\"round\"/>\n  <text x=\"100\" y=\"126\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"31\" font-weight=\"900\" letter-spacing=\"-0.5\" fill=\"#29201B\">1-TOP</text>\n  <text x=\"100\" y=\"150\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"10.5\" font-weight=\"800\" letter-spacing=\"2.4\" fill=\"#A8381F\">SEOUL K-LIVING</text>\n</svg>", "icon": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#A8381F\"/>\n  <rect x=\"38\" y=\"22\" width=\"44\" height=\"36\" rx=\"8\" fill=\"none\" stroke=\"#FFFDF9\" stroke-width=\"3.5\"/>\n  <line x1=\"31\" y1=\"34\" x2=\"89\" y2=\"34\" stroke=\"#FFFDF9\" stroke-width=\"3.5\" stroke-linecap=\"round\"/>\n  <text x=\"60\" y=\"96\" text-anchor=\"middle\" font-family=\"'Plus Jakarta Sans','Pretendard Variable',Arial,sans-serif\" font-size=\"24\" font-weight=\"900\" letter-spacing=\"-0.4\" fill=\"#FFFDF9\">1-TOP</text>\n</svg>"}};
+
+function showToast(msg) {
+  var t = document.getElementById('cibi-toast');
+  t.textContent = msg;
+  t.style.display = 'block';
+  clearTimeout(window.__cibiTimer);
+  window.__cibiTimer = setTimeout(function(){ t.style.display = 'none'; }, 2400);
+}
+
+function copyHex(hex) {
+  if (navigator.clipboard) navigator.clipboard.writeText(hex);
+  showToast('컬러 코드 복사 완료: ' + hex);
+}
+
+function filterStyle(code) {
+  document.querySelectorAll('[data-flt-style]').forEach(function(b){
+    b.classList.toggle('active', b.getAttribute('data-flt-style') === code);
+  });
+  document.querySelectorAll('[data-style-board]').forEach(function(sec){
+    sec.style.display = (code === 'ALL' || sec.getAttribute('data-style-board') === code) ? '' : 'none';
+  });
+  if (code !== 'ALL' && CIBI_DATA[code]) {
+    applyMockupStyle(code, true);
+  }
+}
+
+function applyMockupStyle(code, silent) {
+  var d = CIBI_DATA[code];
+  if (!d) return;
+  document.querySelectorAll('[data-ms-btn]').forEach(function(b){
+    b.classList.toggle('active', b.getAttribute('data-ms-btn') === code);
+  });
+  var ph = document.getElementById('mk-phone-hdr');
+  ph.style.background = d.dark_surface;
+  ph.style.borderBottom = '3px solid ' + d.accent;
+  document.getElementById('mk-slot-hdr').innerHTML = d.horiz_dark;
+  document.getElementById('mk-slot-avatar').innerHTML = d.icon;
+  document.getElementById('mk-slot-box').innerHTML = d.vertical;
+  document.getElementById('mk-slot-sticker').innerHTML = d.icon;
+  document.getElementById('mk-slot-tem').innerHTML = d.horiz_light;
+  var wc = document.getElementById('mk-warranty');
+  wc.style.background = d.dark_surface;
+  document.getElementById('mk-slot-card').innerHTML = d.horiz_dark;
+  if (!silent) {
+    document.getElementById('mockup-studio').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    showToast(d.name + ' 실물 목업 적용 완료!');
+  }
+}
+
+function dlSvg(holderId, filename) {
+  var el = document.querySelector('#' + holderId + ' svg');
+  if (!el) return;
+  var xml = '<?xml version="1.0" encoding="UTF-8"?>\n' + el.outerHTML;
+  var blob = new Blob([xml], { type: 'image/svg+xml;charset=utf-8' });
+  var a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  showToast('SVG 벡터 파일 저장: ' + filename);
+}
+
+function dlPng(holderId, filename, targetW) {
+  var el = document.querySelector('#' + holderId + ' svg');
+  if (!el) return;
+  var vb = el.getAttribute('viewBox').split(/[\s,]+/).map(Number);
+  var vw = vb[2] || 260, vh = vb[3] || 64;
+  var outW = targetW || 2400;
+  var outH = Math.round(outW * (vh / vw));
+  var clone = el.cloneNode(true);
+  clone.setAttribute('width', String(outW));
+  clone.setAttribute('height', String(outH));
+  var xml = new XMLSerializer().serializeToString(clone);
+  var img = new Image();
+  img.onload = function() {
+    var cv = document.createElement('canvas');
+    cv.width = outW; cv.height = outH;
+    var ctx = cv.getContext('2d');
+    ctx.drawImage(img, 0, 0, outW, outH);
+    cv.toBlob(function(blob) {
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      showToast('고해상도 투명 PNG 저장: ' + filename);
+    }, 'image/png');
+  };
+  img.src = 'data:image/svg+xml;base64,' + btoa(unescape(encodeURIComponent(xml)));
+}
+</script>
+</body>
+</html>
