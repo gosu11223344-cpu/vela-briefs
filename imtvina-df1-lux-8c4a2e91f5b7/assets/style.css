@@ -1529,3 +1529,114 @@ td.mono, td .mono { white-space: nowrap; }
   .lux-font-btn { padding: 6px 8px !important; font-size: 12px !important; }
   .lbtn { padding: 6px 8px !important; font-size: 12px !important; }
 }
+
+/* === MOBILE CENTER ALIGNMENT & 360-390PX HEADER POLISH === */
+@media (max-width: 767.98px) {
+  .lux-hdr-in {
+    padding: 0 10px !important;
+    gap: 6px !important;
+    min-height: 64px !important;
+  }
+  .lux-brand svg { height: 27px !important; }
+  .lux-font-btn { padding: 5px 7px !important; font-size: 11.5px !important; }
+  .lbtn { padding: 5px 7px !important; font-size: 11.5px !important; }
+  .lux-menu-btn { padding: 5px 9px !important; font-size: 16px !important; }
+  .lux-nav.open { text-align: center !important; align-items: center !important; }
+
+  .lux-hero {
+    text-align: center !important;
+    padding: 48px 18px !important;
+  }
+  .lux-eyebrow-pill {
+    justify-content: center !important;
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+  .lux-h1, .lux-lead {
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+  .kpi-monolith {
+    text-align: center !important;
+  }
+  .kpi-cell {
+    text-align: center !important;
+    border-right: 0 !important;
+    padding: 18px 14px !important;
+  }
+  .lux-cta-row {
+    justify-content: center !important;
+  }
+  .lux-cta-row .btn-gold,
+  .lux-cta-row .btn-titanium {
+    width: 100%;
+    justify-content: center !important;
+    text-align: center !important;
+  }
+  .hero-stage-top, .hero-hud {
+    text-align: center !important;
+    justify-content: center !important;
+  }
+
+  .sec-bar {
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+  }
+  .sec-idx, .sec-h2 {
+    text-align: center !important;
+    display: block;
+  }
+  .track-tabs, .flt-bar {
+    justify-content: center !important;
+    width: 100%;
+  }
+  .track-panel > div:first-child {
+    text-align: center !important;
+  }
+  .track-list {
+    text-align: left !important;
+  }
+  .step-box, .ecard-body, .lux-spec-btn, .dcard-lux {
+    text-align: center !important;
+    align-items: center !important;
+  }
+  .vault-split > div {
+    text-align: center !important;
+  }
+  .lux-callout {
+    text-align: center !important;
+    align-items: center !important;
+  }
+  .lux-callout .dcard-btn {
+    align-self: center !important;
+  }
+  .concierge-left {
+    text-align: center !important;
+    align-items: center !important;
+  }
+  .concierge-left div[style*="display:flex"] {
+    justify-content: center !important;
+  }
+  .qr-lux-pass {
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+  }
+  .concierge-form > .sec-idx,
+  .concierge-form > h3 {
+    text-align: center !important;
+    display: block;
+  }
+  .lux-foot-in, .lux-foot-bot {
+    text-align: center !important;
+    align-items: center !important;
+  }
+  .lux-foot-in > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}

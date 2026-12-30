@@ -1512,3 +1512,133 @@ body.font-xl main, body.font-xl footer, body.font-xl .dos-modal-box { zoom: 1.12
     .ark-nav-links a { font-size: 14px; }
     .ark-xl-btn { padding: 6px 8px; font-size: 12px; }
 }
+
+/* === MOBILE CENTER ALIGNMENT & 360-390PX HEADER POLISH === */
+@media (max-width: 767.98px) {
+  .ark-nav-inner {
+    padding: 0 10px !important;
+    gap: 6px !important;
+    height: 62px !important;
+  }
+  .ark-brand svg { height: 27px !important; }
+  .ark-nav-actions { gap: 5px !important; }
+  .ark-xl-btn { padding: 5px 7px !important; font-size: 11.5px !important; }
+  .lang-switch-btn { padding: 5px 7px !important; font-size: 11.5px !important; }
+  .ark-burger { width: 34px !important; height: 34px !important; font-size: 15px !important; }
+  .ark-nav-links { top: 62px !important; align-items: center !important; text-align: center !important; }
+
+  /* Hero Center Alignment */
+  .header-carousel .owl-carousel-inner {
+    text-align: center !important;
+  }
+  .ark-hero-kicker {
+    justify-content: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+  .ark-hero-kicker::before { display: none !important; }
+  .ark-hero-title, .ark-hero-sub {
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+  .header-carousel .d-flex.flex-wrap.gap-3 {
+    justify-content: center !important;
+  }
+  .header-carousel .btn-ark-primary,
+  .header-carousel .btn-ark-ghost-light {
+    width: 100%;
+    max-width: 340px;
+  }
+  .ark-hero-metrics {
+    justify-content: center !important;
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  /* About, Capabilities, Products, Specs, Campus & Footer Center Alignment */
+  #about .col-lg-6,
+  #capabilities .col-lg-7,
+  #capabilities .col-lg-5,
+  #products .col-lg-6,
+  #specs .col-lg-5 {
+    text-align: center !important;
+  }
+  .ark-exp-box {
+    flex-direction: column !important;
+    text-align: center !important;
+    justify-content: center !important;
+  }
+  #about .d-flex.flex-wrap.gap-3 {
+    justify-content: center !important;
+  }
+  #about .btn-ark-outline-dark,
+  #about .btn-ark-primary {
+    width: 100%;
+    max-width: 340px;
+  }
+  .ark-kpi-cell {
+    text-align: center !important;
+  }
+  .ark-vtab-body {
+    text-align: center !important;
+    align-items: center !important;
+  }
+  .ark-check-row {
+    text-align: left !important;
+    width: 100%;
+  }
+  .ark-filter-bar {
+    justify-content: center !important;
+    width: 100%;
+  }
+  .ark-work-body,
+  .ark-cert-frame {
+    text-align: center !important;
+  }
+  .ark-spec-pill {
+    justify-content: center !important;
+    text-align: center !important;
+    flex-direction: column !important;
+    gap: 4px !important;
+  }
+  #specs .col-lg-7 > .d-flex {
+    flex-direction: column !important;
+    text-align: center !important;
+    gap: 6px !important;
+  }
+  .ark-doc-row {
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+  }
+  .ark-doc-code { width: auto !important; }
+  .ark-doc-action { width: auto !important; }
+
+  .ark-campus-panel {
+    text-align: center !important;
+    align-items: center !important;
+  }
+  .ark-campus-panel .d-flex.flex-wrap.gap-2 {
+    justify-content: center !important;
+  }
+  .ark-qr-inline {
+    flex-direction: column !important;
+    text-align: center !important;
+    justify-content: center !important;
+  }
+  .ark-form-panel > .ark-eyebrow,
+  .ark-form-panel > .ark-h2,
+  .ark-form-panel > .ark-lead {
+    display: block;
+    text-align: center !important;
+  }
+  .ark-footer {
+    text-align: center !important;
+  }
+  .ark-footer .mb-3 svg {
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+}

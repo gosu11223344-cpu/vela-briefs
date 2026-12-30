@@ -968,3 +968,106 @@ tbody tr:hover td { background: #f9fafb; }
 @media (max-width: 1220px) and (min-width: 860px) {
   .jb-nav { gap: 14px !important; font-size: 14.5px !important; flex-wrap: nowrap !important; }
 }
+
+/* === MOBILE CENTER ALIGNMENT & 360-390PX HEADER POLISH === */
+@media (max-width: 767.98px) {
+  .jb-mast-in {
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    text-align: center !important;
+    gap: 12px !important;
+    padding: 14px 16px !important;
+  }
+  .jb-brand-wrap, .jb-r {
+    justify-content: center !important;
+    width: 100%;
+  }
+  .jb-h-in {
+    justify-content: center !important;
+    padding: 8px 16px !important;
+    min-height: 54px !important;
+  }
+  .nav-toggle {
+    width: 100%;
+    max-width: 340px;
+    text-align: center;
+    justify-content: center;
+  }
+  .jb-nav.open {
+    align-items: center !important;
+    text-align: center !important;
+  }
+  .jb-hero {
+    text-align: center !important;
+    padding: 52px 20px !important;
+  }
+  .jb-eyebrow, .jb-h1, .jb-p {
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+  .jb-btn-row {
+    justify-content: center !important;
+    width: 100%;
+  }
+  .jb-btn-row .btn-primary,
+  .jb-btn-row .btn-outline,
+  .jb-btn-row .btn-dark {
+    width: 100%;
+    max-width: 360px;
+    justify-content: center !important;
+    text-align: center !important;
+  }
+  .jb-cor-4 {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 12px !important;
+  }
+  .jb-cor-card {
+    text-align: center !important;
+    padding: 16px 12px !important;
+  }
+  .sec-head, .sec-h2, .sec-sub, .sub-h3 {
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+  .sec > .tag, .g2 > div > .tag {
+    display: table !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+  .card {
+    text-align: center !important;
+  }
+  .card ul {
+    text-align: left !important;
+  }
+  .card .tag, .card .step-num {
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+  .card-link {
+    justify-content: center !important;
+  }
+  .cta-banner {
+    text-align: center !important;
+    align-items: center !important;
+  }
+  .qr-card > div:first-child {
+    flex-direction: column !important;
+    text-align: center !important;
+  }
+  .qr-meta { text-align: center !important; }
+  .card-dark h3, .card-dark p { text-align: center !important; }
+  .card-dark div[style*="display:flex"] { justify-content: center !important; }
+  .jb-f-in, .jb-f-bot {
+    text-align: center !important;
+    align-items: center !important;
+  }
+  .jb-f-in > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
