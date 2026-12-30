@@ -156,16 +156,16 @@
       'Resin / CAD: ' + (spec || 'To be shared after Mutual NDA'),
       '24h NDA    : ' + (nda ? 'REQUESTED PRIOR TO 3D STEP UPLOAD' : 'Standard'),
       'Notes      : ' + (note || '60-min live/on-site audit & 48h DFM requested'),
-      'Desk       : rfq@imtvina.com'
+      'Desk       : rfq@imt-vina.com'
     ].join('\n');
 
     box.className = 'rfq-result ok';
     box.style.display = 'block';
     const head = lang === 'en'
-      ? '<strong>[Qualification Passed · 24h NDA &amp; 48h DFM Queued]</strong> Send this auto-generated brief to <code>rfq@imtvina.com</code>:'
+      ? '<strong>[Qualification Passed · 24h NDA &amp; 48h DFM Queued]</strong> Send this auto-generated brief to <code>rfq@imt-vina.com</code>:'
       : (lang === 'vn'
-        ? '<strong>[Đạt Điều Kiện B2B · Kích Hoạt NDA 24h &amp; DFM 48h]</strong> Bản tóm tắt kỹ thuật đã sẵn sàng gửi tới <code>rfq@imtvina.com</code>:'
-        : '<strong>[B2B 적격 판정 완료 · 24h 상호 NDA &amp; 48h DFM 브리프 생성]</strong> 도메인 공식 메일(<code>rfq@imtvina.com</code>) 연동 즉시 아래 브리프가 기술팀으로 직결됩니다:');
+        ? '<strong>[Đạt Điều Kiện B2B · Kích Hoạt NDA 24h &amp; DFM 48h]</strong> Bản tóm tắt kỹ thuật đã sẵn sàng gửi tới <code>rfq@imt-vina.com</code>:'
+        : '<strong>[B2B 적격 판정 완료 · 24h 상호 NDA &amp; 48h DFM 브리프 생성]</strong> 도메인 공식 메일(<code>rfq@imt-vina.com</code>) 연동 즉시 아래 브리프가 기술팀으로 직결됩니다:');
     box.innerHTML = head + '<div class="rfq-pre">' + brief.replace(/</g, '&lt;') + '</div>';
   };
 

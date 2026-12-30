@@ -97,7 +97,7 @@
       th{background:#f1f5f9;font-weight:800;}
       .foot{margin-top:38px;padding-top:16px;border-top:1px solid #cbd5e1;font-size:15px;color:#64748b;}
     </style></head><body><h1>${title}</h1>${body}
-    <div class="foot">IMT-VINA CO., LTD. · Northern Vietnam Precision Injection &amp; Tooling Partner · Confidential Audit Dossier</div>
+    <div class="foot">Công ty TNHH IMT-VINA (imt-vina.com) · Lot CN-16, Van Trung Industrial Zone, Nenh Ward, Bac Ninh City, Viet Nam (26169) · Official Audit Dossier</div>
     <script>window.onload=function(){window.print();};</script></body></html>`);
     w.document.close();
   };
@@ -172,7 +172,7 @@
       <div class="rfq-brief" id="generated-brief">${brief}</div>
       <div style="margin-top:16px;display:flex;gap:14px;flex-wrap:wrap;">
         <button type="button" class="btn-primary" style="padding:13px 24px;font-size:17.5px;" onclick="copyBrief()">${lang === 'kr' ? '1장 브리프 복사' : 'Copy RFQ Brief'}</button>
-        <a class="btn-outline" style="padding:12px 22px;font-size:17.5px;" href="mailto:rfq@imtvina.com?subject=${encodeURIComponent('[RFQ] ' + company + ' - ' + track)}&body=${encodeURIComponent(brief)}">${lang === 'kr' ? '이메일로 바로 보내기' : 'Send via Email'}</a>
+        <a class="btn-outline" style="padding:12px 22px;font-size:17.5px;" href="mailto:rfq@imt-vina.com?subject=${encodeURIComponent('[RFQ] ' + company + ' - ' + track)}&body=${encodeURIComponent(brief)}">${lang === 'kr' ? '이메일로 바로 보내기' : 'Send via Email'}</a>
       </div>`;
   };
 
