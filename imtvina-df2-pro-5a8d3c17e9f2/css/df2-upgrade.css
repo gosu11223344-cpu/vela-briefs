@@ -369,19 +369,26 @@ html:lang(ko) a {
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    color: #E2BE98;
-    font-size: 14px;
+    color: #F3D5B5;
+    background: rgba(183, 141, 101, 0.16);
+    border: 1px solid rgba(183, 141, 101, 0.44);
+    padding: 7px 15px;
+    border-radius: 2px;
+    backdrop-filter: blur(8px);
+    font-size: 13.5px;
     font-weight: 700;
-    letter-spacing: 0.14em;
+    letter-spacing: 0.12em;
     text-transform: uppercase;
     margin-bottom: 18px;
 }
 
 .ark-hero-kicker::before {
     content: "";
-    width: 32px;
-    height: 2px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
     background: var(--ark-bronze);
+    box-shadow: 0 0 10px var(--ark-bronze);
     display: inline-block;
 }
 
@@ -396,35 +403,59 @@ html:lang(ko) a {
 }
 
 .ark-hero-sub {
-    color: rgba(255, 255, 255, 0.84);
+    color: rgba(255, 255, 255, 0.86);
     font-size: 18px;
     line-height: 1.76;
     max-width: 680px;
-    margin-bottom: 32px;
+    margin-bottom: 30px;
 }
 
 .ark-hero-metrics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 34px;
+    padding: 18px 22px;
+    background: rgba(15, 17, 22, 0.76);
+    backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-top: 2px solid var(--ark-bronze);
+    box-shadow: 0 22px 48px rgba(0, 0, 0, 0.34);
+    max-width: 760px;
+}
+
+.ark-hero-metric {
     display: flex;
-    flex-wrap: wrap;
-    gap: 28px;
-    margin-top: 38px;
-    padding-top: 24px;
-    border-top: 1px solid rgba(255, 255, 255, 0.16);
-    max-width: 650px;
+    align-items: center;
+    gap: 13px;
+}
+
+.ark-hero-micon {
+    width: 42px;
+    height: 42px;
+    border-radius: 2px;
+    background: rgba(183, 141, 101, 0.18);
+    border: 1px solid rgba(183, 141, 101, 0.48);
+    color: #F3D5B5;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    flex-shrink: 0;
 }
 
 .ark-hero-metric strong {
     display: block;
     color: #FFFFFF;
     font-family: 'JetBrains Mono', monospace;
-    font-size: 23px;
+    font-size: 21px;
     font-weight: 700;
-    line-height: 1.2;
+    line-height: 1.18;
 }
 
 .ark-hero-metric span {
-    font-size: 14.5px;
-    color: rgba(255, 255, 255, 0.78);
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.80);
 }
 
 /* Signature Arkitektur vertical thumbnail dots */
@@ -500,9 +531,9 @@ html:lang(ko) a {
    3. Seamless Borderless Client Logo Marquee Ribbon (Zero PPT Boxes!)
    ========================================================================== */
 .ark-marquee-band {
-    background: var(--ark-white);
+    background: linear-gradient(180deg, #FAF9F6 0%, #FFFFFF 100%);
     border-bottom: 1px solid var(--ark-line);
-    padding: 26px 0;
+    padding: 28px 0;
     overflow: hidden;
 }
 
@@ -560,16 +591,21 @@ html:lang(ko) a {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    height: 44px;
-    padding: 0 6px;
+    height: 48px;
+    padding: 8px 18px;
+    background: #FFFFFF;
+    border: 1px solid #EAE6DD;
+    border-radius: 999px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.035);
     flex-shrink: 0;
-    opacity: 0.86;
-    transition: opacity 0.25s ease, transform 0.25s ease;
+    opacity: 0.94;
+    transition: all 0.25s ease;
 }
 
 .ark-logo-item:hover {
     opacity: 1;
-    transform: translateY(-1px);
+    border-color: var(--ark-bronze);
+    transform: translateY(-2px);
 }
 
 .ark-logo-item img {
@@ -681,20 +717,50 @@ html:lang(ko) a {
     box-shadow: 0 24px 52px rgba(15, 23, 42, 0.15);
 }
 
+.ark-about-plaque {
+    position: absolute;
+    left: 16px;
+    bottom: 18px;
+    z-index: 3;
+    background: rgba(21, 23, 28, 0.92);
+    backdrop-filter: blur(10px);
+    border-left: 4px solid var(--ark-bronze);
+    padding: 13px 18px;
+    color: #FFFFFF;
+    box-shadow: 0 18px 36px rgba(0, 0, 0, 0.25);
+}
+
+.ark-about-plaque strong {
+    display: block;
+    font-size: 22px;
+    color: #F3D5B5;
+    line-height: 1.1;
+}
+
+.ark-about-plaque span {
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: rgba(255, 255, 255, 0.82);
+}
+
 .ark-exp-box {
     display: flex;
     align-items: center;
     gap: 22px;
-    margin: 30px 0 34px;
-    padding: 20px 0;
-    border-top: 1px solid var(--ark-line);
-    border-bottom: 1px solid var(--ark-line);
+    margin: 28px 0 32px;
+    padding: 24px 26px;
+    background: linear-gradient(135deg, #15171C 0%, #21252E 100%);
+    border: 1px solid rgba(183, 141, 101, 0.35);
+    border-left: 4px solid var(--ark-bronze);
+    box-shadow: 0 20px 44px rgba(15, 23, 42, 0.12);
 }
 
 .ark-exp-frame {
-    width: 96px;
-    height: 96px;
-    border: 4px solid var(--ark-bronze);
+    width: 92px;
+    height: 92px;
+    background: rgba(183, 141, 101, 0.14);
+    border: 2px solid var(--ark-bronze);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -704,31 +770,49 @@ html:lang(ko) a {
 
 .ark-exp-frame strong {
     font-family: 'JetBrains Mono', monospace;
-    font-size: 32px;
+    font-size: 31px;
     font-weight: 800;
     line-height: 1;
-    color: var(--ark-ink);
+    color: #FFFFFF;
 }
 
 .ark-exp-frame span {
     font-size: 10.5px;
     font-weight: 700;
-    letter-spacing: 0.12em;
-    color: var(--ark-bronze);
-    margin-top: 4px;
+    letter-spacing: 0.14em;
+    color: #F3D5B5;
+    margin-top: 5px;
 }
 
 .ark-exp-meta h4 {
-    font-size: 20.5px;
+    font-size: 20px;
     font-weight: 700;
     margin-bottom: 6px;
-    color: var(--ark-ink);
+    color: #FFFFFF;
 }
 
 .ark-exp-meta p {
-    margin: 0;
-    font-size: 16.5px;
-    color: var(--ark-muted);
+    margin: 0 0 11px;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.78);
+}
+
+.ark-crest-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.ark-crest-chips span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 4px 11px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(183, 141, 101, 0.4);
+    color: #F3D5B5;
 }
 
 @media (max-width: 991.98px) {
@@ -744,23 +828,53 @@ html:lang(ko) a {
 .ark-kpi-strip {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    border-top: 1px solid var(--ark-dark-line);
-    border-bottom: 1px solid var(--ark-dark-line);
-    margin-bottom: 72px;
+    gap: 18px;
+    margin-bottom: 58px;
 }
 
 .ark-kpi-cell {
-    padding: 32px 26px;
-    border-right: 1px solid var(--ark-dark-line);
+    padding: 26px 24px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.065) 0%, rgba(255, 255, 255, 0.02) 100%);
+    border: 1px solid rgba(255, 255, 255, 0.11);
+    border-top: 2px solid var(--ark-bronze);
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.22);
+    transition: transform 0.25s ease, border-color 0.25s ease;
 }
 
-.ark-kpi-cell:last-child {
-    border-right: 0;
+.ark-kpi-cell:hover {
+    transform: translateY(-3px);
+    border-color: var(--ark-bronze);
+}
+
+.ark-kpi-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.ark-kpi-tag {
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: #E2BE98;
+}
+
+.ark-kpi-ico {
+    width: 36px;
+    height: 36px;
+    background: rgba(183, 141, 101, 0.16);
+    border: 1px solid rgba(183, 141, 101, 0.4);
+    color: #F3D5B5;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14.5px;
 }
 
 .ark-kpi-num {
     font-family: 'JetBrains Mono', monospace;
-    font-size: clamp(32px, 2.9vw, 42px);
+    font-size: clamp(30px, 2.7vw, 40px);
     font-weight: 700;
     color: #FFFFFF;
     line-height: 1.1;
@@ -768,7 +882,7 @@ html:lang(ko) a {
 }
 
 .ark-kpi-num small {
-    font-size: 16px;
+    font-size: 15px;
     color: var(--ark-bronze);
     font-weight: 600;
 }
@@ -782,38 +896,36 @@ html:lang(ko) a {
 
 .ark-kpi-sub {
     font-size: 15px;
-    color: rgba(255, 255, 255, 0.72);
+    color: rgba(255, 255, 255, 0.74);
     margin: 0;
 }
 
 @media (max-width: 991.98px) {
     .ark-kpi-strip {
         grid-template-columns: repeat(2, 1fr);
-        margin-bottom: 48px;
+        margin-bottom: 42px;
     }
-    .ark-kpi-cell:nth-child(2) { border-right: 0; }
-    .ark-kpi-cell:nth-child(1),
-    .ark-kpi-cell:nth-child(2) { border-bottom: 1px solid var(--ark-dark-line); }
 }
 
 @media (max-width: 575.98px) {
-    .ark-kpi-cell { padding: 22px 16px; }
+    .ark-kpi-strip { grid-template-columns: 1fr; gap: 12px; }
+    .ark-kpi-cell { padding: 20px 18px; }
 }
 
 /* Arkitektur Vertical 4-Tab Master Showcase */
 .ark-vtabs {
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 12px;
     height: 100%;
 }
 
 .ark-vtab-btn {
     width: 100%;
     text-align: left;
-    background: var(--ark-obsidian-2);
-    border: 1px solid rgba(255, 255, 255, 0.07);
-    padding: 22px 24px;
+    background: linear-gradient(145deg, #1E2128 0%, #171A20 100%);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    padding: 15px 18px;
     color: rgba(255, 255, 255, 0.78);
     transition: all 0.28s ease;
     cursor: pointer;
@@ -823,15 +935,33 @@ html:lang(ko) a {
     gap: 14px;
 }
 
+.ark-vtab-thumb {
+    width: 68px;
+    height: 54px;
+    object-fit: cover;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    flex-shrink: 0;
+}
+
+.ark-vtab-copy {
+    flex: 1;
+    min-width: 0;
+}
+
 .ark-vtab-btn:hover {
-    border-color: rgba(183, 141, 101, 0.5);
+    border-color: rgba(183, 141, 101, 0.6);
     color: #FFFFFF;
 }
 
 .ark-vtab-btn.active {
-    background: var(--ark-bronze);
-    border-color: var(--ark-bronze);
+    background: linear-gradient(135deg, #B78D65 0%, #986F48 100%);
+    border-color: #D2A87E;
     color: #FFFFFF;
+    box-shadow: 0 14px 30px rgba(183, 141, 101, 0.24);
+}
+
+.ark-vtab-btn.active .ark-vtab-thumb {
+    border-color: #FFFFFF;
 }
 
 .ark-vtab-num {
@@ -959,13 +1089,18 @@ html:lang(ko) a {
 .ark-work-card {
     background: #FFFFFF;
     height: 100%;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
     border: 1px solid var(--ark-line);
+    border-top: 3px solid var(--ark-obsidian);
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.04);
 }
 
 .ark-work-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 22px 44px rgba(15, 23, 42, 0.08);
+    transform: translateY(-5px);
+    border-top-color: var(--ark-bronze);
+    box-shadow: 0 24px 48px rgba(15, 23, 42, 0.10);
 }
 
 .ark-work-img {
@@ -974,6 +1109,22 @@ html:lang(ko) a {
     overflow: hidden;
     aspect-ratio: 16 / 10;
     background: #101216;
+}
+
+.ark-work-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 2;
+    background: rgba(21, 23, 28, 0.88);
+    backdrop-filter: blur(8px);
+    border-left: 3px solid var(--ark-bronze);
+    color: #F3D5B5;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    padding: 5px 10px;
 }
 
 .ark-work-img img {
@@ -989,38 +1140,36 @@ html:lang(ko) a {
 
 .ark-work-zoom {
     position: absolute;
-    right: 14px;
-    bottom: 14px;
-    background: rgba(21, 23, 28, 0.82);
+    right: 12px;
+    bottom: 12px;
+    background: rgba(21, 23, 28, 0.84);
     color: #FFFFFF;
     font-size: 11px;
     font-weight: 700;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.06em;
     padding: 5px 10px;
-    opacity: 0;
-    transition: opacity 0.25s ease;
-}
-
-.ark-work-card:hover .ark-work-zoom {
-    opacity: 1;
+    border: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 .ark-work-body {
-    padding: 26px 26px 28px;
+    padding: 24px 24px 22px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
 }
 
 .ark-work-cat {
     display: block;
-    font-size: 13px;
+    font-size: 12.5px;
     font-weight: 700;
     letter-spacing: 0.1em;
     text-transform: uppercase;
     color: var(--ark-bronze);
-    margin-bottom: 8px;
+    margin-bottom: 7px;
 }
 
 .ark-work-body h4 {
-    font-size: 21.5px;
+    font-size: 21px;
     font-weight: 700;
     line-height: 1.36;
     color: var(--ark-ink);
@@ -1028,176 +1177,419 @@ html:lang(ko) a {
 }
 
 .ark-work-body p {
-    font-size: 16.5px;
-    line-height: 1.72;
+    font-size: 16px;
+    line-height: 1.7;
     color: var(--ark-muted);
-    margin: 0;
+    margin: 0 0 16px;
+    flex: 1;
+}
+
+.ark-work-foot {
+    padding-top: 14px;
+    border-top: 1px solid var(--ark-line);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.ark-work-spec {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--ark-ink);
+    background: var(--ark-ivory);
+    padding: 4px 10px;
+    border: 1px solid var(--ark-line);
+}
+
+.ark-work-cta {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--ark-bronze-hover) !important;
+    text-decoration: none;
+}
+
+.ark-work-cta:hover {
+    color: var(--ark-obsidian) !important;
 }
 
 /* ==========================================================================
-   8. Swiss Editorial Data Room & Hairline Audit Index (#specs — Zero Box Clutter)
+   8. Architectural Data Vault & Visual Brochure Gallery (#specs — ZERO Plain Boxes)
    ========================================================================== */
 .ark-cert-pair {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 18px;
-    margin-bottom: 28px;
+    gap: 16px;
 }
 
 .ark-cert-frame {
-    display: block;
-    background: var(--ark-ivory);
-    border: 1px solid var(--ark-line);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(155deg, #161920 0%, #222631 100%);
+    border: 1px solid rgba(183, 141, 101, 0.42);
+    border-top: 3px solid var(--ark-bronze);
     padding: 16px;
     text-decoration: none;
-    transition: border-color 0.25s ease;
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.14);
+    transition: transform 0.25s ease, border-color 0.25s ease;
 }
 
 .ark-cert-frame:hover {
-    border-color: var(--ark-bronze);
+    transform: translateY(-4px);
+    border-color: #E2BE98;
 }
 
-.ark-cert-frame img {
-    width: 100%;
-    height: 230px;
-    object-fit: contain;
-    background: #FFFFFF;
-    display: block;
+.ark-cert-seal {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    align-self: flex-start;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    color: #F3D5B5;
+    background: rgba(183, 141, 101, 0.18);
+    border: 1px solid rgba(183, 141, 101, 0.42);
+    padding: 4px 10px;
     margin-bottom: 12px;
+}
+
+.ark-cert-mat {
+    background: #FFFFFF;
+    padding: 10px;
+    margin-bottom: 14px;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ark-cert-mat img {
+    width: 100%;
+    height: 215px;
+    object-fit: contain;
+    display: block;
 }
 
 .ark-cert-frame strong {
     display: block;
     font-size: 16.5px;
-    color: var(--ark-ink);
+    color: #FFFFFF;
+    margin-bottom: 3px;
 }
 
 .ark-cert-frame span {
-    font-size: 14.5px;
-    color: var(--ark-muted);
+    font-size: 13.5px;
+    color: #E2BE98;
 }
 
-.ark-spec-pills {
+/* 4 Photography-Backed Spec Vault Cards */
+.ark-vault-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 10px;
+    gap: 16px;
 }
 
-.ark-spec-pill {
+.ark-vault-card {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(183, 141, 101, 0.38);
+    border-top: 3px solid var(--ark-bronze);
+    background: #14171D;
+    padding: 0;
     text-align: left;
-    background: var(--ark-white);
-    border: 1px solid var(--ark-line);
-    padding: 14px 16px;
     cursor: pointer;
-    transition: all 0.22s ease;
+    min-height: 184px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    box-shadow: 0 16px 36px rgba(15, 23, 42, 0.12);
+    transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.ark-vault-card:hover {
+    transform: translateY(-4px);
+    border-color: #E6C199;
+    box-shadow: 0 24px 48px rgba(15, 23, 42, 0.22);
+}
+
+.ark-vault-bg {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+.ark-vault-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.34;
+    transition: transform 0.55s ease, opacity 0.35s ease;
+}
+
+.ark-vault-card:hover .ark-vault-bg img {
+    transform: scale(1.07);
+    opacity: 0.46;
+}
+
+.ark-vault-bg::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(16, 18, 24, 0.45) 0%, rgba(16, 18, 24, 0.93) 78%);
+}
+
+.ark-vault-content {
+    position: relative;
+    z-index: 1;
+    padding: 20px 22px;
+    width: 100%;
+}
+
+.ark-vault-top {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 10px;
+    margin-bottom: 10px;
 }
 
-.ark-spec-pill:hover {
-    background: var(--ark-obsidian);
-    border-color: var(--ark-obsidian);
+.ark-vault-code {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    padding: 4px 10px;
+    background: var(--ark-bronze);
     color: #FFFFFF;
 }
 
-.ark-spec-pill small {
-    display: block;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
-    color: var(--ark-bronze);
-    font-weight: 700;
-}
-
-.ark-spec-pill strong {
-    font-size: 18px;
-    font-weight: 700;
-    color: var(--ark-ink);
-    transition: color 0.22s ease;
-}
-
-.ark-spec-pill:hover strong {
-    color: #FFFFFF !important;
-}
-
-/* Hairline Document Index (Swiss Editorial Document Style) */
-.ark-doc-list {
-    border-top: 2px solid var(--ark-ink);
-}
-
-.ark-doc-row {
-    width: 100%;
-    background: transparent;
-    border: 0;
-    border-bottom: 1px solid var(--ark-line);
-    padding: 21px 8px;
-    display: flex;
+.ark-vault-ico {
+    width: 34px;
+    height: 34px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    color: #F3D5B5;
+    display: inline-flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 18px;
-    text-align: left;
-    cursor: pointer;
-    transition: padding-left 0.22s ease, background 0.22s ease;
+    justify-content: center;
+    font-size: 14px;
 }
 
-.ark-doc-row:hover {
+.ark-vault-kpi {
+    font-size: 13px;
+    font-weight: 700;
+    color: #F3D5B5;
+    margin-bottom: 4px;
+}
+
+.ark-vault-content strong {
+    display: block;
+    font-size: 18.5px;
+    font-weight: 700;
+    color: #FFFFFF !important;
+    line-height: 1.35;
+    margin-bottom: 10px;
+}
+
+.ark-vault-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #E2BE98;
+}
+
+/* 5 Visual Photo-Cover Brochure Cards (PDF-01 ~ PDF-05) */
+.ark-brochure-band {
     background: var(--ark-ivory);
-    padding-left: 16px;
+    border: 1px solid var(--ark-line);
+    border-top: 3px solid var(--ark-obsidian);
+    padding: 34px 30px;
 }
 
-.ark-doc-code {
-    font-family: 'JetBrains Mono', monospace;
+.ark-brochure-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.ark-brochure-kicker {
+    display: block;
     font-size: 12px;
     font-weight: 700;
-    color: var(--ark-bronze);
-    flex-shrink: 0;
-    width: 68px;
+    letter-spacing: 0.12em;
+    color: var(--ark-bronze-hover);
+    margin-bottom: 5px;
 }
 
-.ark-doc-main {
+.ark-brochure-head h3 {
+    font-size: 23px;
+    font-weight: 700;
+    color: var(--ark-ink);
+    margin: 0;
+}
+
+.ark-brochure-pill {
+    display: inline-flex;
+    align-items: center;
+    background: var(--ark-obsidian);
+    color: #F3D5B5;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 8px 15px;
+}
+
+.ark-brochure-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+}
+
+.ark-brochure-card {
+    background: #FFFFFF;
+    border: 1px solid #DFDBD0;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    box-shadow: 0 10px 26px rgba(15, 23, 42, 0.05);
+    transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.ark-brochure-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--ark-bronze);
+    box-shadow: 0 22px 44px rgba(15, 23, 42, 0.12);
+}
+
+.ark-brochure-cover {
+    position: relative;
+    height: 156px;
+    overflow: hidden;
+    background: #14171D;
+}
+
+.ark-brochure-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.ark-brochure-card:hover .ark-brochure-cover img {
+    transform: scale(1.06);
+}
+
+.ark-brochure-cover::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(16, 18, 24, 0.25) 0%, rgba(16, 18, 24, 0.82) 100%);
+}
+
+.ark-brochure-ribbon {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 2;
+    background: var(--ark-bronze);
+    color: #FFFFFF;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11.5px;
+    font-weight: 800;
+    padding: 4px 10px;
+}
+
+.ark-brochure-lang {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 2;
+    background: rgba(21, 23, 28, 0.82);
+    color: #FFFFFF;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 4px 8px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.ark-brochure-kpi {
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: 10px;
+    z-index: 2;
+    color: #F3D5B5;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.ark-brochure-body {
+    padding: 18px 16px 16px;
     flex: 1;
-    min-width: 0;
+    display: flex;
+    flex-direction: column;
 }
 
-.ark-doc-main strong {
-    display: block;
-    font-size: 18px;
+.ark-brochure-body h4 {
+    font-size: 17px;
     font-weight: 700;
+    line-height: 1.38;
     color: var(--ark-ink);
-    margin-bottom: 2px;
+    margin-bottom: 8px;
 }
 
-.ark-doc-main span {
-    display: block;
-    font-size: 15.5px;
+.ark-brochure-body p {
+    font-size: 14.5px;
+    line-height: 1.58;
     color: var(--ark-muted);
+    margin: 0 0 16px;
+    flex: 1;
 }
 
-.ark-doc-action {
-    font-size: 15px;
+.ark-brochure-btn {
+    width: 100%;
+    border: 0;
+    background: var(--ark-obsidian);
+    color: #FFFFFF;
+    font-size: 13.5px;
     font-weight: 700;
-    color: var(--ark-ink);
-    white-space: nowrap;
-    flex-shrink: 0;
+    padding: 11px 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    cursor: pointer;
+    transition: background 0.22s ease;
 }
 
-.ark-doc-row:hover .ark-doc-action {
-    color: var(--ark-bronze);
+.ark-brochure-card:hover .ark-brochure-btn {
+    background: var(--ark-bronze);
 }
 
-@media (max-width: 575.98px) {
+@media (max-width: 1199.98px) {
+    .ark-brochure-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 767.98px) {
     .ark-cert-pair,
-    .ark-spec-pills {
+    .ark-vault-grid,
+    .ark-brochure-grid {
         grid-template-columns: 1fr;
     }
-    .ark-doc-row {
-        flex-wrap: wrap;
-        gap: 8px;
+    .ark-brochure-band {
+        padding: 24px 16px;
     }
-    .ark-doc-action {
-        width: 100%;
-        font-size: 12.5px;
+    .ark-brochure-cover {
+        height: 176px;
     }
 }
 
@@ -1245,6 +1637,37 @@ html:lang(ko) a {
     background: var(--ark-ivory);
     padding: 56px 54px;
     height: 100%;
+}
+
+.ark-sla-strip {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.ark-sla-strip > div {
+    background: var(--ark-obsidian);
+    color: #FFFFFF;
+    border-left: 3px solid var(--ark-bronze);
+    padding: 11px 14px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.ark-sla-strip i {
+    color: #F3D5B5;
+}
+
+.ark-rfq-box {
+    background: #FFFFFF;
+    border: 1px solid #DFDBD0;
+    border-top: 3px solid var(--ark-bronze);
+    padding: 28px;
+    box-shadow: 0 18px 42px rgba(15, 23, 42, 0.06);
 }
 
 .ark-input {
@@ -1551,10 +1974,16 @@ body.font-xl main, body.font-xl footer, body.font-xl .dos-modal-box { zoom: 1.12
     max-width: 340px;
   }
   .ark-hero-metrics {
-    justify-content: center !important;
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+    padding: 16px !important;
     text-align: center !important;
     margin-left: auto !important;
     margin-right: auto !important;
+  }
+  .ark-hero-metric {
+    justify-content: center !important;
+    text-align: left !important;
   }
 
   /* About, Capabilities, Products, Specs, Campus & Footer Center Alignment */
@@ -1562,12 +1991,17 @@ body.font-xl main, body.font-xl footer, body.font-xl .dos-modal-box { zoom: 1.12
   #capabilities .col-lg-7,
   #capabilities .col-lg-5,
   #products .col-lg-6,
+  #specs .col-lg-7,
   #specs .col-lg-5 {
     text-align: center !important;
   }
   .ark-exp-box {
     flex-direction: column !important;
     text-align: center !important;
+    justify-content: center !important;
+    padding: 22px 18px !important;
+  }
+  .ark-crest-chips {
     justify-content: center !important;
   }
   #about .d-flex.flex-wrap.gap-3 {
@@ -1580,6 +2014,13 @@ body.font-xl main, body.font-xl footer, body.font-xl .dos-modal-box { zoom: 1.12
   }
   .ark-kpi-cell {
     text-align: center !important;
+  }
+  .ark-kpi-top {
+    justify-content: center !important;
+    gap: 10px !important;
+  }
+  .ark-vtab-btn {
+    text-align: left !important;
   }
   .ark-vtab-body {
     text-align: center !important;
@@ -1597,24 +2038,40 @@ body.font-xl main, body.font-xl footer, body.font-xl .dos-modal-box { zoom: 1.12
   .ark-cert-frame {
     text-align: center !important;
   }
-  .ark-spec-pill {
+  .ark-cert-seal {
+    align-self: center !important;
+  }
+  .ark-work-foot {
+    flex-direction: column !important;
     justify-content: center !important;
     text-align: center !important;
-    flex-direction: column !important;
-    gap: 4px !important;
   }
-  #specs .col-lg-7 > .d-flex {
-    flex-direction: column !important;
+  .ark-vault-card,
+  .ark-vault-content {
     text-align: center !important;
-    gap: 6px !important;
   }
-  .ark-doc-row {
+  .ark-vault-top {
+    justify-content: center !important;
+    gap: 10px !important;
+  }
+  .ark-brochure-head {
     flex-direction: column !important;
     align-items: center !important;
     text-align: center !important;
   }
-  .ark-doc-code { width: auto !important; }
-  .ark-doc-action { width: auto !important; }
+  .ark-brochure-body {
+    text-align: center !important;
+    align-items: center !important;
+  }
+  .ark-sla-strip {
+    grid-template-columns: 1fr !important;
+  }
+  .ark-sla-strip > div {
+    justify-content: center !important;
+  }
+  .ark-rfq-box {
+    padding: 20px 16px !important;
+  }
 
   .ark-campus-panel {
     text-align: center !important;
